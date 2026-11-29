@@ -10140,7 +10140,7 @@
   {
    "name": "ESV Weil am Rhein",
    "setlist": {
-    "updatedAt": "2026-11-15T08:04",
+    "updatedAt": "2026-11-29T14:43",
     "entries": [
      {
       "rank": 1,
@@ -10187,7 +10187,7 @@
       "name": "Schwald, Michael",
       "foreign": null,
       "status": "S",
-      "startAverage": 383.2,
+      "startAverage": 383.71,
       "results": [
        380,
        393,
@@ -10247,7 +10247,7 @@
       "name": "Meyer, Patrick",
       "foreign": null,
       "status": "S",
-      "startAverage": 379.2,
+      "startAverage": 379,
       "results": [
        377,
        380,
@@ -10267,7 +10267,7 @@
       "name": "Grisoni, Cédric",
       "foreign": "A",
       "status": "S",
-      "startAverage": 377.33,
+      "startAverage": 378,
       "results": [
        0,
        0,
@@ -10287,7 +10287,7 @@
       "name": "Schaich, Enrico",
       "foreign": null,
       "status": "S",
-      "startAverage": 377,
+      "startAverage": 377.33,
       "results": [
        378,
        372,
@@ -12590,14 +12590,14 @@
   {
    "name": "SG 1928 Glattbach",
    "setlist": {
-    "updatedAt": "2026-11-15T08:04",
+    "updatedAt": "2026-11-29T14:43",
     "entries": [
      {
       "rank": 1,
       "name": "Kunkel, Leon",
       "foreign": null,
       "status": "S",
-      "startAverage": 370.2,
+      "startAverage": 371.86,
       "results": [
        370,
        369,
@@ -12614,6 +12614,26 @@
      },
      {
       "rank": 2,
+      "name": "Ruckerbauer, Mathias",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 370.71,
+      "results": [
+       369,
+       364,
+       369,
+       371,
+       371,
+       380,
+       371,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
       "name": "Junker, Katharina",
       "foreign": null,
       "status": "F",
@@ -12633,31 +12653,11 @@
       ]
      },
      {
-      "rank": 3,
-      "name": "Ruckerbauer, Mathias",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 368.8,
-      "results": [
-       369,
-       364,
-       369,
-       371,
-       371,
-       380,
-       371,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
       "rank": 4,
       "name": "Drawert, Carolin",
       "foreign": null,
       "status": "S",
-      "startAverage": 368.75,
+      "startAverage": 368.67,
       "results": [
        370,
        0,
@@ -12674,30 +12674,10 @@
      },
      {
       "rank": 5,
-      "name": "Geyer, Christian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 366,
-      "results": [
-       0,
-       366,
-       0,
-       0,
-       0,
-       0,
-       364,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
       "name": "Meister, Martin",
       "foreign": null,
       "status": "S",
-      "startAverage": 365.8,
+      "startAverage": 365.67,
       "results": [
        371,
        369,
@@ -12706,6 +12686,26 @@
        362,
        365,
        0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Geyer, Christian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 365,
+      "results": [
+       0,
+       366,
+       0,
+       0,
+       0,
+       0,
+       364,
        0,
        0,
        0,

@@ -10357,10 +10357,30 @@
   {
    "name": "SV 1935 Kriftel",
    "setlist": {
-    "updatedAt": "2026-11-15T08:04",
+    "updatedAt": "2026-11-29T14:43",
     "entries": [
      {
       "rank": 1,
+      "name": "Reitz, Christian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 386.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       381,
+       391,
+       388,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
       "name": "Lunev, Ruslan",
       "foreign": "A",
       "status": "E",
@@ -10380,31 +10400,11 @@
       ]
      },
      {
-      "rank": 2,
-      "name": "Reitz, Christian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 381,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       381,
-       391,
-       388,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
       "rank": 3,
       "name": "Otto, Fabian",
       "foreign": null,
       "status": "S",
-      "startAverage": 379,
+      "startAverage": 378.4,
       "results": [
        0,
        0,
@@ -10424,7 +10424,7 @@
       "name": "Sänger, Dominik",
       "foreign": null,
       "status": "S",
-      "startAverage": 378.75,
+      "startAverage": 378.17,
       "results": [
        377,
        378,
@@ -10481,26 +10481,6 @@
      },
      {
       "rank": 7,
-      "name": "Geis, Oliver",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 373.33,
-      "results": [
-       0,
-       0,
-       370,
-       377,
-       373,
-       0,
-       365,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
       "name": "Weiland, Gero",
       "foreign": null,
       "status": "E",
@@ -10520,11 +10500,31 @@
       ]
      },
      {
+      "rank": 8,
+      "name": "Geis, Oliver",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 371.25,
+      "results": [
+       0,
+       0,
+       370,
+       377,
+       373,
+       0,
+       365,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
       "rank": 9,
       "name": "Fix, Andreas",
       "foreign": null,
       "status": "S",
-      "startAverage": 370.5,
+      "startAverage": 368.75,
       "results": [
        373,
        368,
@@ -10811,14 +10811,14 @@
   {
    "name": "1. BSGi zu Oelsnitz/Vogtland",
    "setlist": {
-    "updatedAt": "2026-11-15T08:04",
+    "updatedAt": "2026-11-29T14:43",
     "entries": [
      {
       "rank": 1,
       "name": "Grießbach, Yannic",
       "foreign": null,
       "status": "S",
-      "startAverage": 379.6,
+      "startAverage": 379.86,
       "results": [
        378,
        379,
@@ -10838,7 +10838,7 @@
       "name": "Eichel, Enrico",
       "foreign": null,
       "status": "S",
-      "startAverage": 373.2,
+      "startAverage": 372.43,
       "results": [
        373,
        381,
@@ -10875,6 +10875,26 @@
      },
      {
       "rank": 4,
+      "name": "Hirte, Henry",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 367.2,
+      "results": [
+       363,
+       370,
+       0,
+       0,
+       366,
+       365,
+       372,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
       "name": "Krieger, Norman",
       "foreign": null,
       "status": "F",
@@ -10894,31 +10914,11 @@
       ]
      },
      {
-      "rank": 5,
-      "name": "Hirte, Henry",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 366.33,
-      "results": [
-       363,
-       370,
-       0,
-       0,
-       366,
-       365,
-       372,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
       "rank": 6,
       "name": "Borschke, Kristian",
       "foreign": null,
       "status": "S",
-      "startAverage": 365.5,
+      "startAverage": 361.25,
       "results": [
        364,
        367,
@@ -10935,46 +10935,6 @@
      },
      {
       "rank": 7,
-      "name": "Fläschendräger, Aron",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 365,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       355,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Löffler, Dirk",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 365,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       359,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
       "name": "Falkenberg, Anneliese",
       "foreign": null,
       "status": "E",
@@ -10994,7 +10954,27 @@
       ]
      },
      {
-      "rank": 10,
+      "rank": 8,
+      "name": "Löffler, Dirk",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 359,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       359,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
       "name": "Stephan, Ronny",
       "foreign": null,
       "status": "E",
@@ -11014,7 +10994,7 @@
       ]
      },
      {
-      "rank": 11,
+      "rank": 10,
       "name": "Lieb, Leonard",
       "foreign": null,
       "status": "E",
@@ -11026,6 +11006,26 @@
        0,
        0,
        0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Fläschendräger, Aron",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 355,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       355,
        0,
        0,
        0,
@@ -11305,7 +11305,7 @@
   {
    "name": "SV Falke Dasbach",
    "setlist": {
-    "updatedAt": "2026-11-15T08:04",
+    "updatedAt": "2026-11-29T14:43",
     "entries": [
      {
       "rank": 1,
@@ -11332,7 +11332,7 @@
       "name": "Hembre, Mattis",
       "foreign": "A",
       "status": "E",
-      "startAverage": 381.5,
+      "startAverage": 379.5,
       "results": [
        0,
        0,
@@ -11389,6 +11389,26 @@
      },
      {
       "rank": 5,
+      "name": "Haas, Philipp",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 369.2,
+      "results": [
+       372,
+       364,
+       364,
+       0,
+       0,
+       374,
+       372,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
       "name": "Braun, Lars",
       "foreign": null,
       "status": "E",
@@ -11408,11 +11428,11 @@
       ]
      },
      {
-      "rank": 6,
+      "rank": 7,
       "name": "Bahrmann, Ann-Kathrin",
       "foreign": null,
       "status": "S",
-      "startAverage": 368.6,
+      "startAverage": 368,
       "results": [
        368,
        373,
@@ -11428,11 +11448,11 @@
       ]
      },
      {
-      "rank": 7,
+      "rank": 8,
       "name": "Löhr, Sven",
       "foreign": null,
       "status": "S",
-      "startAverage": 368.33,
+      "startAverage": 367,
       "results": [
        375,
        364,
@@ -11448,7 +11468,7 @@
       ]
      },
      {
-      "rank": 8,
+      "rank": 9,
       "name": "Remmert, Stefan",
       "foreign": null,
       "status": "E",
@@ -11468,31 +11488,11 @@
       ]
      },
      {
-      "rank": 9,
-      "name": "Haas, Philipp",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 366.67,
-      "results": [
-       372,
-       364,
-       364,
-       0,
-       0,
-       374,
-       372,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
       "rank": 10,
       "name": "Schwender, Matthias",
       "foreign": null,
       "status": "S",
-      "startAverage": 365,
+      "startAverage": 365.17,
       "results": [
        369,
        369,
@@ -11582,14 +11582,14 @@
   {
    "name": "SV Schirumer Leegmoor",
    "setlist": {
-    "updatedAt": "2026-11-15T08:04",
+    "updatedAt": "2026-11-29T14:43",
     "entries": [
      {
       "rank": 1,
       "name": "Nooij, Sander",
       "foreign": "A",
       "status": "S",
-      "startAverage": 378.4,
+      "startAverage": 377.29,
       "results": [
        376,
        379,
@@ -11609,7 +11609,7 @@
       "name": "Stürken, Marcel",
       "foreign": null,
       "status": "S",
-      "startAverage": 372.6,
+      "startAverage": 371.86,
       "results": [
        377,
        373,
@@ -11629,7 +11629,7 @@
       "name": "Grünhoff, Dennis",
       "foreign": null,
       "status": "S",
-      "startAverage": 369.4,
+      "startAverage": 369.43,
       "results": [
        370,
        370,
@@ -11649,7 +11649,7 @@
       "name": "Ritter, Maik",
       "foreign": null,
       "status": "F",
-      "startAverage": 366,
+      "startAverage": 365.83,
       "results": [
        0,
        363,
@@ -11689,7 +11689,7 @@
       "name": "Lüken, Thomas",
       "foreign": null,
       "status": "S",
-      "startAverage": 364.4,
+      "startAverage": 363.43,
       "results": [
        370,
        367,
