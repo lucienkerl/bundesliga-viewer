@@ -27,6 +27,8 @@ export const de = {
   setlistOfficialAsOf: (when: string) => `Offizielle DSB-Liste, Stand ${when}`,
   setlistNote:
     'Verbindlich ist nur die offizielle Setzliste der Ligaleitung. Die berechnete Liste ist eine Vorschau: Ø aller Saisonergebnisse, ohne Einsatz gilt der Start-Ø der DSB. Ergebnisse, die nicht gewertet werden (z. B. unvollständig oder falsche Setzliste), kennt diese Seite nicht.',
+  runningTitle: 'Zwischenstand, Wettkampf läuft noch',
+  runningNote: (days: string) => `${days}: Wettkampf läuft noch. Der Zwischenstand zählt erst nach dem letzten Schuss für den berechneten Ø.`,
   setlistMissing: 'Für dieses Team liegt keine Setzliste vor.',
   cols: {
     official: 'DSB',

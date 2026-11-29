@@ -83,7 +83,7 @@ export interface SetlistEntry {
   status: string;
   /** Start average from the previous season. 0 when the DSB has none. */
   startAverage: number;
-  /** Result per match day, 0 = did not shoot. */
+  /** Result per match of the team, 0 = did not shoot. While a match is running this is the running total. */
   results: number[];
 }
 

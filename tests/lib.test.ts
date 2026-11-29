@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { LeagueData, MatchDay } from '../shared/types';
-import { defaultDay, lastLineup, remainingMatchDays } from '../src/lib/days';
+import { defaultDay, lastLineup, remainingMatchDays, runningMatchIndexes } from '../src/lib/days';
 import { avg, dateTime, dayMonth, esc, fullDate, leagueLong } from '../src/lib/format';
 import { buildHash, parseHash } from '../src/lib/route';
 
@@ -8,8 +8,8 @@ const match = (home: string, away: string, played: boolean, names: string[] = []
   number: 1, time: '10:00', home, away, homeRings: 0, awayRings: 0, homePoints: 0, awayPoints: 0, played,
   pairs: names.map((n, i) => ({
     position: i + 1,
-    home: { name: n, total: 1, series: [], shootOff: null },
-    away: { name: `${n}-away`, total: 1, series: [], shootOff: null },
+    home: { name: n, total: 1, series: [] as number[], shootOff: null },
+    away: { name: `${n}-away`, total: 1, series: [] as number[], shootOff: null },
     homePoint: 1, awayPoint: 0,
   })),
 });
@@ -60,5 +60,34 @@ describe('format', () => {
   });
   it('escapes HTML from crawled data', () => {
     expect(esc('<img src=x onerror="a">&\'')).toBe('&lt;img src=x onerror=&quot;a&quot;&gt;&amp;&#39;');
+  });
+});
+
+describe('runningMatchIndexes', () => {
+  const live = (home: string, away: string, homeSeries: number[], awaySeries: number[]) => ({
+    ...match(home, away, true),
+    pairs: [{
+      position: 1,
+      home: { name: 'h', total: 0, series: homeSeries, shootOff: null },
+      away: { name: 'a', total: 0, series: awaySeries, shootOff: null },
+      homePoint: 0, awayPoint: 0,
+    }],
+  });
+  const season = {
+    matchDays: [
+      day(1, '2026-11-14', [live('A', 'B', [95, 0, 94, 93], [90, 91, 92, 93])]),
+      day(2, '2026-11-28', [live('C', 'A', [90, 91, 92, 93], [95, 96, 94, 95])]),
+      day(3, '2026-11-29', [live('A', 'D', [95, 96, 0, 0], [90, 91, 92, 93])]),
+      day(4, '2026-12-12', [match('A', 'E', false)]),
+    ],
+  } as unknown as LeagueData;
+
+  it('reports the match of today that still lacks a series, by the index of the team\'s matches', () => {
+    expect([...runningMatchIndexes(season, 'A', '2026-11-29')]).toEqual([2]);
+  });
+
+  it('looks only at the own side and ignores past days and unplayed matches', () => {
+    expect(runningMatchIndexes(season, 'D', '2026-11-29').size).toBe(0);
+    expect(runningMatchIndexes(season, 'A', '2026-11-30').size).toBe(0);
   });
 });

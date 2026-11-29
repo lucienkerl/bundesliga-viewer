@@ -14,13 +14,19 @@ export interface LineupCheck {
 /**
  * Orders the chosen shooters by the official seeding list (binding) or by the calculated average
  * (preview) and checks the rules: five shooters, at most one foreign shooter (Ligaordnung 3.1.3).
+ * `running` is passed on to `calculateSeeding`.
  */
-export function checkLineup(setlist: Setlist, chosenNames: string[], by: LineupOrder = 'official'): LineupCheck {
+export function checkLineup(
+  setlist: Setlist,
+  chosenNames: string[],
+  by: LineupOrder = 'official',
+  running: ReadonlySet<number> = new Set(),
+): LineupCheck {
   const chosen = setlist.entries.filter((e) => chosenNames.includes(e.name));
   const official = chosen.slice().sort((a, b) => a.rank - b.rank);
   let order = official;
   if (by === 'calculated') {
-    const rank = new Map(calculateSeeding(setlist).map((r) => [r.name, r.calculatedRank]));
+    const rank = new Map(calculateSeeding(setlist, running).map((r) => [r.name, r.calculatedRank]));
     order = chosen.slice().sort((a, b) => (rank.get(a.name) ?? 99) - (rank.get(b.name) ?? 99));
   }
   const differsFromOfficial = order.some((e, i) => e.name !== official[i]?.name);
