@@ -9,50 +9,50 @@
  "table": [
   {
    "rank": 1,
-   "team": "Sp.Sch.St.Seb.Pier2000",
-   "singlePoints": "29:5",
+   "team": "SV 1935 Kriftel",
+   "singlePoints": "28:6",
    "teamPoints": "14:0"
   },
   {
    "rank": 2,
-   "team": "SV 1935 Kriftel",
-   "singlePoints": "27:7",
+   "team": "Sp.Sch.St.Seb.Pier2000",
+   "singlePoints": "28:6",
    "teamPoints": "12:2"
   },
   {
    "rank": 3,
-   "team": "1. BSGi zu Oelsnitz/Vogtland",
-   "singlePoints": "19:15",
-   "teamPoints": "10:4"
-  },
-  {
-   "rank": 4,
    "team": "PSV Olympia Berlin",
    "singlePoints": "18:12",
    "teamPoints": "8:4"
   },
   {
+   "rank": 4,
+   "team": "1. BSGi zu Oelsnitz/Vogtland",
+   "singlePoints": "18:17",
+   "teamPoints": "8:6"
+  },
+  {
    "rank": 5,
+   "team": "Freischütz Wathlingen",
+   "singlePoints": "17:18",
+   "teamPoints": "8:6"
+  },
+  {
+   "rank": 6,
    "team": "SV Falke Dasbach",
    "singlePoints": "15:15",
    "teamPoints": "6:6"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "team": "SV Niedererbach",
    "singlePoints": "13:17",
    "teamPoints": "6:6"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "SV Schirumer Leegmoor",
    "singlePoints": "16:19",
-   "teamPoints": "6:8"
-  },
-  {
-   "rank": 8,
-   "team": "Freischütz Wathlingen",
-   "singlePoints": "15:19",
    "teamPoints": "6:8"
   },
   {
@@ -5730,31 +5730,31 @@
        "time": "11:30",
        "home": "1. BSGi zu Oelsnitz/Vogtland",
        "away": "Freischütz Wathlingen",
-       "homeRings": 642,
-       "awayRings": 472,
-       "homePoints": 3,
-       "awayPoints": 1,
+       "homeRings": 1013,
+       "awayRings": 939,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Grießbach, Yannic",
-          "total": 191,
+          "total": 290,
           "series": [
            97,
            94,
-           0,
+           99,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Callaghan, Kristian",
-          "total": 93,
+          "total": 190,
           "series": [
            93,
-           0,
+           97,
            0,
            0
           ],
@@ -5767,10 +5767,10 @@
          "position": 2,
          "home": {
           "name": "Eichel, Enrico",
-          "total": 91,
+          "total": 186,
           "series": [
            91,
-           0,
+           95,
            0,
            0
           ],
@@ -5778,37 +5778,10 @@
          },
          "away": {
           "name": "Aranowski, Philip",
-          "total": 91,
+          "total": 182,
           "series": [
            91,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "homePoint": 0,
-         "awayPoint": 0
-        },
-        {
-         "position": 3,
-         "home": {
-          "name": "Hirte, Henry",
-          "total": 96,
-          "series": [
-           96,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "away": {
-          "name": "Rohbani, Cedric",
-          "total": 93,
-          "series": [
-           93,
-           0,
+           91,
            0,
            0
           ],
@@ -5818,13 +5791,40 @@
          "awayPoint": 0
         },
         {
+         "position": 3,
+         "home": {
+          "name": "Hirte, Henry",
+          "total": 186,
+          "series": [
+           96,
+           90,
+           0,
+           0
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Rohbani, Cedric",
+          "total": 188,
+          "series": [
+           93,
+           95,
+           0,
+           0
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
          "position": 4,
          "home": {
           "name": "Borschke, Kristian",
-          "total": 89,
+          "total": 176,
           "series": [
            89,
-           0,
+           87,
            0,
            0
           ],
@@ -5832,10 +5832,10 @@
          },
          "away": {
           "name": "Tauermann, Sarah",
-          "total": 97,
+          "total": 188,
           "series": [
            97,
-           0,
+           91,
            0,
            0
           ],
@@ -5859,17 +5859,17 @@
          },
          "away": {
           "name": "Oehns, Christian",
-          "total": 98,
+          "total": 191,
           "series": [
            98,
-           0,
+           93,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         }
        ]
       },
@@ -6184,32 +6184,32 @@
        "time": "11:30",
        "home": "SV 1935 Kriftel",
        "away": "Sp.Sch.St.Seb.Pier2000",
-       "homeRings": 941,
-       "awayRings": 943,
-       "homePoints": 2,
-       "awayPoints": 2,
+       "homeRings": 1684,
+       "awayRings": 1411,
+       "homePoints": 3,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Reitz, Christian",
-          "total": 195,
+          "total": 388,
           "series": [
            98,
            97,
-           0,
-           0
+           95,
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Miller, James",
-          "total": 192,
+          "total": 289,
           "series": [
            96,
            96,
-           0,
+           97,
            0
           ],
           "shootOff": null
@@ -6221,22 +6221,22 @@
          "position": 2,
          "home": {
           "name": "Otto, Fabian",
-          "total": 189,
+          "total": 374,
           "series": [
            91,
            98,
-           0,
-           0
+           95,
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kremser, Markus",
-          "total": 187,
+          "total": 284,
           "series": [
            93,
            94,
-           0,
+           97,
            0
           ],
           "shootOff": null
@@ -6248,82 +6248,82 @@
          "position": 3,
          "home": {
           "name": "Sänger, Dominik",
-          "total": 185,
+          "total": 373,
           "series": [
            91,
            94,
-           0,
-           0
+           95,
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Januszek, Robin",
-          "total": 189,
+          "total": 283,
           "series": [
            96,
            93,
-           0,
+           94,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Geis, Oliver",
-          "total": 185,
+          "total": 276,
           "series": [
            95,
            90,
-           0,
+           91,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kögler, Andreas",
-          "total": 188,
+          "total": 276,
           "series": [
            94,
            94,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "homePoint": 0,
-         "awayPoint": 1
-        },
-        {
-         "position": 5,
-         "home": {
-          "name": "Fix, Andreas",
-          "total": 187,
-          "series": [
-           95,
-           92,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "away": {
-          "name": "Kaulen, Tobias",
-          "total": 187,
-          "series": [
-           91,
-           96,
-           0,
+           88,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
          "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Fix, Andreas",
+          "total": 273,
+          "series": [
+           95,
+           92,
+           86,
+           0
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Kaulen, Tobias",
+          "total": 279,
+          "series": [
+           91,
+           96,
+           92,
+           0
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
         }
        ]
       },
@@ -10138,6 +10138,243 @@
  ],
  "teams": [
   {
+   "name": "SV 1935 Kriftel",
+   "setlist": {
+    "updatedAt": "2026-11-15T08:04",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Lunev, Ruslan",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 385.33,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Reitz, Christian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 381,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       381,
+       391,
+       388,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Otto, Fabian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 379,
+      "results": [
+       0,
+       0,
+       384,
+       381,
+       372,
+       381,
+       374,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Sänger, Dominik",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 378.75,
+      "results": [
+       377,
+       378,
+       381,
+       379,
+       0,
+       381,
+       373,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Schenk, Maximilian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 377.4,
+      "results": [
+       382,
+       376,
+       380,
+       373,
+       376,
+       114,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Putzmann, Mathias",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 375.33,
+      "results": [
+       376,
+       374,
+       0,
+       0,
+       376,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Geis, Oliver",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 373.33,
+      "results": [
+       0,
+       0,
+       370,
+       377,
+       373,
+       0,
+       276,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Weiland, Gero",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 373,
+      "results": [
+       370,
+       376,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Fix, Andreas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 370.5,
+      "results": [
+       373,
+       368,
+       0,
+       0,
+       0,
+       371,
+       273,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Spangenberg, Ben",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 366,
+      "results": [
+       0,
+       0,
+       367,
+       365,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Geiß, Jörg",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/022B9C4C-FB2D-407B-A44B-61EA2E79DD3C/3036",
+   "club": {
+    "name": "SV Kriftel",
+    "federation": "Hessischer Schützenverband",
+    "street": "Auf d. Hohlmauer 5",
+    "city": "65830 Kriftel",
+    "website": null,
+    "logo": "logos/0AFA2624-D17B-4A88-844E-5BA4F3E3C436.webp"
+   }
+  },
+  {
    "name": "Sp.Sch.St.Seb.Pier2000",
    "setlist": {
     "updatedAt": "2026-11-15T08:04",
@@ -10175,7 +10412,7 @@
        386,
        0,
        386,
-       192,
+       289,
        0,
        0,
        0,
@@ -10215,7 +10452,7 @@
        376,
        376,
        379,
-       187,
+       284,
        0,
        0,
        0,
@@ -10235,7 +10472,7 @@
        369,
        377,
        383,
-       189,
+       283,
        0,
        0,
        0,
@@ -10255,7 +10492,7 @@
        371,
        369,
        0,
-       188,
+       276,
        0,
        0,
        0,
@@ -10275,7 +10512,7 @@
        370,
        0,
        376,
-       187,
+       279,
        0,
        0,
        0,
@@ -10355,23 +10592,23 @@
    }
   },
   {
-   "name": "SV 1935 Kriftel",
+   "name": "PSV Olympia Berlin",
    "setlist": {
     "updatedAt": "2026-11-15T08:04",
     "entries": [
      {
       "rank": 1,
-      "name": "Lunev, Ruslan",
+      "name": "Lamolle, Mathilde",
       "foreign": "A",
       "status": "E",
-      "startAverage": 385.33,
+      "startAverage": 385,
       "results": [
        0,
        0,
        0,
        0,
        0,
-       0,
+       381,
        0,
        0,
        0,
@@ -10381,18 +10618,18 @@
      },
      {
       "rank": 2,
-      "name": "Reitz, Christian",
-      "foreign": null,
+      "name": "Giancamilli, Chiara",
+      "foreign": "A",
       "status": "S",
-      "startAverage": 381,
+      "startAverage": 376.75,
       "results": [
+       377,
+       376,
+       382,
+       372,
        0,
        0,
        0,
-       0,
-       381,
-       391,
-       195,
        0,
        0,
        0,
@@ -10401,18 +10638,18 @@
      },
      {
       "rank": 3,
-      "name": "Otto, Fabian",
+      "name": "Obenaus, David",
       "foreign": null,
       "status": "S",
-      "startAverage": 379,
+      "startAverage": 376.67,
       "results": [
        0,
        0,
-       384,
+       376,
+       375,
+       379,
        381,
-       372,
-       381,
-       189,
+       0,
        0,
        0,
        0,
@@ -10421,18 +10658,18 @@
      },
      {
       "rank": 4,
-      "name": "Sänger, Dominik",
+      "name": "Kabisch, Leon",
       "foreign": null,
       "status": "S",
-      "startAverage": 378.75,
+      "startAverage": 372.4,
       "results": [
+       368,
+       367,
+       374,
        377,
-       378,
-       381,
-       379,
+       376,
+       373,
        0,
-       381,
-       185,
        0,
        0,
        0,
@@ -10441,17 +10678,17 @@
      },
      {
       "rank": 5,
-      "name": "Schenk, Maximilian",
+      "name": "Johann, Maren",
       "foreign": null,
-      "status": "S",
-      "startAverage": 377.4,
+      "status": "E",
+      "startAverage": 372.33,
       "results": [
-       382,
-       376,
-       380,
-       373,
-       376,
-       114,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
        0,
        0,
        0,
@@ -10461,17 +10698,17 @@
      },
      {
       "rank": 6,
-      "name": "Putzmann, Mathias",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 375.33,
+      "name": "Knapik, Wojciech",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 370.6,
       "results": [
-       376,
+       372,
+       370,
+       368,
+       369,
        374,
-       0,
-       0,
-       376,
-       0,
+       379,
        0,
        0,
        0,
@@ -10481,18 +10718,18 @@
      },
      {
       "rank": 7,
-      "name": "Geis, Oliver",
+      "name": "Skeries, Michelle",
       "foreign": null,
-      "status": "F",
-      "startAverage": 373.33,
+      "status": "E",
+      "startAverage": 367.8,
       "results": [
        0,
        0,
-       370,
-       377,
-       373,
        0,
-       185,
+       0,
+       0,
+       0,
+       0,
        0,
        0,
        0,
@@ -10501,17 +10738,17 @@
      },
      {
       "rank": 8,
-      "name": "Weiland, Gero",
+      "name": "Fijalkowski, Marc Leon",
       "foreign": null,
-      "status": "E",
-      "startAverage": 373,
+      "status": "F",
+      "startAverage": 366.4,
       "results": [
-       370,
-       376,
-       0,
-       0,
-       0,
-       0,
+       363,
+       369,
+       365,
+       375,
+       360,
+       363,
        0,
        0,
        0,
@@ -10521,18 +10758,18 @@
      },
      {
       "rank": 9,
-      "name": "Fix, Andreas",
+      "name": "Janikulla, Robert",
       "foreign": null,
       "status": "S",
-      "startAverage": 370.5,
+      "startAverage": 361,
       "results": [
-       373,
-       368,
+       362,
+       362,
        0,
        0,
+       359,
        0,
-       371,
-       187,
+       0,
        0,
        0,
        0,
@@ -10541,27 +10778,7 @@
      },
      {
       "rank": 10,
-      "name": "Spangenberg, Ben",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 366,
-      "results": [
-       0,
-       0,
-       367,
-       365,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Geiß, Jörg",
+      "name": "Eder, Josefin",
       "foreign": null,
       "status": "E",
       "startAverage": 0,
@@ -10581,14 +10798,14 @@
      }
     ]
    },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/022B9C4C-FB2D-407B-A44B-61EA2E79DD3C/3036",
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/67BFC240-14CB-4184-8ADC-BA900379AF1A/3036",
    "club": {
-    "name": "SV Kriftel",
-    "federation": "Hessischer Schützenverband",
-    "street": "Auf d. Hohlmauer 5",
-    "city": "65830 Kriftel",
-    "website": null,
-    "logo": "logos/0AFA2624-D17B-4A88-844E-5BA4F3E3C436.webp"
+    "name": "Polizeisportverein Olympia Berlin e.V.",
+    "federation": "Schützenverband Berlin - Brandenburg",
+    "street": "Kirschweg 23",
+    "city": "12524 Berlin",
+    "website": "https://psv-olympia.de",
+    "logo": "logos/0A670FCB-01B2-43C4-AE1E-1DA999028F7B.webp"
    }
   },
   {
@@ -10849,16 +11066,16 @@
    }
   },
   {
-   "name": "PSV Olympia Berlin",
+   "name": "Freischütz Wathlingen",
    "setlist": {
     "updatedAt": "2026-11-15T08:04",
     "entries": [
      {
       "rank": 1,
-      "name": "Lamolle, Mathilde",
+      "name": "Callaghan, Kristian",
       "foreign": "A",
       "status": "E",
-      "startAverage": 385,
+      "startAverage": 377.5,
       "results": [
        0,
        0,
@@ -10866,7 +11083,7 @@
        0,
        0,
        381,
-       0,
+       190,
        0,
        0,
        0,
@@ -10875,15 +11092,15 @@
      },
      {
       "rank": 2,
-      "name": "Giancamilli, Chiara",
+      "name": "Evans, Lucy",
       "foreign": "A",
       "status": "S",
-      "startAverage": 376.75,
+      "startAverage": 373,
       "results": [
-       377,
-       376,
-       382,
-       372,
+       371,
+       375,
+       0,
+       0,
        0,
        0,
        0,
@@ -10895,18 +11112,18 @@
      },
      {
       "rank": 3,
-      "name": "Obenaus, David",
+      "name": "Aranowski, Philip",
       "foreign": null,
       "status": "S",
-      "startAverage": 376.67,
+      "startAverage": 371.6,
       "results": [
-       0,
-       0,
-       376,
+       383,
+       363,
+       365,
        375,
-       379,
-       381,
-       0,
+       372,
+       368,
+       182,
        0,
        0,
        0,
@@ -10915,18 +11132,18 @@
      },
      {
       "rank": 4,
-      "name": "Kabisch, Leon",
+      "name": "Rohbani, Cedric",
       "foreign": null,
-      "status": "S",
-      "startAverage": 372.4,
+      "status": "F",
+      "startAverage": 371,
       "results": [
-       368,
-       367,
-       374,
-       377,
-       376,
-       373,
        0,
+       0,
+       357,
+       377,
+       379,
+       372,
+       188,
        0,
        0,
        0,
@@ -10935,15 +11152,15 @@
      },
      {
       "rank": 5,
-      "name": "Johann, Maren",
+      "name": "Oehns, Sarah",
       "foreign": null,
-      "status": "E",
-      "startAverage": 372.33,
+      "status": "S",
+      "startAverage": 370,
       "results": [
-       0,
-       0,
-       0,
-       0,
+       369,
+       371,
+       372,
+       368,
        0,
        0,
        0,
@@ -10955,17 +11172,17 @@
      },
      {
       "rank": 6,
-      "name": "Knapik, Wojciech",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 370.6,
+      "name": "Schrader, Jessica",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 370,
       "results": [
-       372,
+       0,
+       0,
+       0,
+       0,
        370,
-       368,
-       369,
-       374,
-       379,
+       0,
        0,
        0,
        0,
@@ -10975,18 +11192,18 @@
      },
      {
       "rank": 7,
-      "name": "Skeries, Michelle",
+      "name": "Tauermann, Sarah",
       "foreign": null,
-      "status": "E",
-      "startAverage": 367.8,
+      "status": "S",
+      "startAverage": 369.67,
       "results": [
+       370,
+       362,
        0,
        0,
-       0,
-       0,
-       0,
-       0,
-       0,
+       377,
+       380,
+       188,
        0,
        0,
        0,
@@ -10995,18 +11212,18 @@
      },
      {
       "rank": 8,
-      "name": "Fijalkowski, Marc Leon",
+      "name": "Oehns, Christian",
       "foreign": null,
       "status": "F",
-      "startAverage": 366.4,
+      "startAverage": 367,
       "results": [
-       363,
-       369,
-       365,
-       375,
-       360,
-       363,
        0,
+       366,
+       370,
+       365,
+       367,
+       368,
+       191,
        0,
        0,
        0,
@@ -11015,16 +11232,16 @@
      },
      {
       "rank": 9,
-      "name": "Janikulla, Robert",
+      "name": "Kindel, Jonas",
       "foreign": null,
-      "status": "S",
-      "startAverage": 361,
+      "status": "E",
+      "startAverage": 366.67,
       "results": [
-       362,
-       362,
        0,
        0,
-       359,
+       0,
+       0,
+       0,
        0,
        0,
        0,
@@ -11035,7 +11252,27 @@
      },
      {
       "rank": 10,
-      "name": "Eder, Josefin",
+      "name": "Brabender, Christian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365,
+      "results": [
+       363,
+       0,
+       364,
+       368,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Freier, Sven",
       "foreign": null,
       "status": "E",
       "startAverage": 0,
@@ -11055,14 +11292,14 @@
      }
     ]
    },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/67BFC240-14CB-4184-8ADC-BA900379AF1A/3036",
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/012C5DB4-63FE-47F3-80A8-39826101A8C4/3036",
    "club": {
-    "name": "Polizeisportverein Olympia Berlin e.V.",
-    "federation": "Schützenverband Berlin - Brandenburg",
-    "street": "Kirschweg 23",
-    "city": "12524 Berlin",
-    "website": "https://psv-olympia.de",
-    "logo": "logos/0A670FCB-01B2-43C4-AE1E-1DA999028F7B.webp"
+    "name": "Schützenverein Freischütz e.V. Wathlingen von 1922",
+    "federation": "Niedersächsischer Sportschützenverband",
+    "street": "An d. Worth 11",
+    "city": "29339 Wathlingen",
+    "website": null,
+    "logo": "logos/3B2D6EB7-670F-44BC-BE47-08890BF98B4D.webp"
    }
   },
   {
@@ -11814,243 +12051,6 @@
     "city": "26605 Aurich",
     "website": "https://www.sv-schirumer-leegmoor.de",
     "logo": "logos/16D69F85-A2CB-4380-8BEA-9C2BB7E60B99.webp"
-   }
-  },
-  {
-   "name": "Freischütz Wathlingen",
-   "setlist": {
-    "updatedAt": "2026-11-15T08:04",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Callaghan, Kristian",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 377.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       381,
-       190,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Evans, Lucy",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 373,
-      "results": [
-       371,
-       375,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Aranowski, Philip",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 371.6,
-      "results": [
-       383,
-       363,
-       365,
-       375,
-       372,
-       368,
-       182,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Rohbani, Cedric",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 371,
-      "results": [
-       0,
-       0,
-       357,
-       377,
-       379,
-       372,
-       188,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Oehns, Sarah",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 370,
-      "results": [
-       369,
-       371,
-       372,
-       368,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Schrader, Jessica",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 370,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       370,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Tauermann, Sarah",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 369.67,
-      "results": [
-       370,
-       362,
-       0,
-       0,
-       377,
-       380,
-       188,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Oehns, Christian",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 367,
-      "results": [
-       0,
-       366,
-       370,
-       365,
-       367,
-       368,
-       191,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Kindel, Jonas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 366.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Brabender, Christian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365,
-      "results": [
-       363,
-       0,
-       364,
-       368,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Freier, Sven",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/012C5DB4-63FE-47F3-80A8-39826101A8C4/3036",
-   "club": {
-    "name": "Schützenverein Freischütz e.V. Wathlingen von 1922",
-    "federation": "Niedersächsischer Sportschützenverband",
-    "street": "An d. Worth 11",
-    "city": "29339 Wathlingen",
-    "website": null,
-    "logo": "logos/3B2D6EB7-670F-44BC-BE47-08890BF98B4D.webp"
    }
   },
   {
