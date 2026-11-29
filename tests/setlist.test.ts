@@ -74,6 +74,17 @@ describe('calculateSeeding', () => {
     expect(r[1]?.noBasis).toBe(true);
   });
 
+  it('leaves the running total of a running match out of the average but counts the start', () => {
+    const live = { updatedAt: null, entries: [
+      { rank: 1, name: 'A', foreign: null, status: 'S', startAverage: 372, results: [376, 374, 95] },
+      { rank: 2, name: 'B', foreign: null, status: 'E', startAverage: 378, results: [0, 0, 92] },
+    ] };
+    const r = calculateSeeding(live, new Set([2]));
+    expect(r.map((x) => x.name)).toEqual(['B', 'A']);
+    expect(r[1]).toMatchObject({ average: 375, starts: 3, results: [376, 374] });
+    expect(r[0]).toMatchObject({ average: 378, usesStartAverage: true, starts: 1, startsUntilF: 2 });
+  });
+
   it('keeps the official order on ties', () => {
     const tie = { updatedAt: null, entries: [
       { rank: 1, name: 'A', foreign: null, status: 'S', startAverage: 370, results: [370] },

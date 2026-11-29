@@ -9,13 +9,14 @@ export interface SeedingRow {
   calculatedRank: number;
   name: string;
   foreign: string | null;
-  /** Results of match days on which the shooter started. */
+  /** Final results of matches in which the shooter started (running matches excluded). */
   results: number[];
+  /** Matches in which the shooter started, including a running one. */
   starts: number;
   startAverage: number;
   /** Average of all season results, or the start average when there is none. */
   average: number;
-  /** True when the average is the start average of the DSB (no season result yet). */
+  /** True when the average is the start average of the DSB (no final season result yet). */
   usesStartAverage: boolean;
   /** True when there is neither a season result nor a start average. */
   noBasis: boolean;
@@ -46,13 +47,17 @@ function statusOf(entry: SetlistEntry, starts: number): { status: SeatStatus; st
  * Shooters without a season result keep their start average. Shooters with neither go to the
  * end. Ties keep the order of the official list.
  * This is a preview only; the official list of the league management is binding.
+ *
+ * `running` holds the indexes into `results` of matches that are still being shot. The DSB list
+ * shows the running total of such a match (e.g. 187 after two series), which would drag the
+ * average down, so these results count as a start but not towards the average.
  */
-export function calculateSeeding(setlist: Setlist): SeedingRow[] {
+export function calculateSeeding(setlist: Setlist, running: ReadonlySet<number> = new Set()): SeedingRow[] {
   const rows = setlist.entries.map((entry) => {
-    const results = entry.results.filter(shot);
-    const starts = results.length;
-    const usesStartAverage = starts === 0;
-    const average = usesStartAverage ? entry.startAverage : round2(results.reduce((a, b) => a + b, 0) / starts);
+    const results = entry.results.filter((r, i) => shot(r) && !running.has(i));
+    const starts = entry.results.filter(shot).length;
+    const usesStartAverage = results.length === 0;
+    const average = usesStartAverage ? entry.startAverage : round2(results.reduce((a, b) => a + b, 0) / results.length);
     const noBasis = usesStartAverage && entry.startAverage <= 0;
     return { entry, results, starts, usesStartAverage, average, noBasis };
   });

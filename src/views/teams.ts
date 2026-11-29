@@ -2,7 +2,7 @@ import { calculateSeeding, type SeedingRow } from '../../shared/seeding';
 import { checkLineup, suggestLineup } from '../../shared/lineup';
 import type { LeagueData, Team } from '../../shared/types';
 import { de } from '../i18n/de';
-import { lastLineup, remainingMatchDays } from '../lib/days';
+import { lastLineup, remainingMatchDays, runningMatchIndexes } from '../lib/days';
 import { avg, dateTime, esc, fullDate } from '../lib/format';
 import { logoHref, logoImg } from '../lib/logo';
 import { leagueId } from '../lib/route';
@@ -41,7 +41,8 @@ const foreignTag = (f: string | null) => (f ? ` <span class="tag a" title="${esc
 
 function renderSetlistSection(team: Team, ctx: ViewContext): string {
   if (!team.setlist) return `<p class="muted">${de.setlistMissing}</p>`;
-  const rows = calculateSeeding(team.setlist);
+  const running = runningMatchIndexes(ctx.data, team.name, ctx.today);
+  const rows = calculateSeeding(team.setlist, running);
   const remaining = remainingMatchDays(ctx.data, team.name);
   const view = ctx.ui.setlistView;
   const seg = (['cmp', 'off', 'calc'] as const)
@@ -50,8 +51,12 @@ function renderSetlistSection(team: Team, ctx: ViewContext): string {
 
   const days = Math.max(0, ...team.setlist.entries.map((e) => e.results.reduce((last, r, i) => (r > 0 ? i + 1 : last), 0)));
   const dayHeads = Array.from({ length: days }, (_, i) => `<th class="num">${de.cols.day(i + 1)}</th>`).join('');
+  // Results of a running match are running totals; show them dimmed, they do not count yet.
   const dayCells = (results: number[]) =>
-    Array.from({ length: days }, (_, i) => `<td class="num">${results[i] ? results[i] : '–'}</td>`).join('');
+    Array.from({ length: days }, (_, i) => {
+      if (!results[i]) return '<td class="num">–</td>';
+      return running.has(i) ? `<td class="num dim" title="${esc(de.runningTitle)}">${results[i]}*</td>` : `<td class="num">${results[i]}</td>`;
+    }).join('');
 
   let table: string;
   if (view === 'cmp') {
@@ -87,11 +92,12 @@ function renderSetlistSection(team: Team, ctx: ViewContext): string {
   return `<h2 class="section-title">${de.setlist}</h2>
     <div class="segs">${seg}</div>
     <div class="card table-wrap"><table class="setlist">${table}</table></div>
-    ${renderLineup(team, rows, ctx)}
+    ${running.size ? `<p class="muted">* ${esc(de.runningNote([...running].map((i) => de.cols.day(i + 1)).join(', ')))}</p>` : ''}
+    ${renderLineup(team, rows, running, ctx)}
     <p class="muted"><span class="icon">ⓘ</span> ${esc(asOf)}${asOf ? '. ' : ''}${de.setlistNote}</p>`;
 }
 
-function renderLineup(team: Team, rows: SeedingRow[], ctx: ViewContext): string {
+function renderLineup(team: Team, rows: SeedingRow[], running: Set<number>, ctx: ViewContext): string {
   const setlist = team.setlist!;
   const mode = ctx.ui.lineupMode;
   const sort = ctx.ui.lineupSort;
@@ -118,7 +124,7 @@ function renderLineup(team: Team, rows: SeedingRow[], ctx: ViewContext): string 
   if (mode === 'auto') {
     content = `${list(suggestLineup(rows))}<p class="muted">${de.lineup.autoNote}</p>`;
   } else {
-    const check = checkLineup(setlist, picks, sort);
+    const check = checkLineup(setlist, picks, sort, running);
     const choices = setlist.entries
       .map((e) => `<button class="chip pick ${picks.includes(e.name) ? 'on' : ''}" data-action="pick" data-name="${esc(e.name)}" data-key="${esc(key)}">${esc(e.name)}${e.foreign ? ' (A)' : ''}</button>`)
       .join('');

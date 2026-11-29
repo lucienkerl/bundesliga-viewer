@@ -17,6 +17,27 @@ export function remainingMatchDays(data: LeagueData, team: string): number {
   return data.matchDays.filter((d) => matchesOf(d).some((m) => !m.played && (m.home === team || m.away === team))).length;
 }
 
+/**
+ * Indexes of the team's matches (0 = its first match of the season, the same index as in
+ * `SetlistEntry.results`) that are being shot right now: started, but one of the team's shooters
+ * still lacks a series. Only matches from `today` on count, so an odd zero series in an old
+ * result cannot exclude that match forever.
+ */
+export function runningMatchIndexes(data: LeagueData, team: string, today: string): Set<number> {
+  const running = new Set<number>();
+  let index = 0;
+  for (const day of data.matchDays) {
+    for (const m of matchesOf(day)) {
+      if (m.home !== team && m.away !== team) continue;
+      const side = m.home === team ? 'home' : 'away';
+      const unfinished = m.pairs.some((p) => p[side].name !== null && p[side].series.some((s) => s <= 0));
+      if (m.played && day.date >= today && unfinished) running.add(index);
+      index++;
+    }
+  }
+  return running;
+}
+
 /** Shooters used by the team in its most recent played match, in lineup order. */
 export function lastLineup(data: LeagueData, team: string): string[] {
   const played = data.matchDays.flatMap((d) => matchesOf(d)).filter((m) => m.played && (m.home === team || m.away === team));

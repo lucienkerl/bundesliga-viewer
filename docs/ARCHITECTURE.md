@@ -28,6 +28,8 @@ the last update.
 - 1.5.3: After every match weekend the league management recreates the list from the results of the
   current season in that league. Ties keep the previous order. The official list is binding.
 - Shooters without a season result keep their start average; shooters with neither go to the end.
+- While a match is running the DSB list shows running totals (187 after two series). The site finds
+  running matches in the league data (`runningMatchIndexes`) and leaves them out of the average.
 - Results that do not count (incomplete, wrong seeding, team did not show up, shooter not eligible)
   are not visible on the web page, so `shared/seeding.ts` is a **preview** and says so in the UI.
 - 3.8: Regular shooters (S) must start at least once during the season (11 match days in the 1st

@@ -81,9 +81,12 @@ export interface SetlistEntry {
   foreign: string | null;
   /** Raw status as shown by the DSB: "S" (Stamm), "E" (Ersatz), "F" (Stamm after three starts). */
   status: string;
-  /** Start average from the previous season. 0 when the DSB has none. */
+  /**
+   * Average shown in the official list: the previous season's at first, replaced by the season
+   * average of the last official recalculation once the shooter has results. 0 when the DSB has none.
+   */
   startAverage: number;
-  /** Result per match day, 0 = did not shoot. */
+  /** Result per match of the team, 0 = did not shoot. While a match is running this is the running total. */
   results: number[];
 }
 
