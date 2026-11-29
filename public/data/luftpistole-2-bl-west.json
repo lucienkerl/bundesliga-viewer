@@ -10,8 +10,8 @@
   {
    "rank": 1,
    "team": "SSG Teutoburger Wald",
-   "singlePoints": "14:6",
-   "teamPoints": "8:0"
+   "singlePoints": "18:7",
+   "teamPoints": "10:0"
   },
   {
    "rank": 2,
@@ -27,21 +27,21 @@
   },
   {
    "rank": 4,
-   "team": "Polizei SC Dinslaken",
-   "singlePoints": "10:10",
-   "teamPoints": "4:4"
-  },
-  {
-   "rank": 5,
    "team": "SV Tell Rückingen",
    "singlePoints": "9:11",
    "teamPoints": "4:4"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "team": "SV Hettenhausen",
    "singlePoints": "9:11",
    "teamPoints": "4:4"
+  },
+  {
+   "rank": 6,
+   "team": "Polizei SC Dinslaken",
+   "singlePoints": "11:14",
+   "teamPoints": "4:6"
   },
   {
    "rank": 7,
@@ -2546,145 +2546,145 @@
        "time": "14:15",
        "home": "SSG Teutoburger Wald",
        "away": "Polizei SC Dinslaken",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1860,
+       "awayRings": 1807,
+       "homePoints": 4,
+       "awayPoints": 1,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Kimla, Olga",
+          "total": 368,
           "series": [
-           0,
-           0,
-           0,
-           0
+           91,
+           92,
+           91,
+           94
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Bruns, Eike",
+          "total": 372,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           96,
+           95,
+           89
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Arrighi, Luca",
+          "total": 379,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           94,
+           95,
+           92
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Klump, Sascha",
+          "total": 366,
           "series": [
-           0,
-           0,
-           0,
-           0
+           93,
+           85,
+           96,
+           92
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Krause, Stefan",
+          "total": 373,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           94,
+           94,
+           93
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Sersch, Philipp",
+          "total": 360,
           "series": [
-           0,
-           0,
-           0,
-           0
+           90,
+           89,
+           91,
+           90
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Münster, Frederik-Niklas",
+          "total": 372,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           94,
+           94,
+           92
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Beuth, Dirk",
+          "total": 367,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           92,
+           89,
+           94
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Schröder, Nikolas",
+          "total": 368,
           "series": [
-           0,
-           0,
-           0,
-           0
+           91,
+           93,
+           89,
+           95
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Korte, Andreas",
+          "total": 342,
           "series": [
-           0,
-           0,
-           0,
-           0
+           84,
+           82,
+           91,
+           85
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -4917,215 +4917,6 @@
    }
   },
   {
-   "name": "Polizei SC Dinslaken",
-   "setlist": {
-    "updatedAt": "2026-11-26T13:43",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Thünemann, Florian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 374,
-      "results": [
-       0,
-       0,
-       374,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Bruns, Eike",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 369.33,
-      "results": [
-       368,
-       370,
-       370,
-       370,
-       372,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Klump, Sascha",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 367.33,
-      "results": [
-       373,
-       363,
-       366,
-       377,
-       366,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Sersch, Philipp",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 365,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       360,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Beuth, Dirk",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 356,
-      "results": [
-       349,
-       363,
-       0,
-       358,
-       367,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Rühl, Marion",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 349.5,
-      "results": [
-       0,
-       0,
-       0,
-       345,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Freise, Stefan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 349,
-      "results": [
-       349,
-       353,
-       345,
-       348,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Koch, Kirstin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 349,
-      "results": [
-       355,
-       343,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Korte, Andreas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 342,
-      "results": [
-       0,
-       0,
-       342,
-       0,
-       342,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Joachim, Dennis",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "König, Sascha",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Decker, Stefan",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/201EF92E-666E-4DA5-B928-8E21E8D04AFE/3041",
-   "club": {
-    "name": "Polizei SC Dinslaken e.V. - SpSch",
-    "federation": "Rheinischer Schützenbund",
-    "street": "Am Stadtbad 1",
-    "city": "46537 Dinslaken",
-    "website": "https://www.pssc-dinslaken.de",
-    "logo": "logos/F3E078E5-8DF3-42B2-95C3-D9F102F9094B.webp"
-   }
-  },
-  {
    "name": "SV Tell Rückingen",
    "setlist": {
     "updatedAt": "2026-11-26T13:42",
@@ -5413,6 +5204,215 @@
     "city": "36129 Gersfeld-Hettenhausen",
     "website": "https://schuetenverein-hettenhausen.de",
     "logo": "logos/212D0D20-3925-4886-BD1D-45788113F523.webp"
+   }
+  },
+  {
+   "name": "Polizei SC Dinslaken",
+   "setlist": {
+    "updatedAt": "2026-11-26T13:43",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Thünemann, Florian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 374,
+      "results": [
+       0,
+       0,
+       374,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Bruns, Eike",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 369.33,
+      "results": [
+       368,
+       370,
+       370,
+       370,
+       372,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Klump, Sascha",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 367.33,
+      "results": [
+       373,
+       363,
+       366,
+       377,
+       366,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Sersch, Philipp",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 365,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       360,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Beuth, Dirk",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 356,
+      "results": [
+       349,
+       363,
+       0,
+       358,
+       367,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Rühl, Marion",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 349.5,
+      "results": [
+       0,
+       0,
+       0,
+       345,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Freise, Stefan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 349,
+      "results": [
+       349,
+       353,
+       345,
+       348,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Koch, Kirstin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 349,
+      "results": [
+       355,
+       343,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Korte, Andreas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 342,
+      "results": [
+       0,
+       0,
+       342,
+       0,
+       342,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Joachim, Dennis",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "König, Sascha",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Decker, Stefan",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/201EF92E-666E-4DA5-B928-8E21E8D04AFE/3041",
+   "club": {
+    "name": "Polizei SC Dinslaken e.V. - SpSch",
+    "federation": "Rheinischer Schützenbund",
+    "street": "Am Stadtbad 1",
+    "city": "46537 Dinslaken",
+    "website": "https://www.pssc-dinslaken.de",
+    "logo": "logos/F3E078E5-8DF3-42B2-95C3-D9F102F9094B.webp"
    }
   },
   {
