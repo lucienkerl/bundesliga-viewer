@@ -22,13 +22,13 @@
   {
    "rank": 3,
    "team": "Sgi Waldenburg",
-   "singlePoints": "24:11",
+   "singlePoints": "25:10",
    "teamPoints": "12:2"
   },
   {
    "rank": 4,
    "team": "FSG Kempten 1",
-   "singlePoints": "22:13",
+   "singlePoints": "24:11",
    "teamPoints": "12:2"
   },
   {
@@ -40,7 +40,7 @@
   {
    "rank": 6,
    "team": "KKS Hambrücken",
-   "singlePoints": "18:17",
+   "singlePoints": "17:18",
    "teamPoints": "6:8"
   },
   {
@@ -52,7 +52,7 @@
   {
    "rank": 8,
    "team": "HSG München",
-   "singlePoints": "15:20",
+   "singlePoints": "13:22",
    "teamPoints": "4:10"
   },
   {
@@ -5878,38 +5878,38 @@
        "time": "13:00",
        "home": "KKS Hambrücken",
        "away": "Sgi Waldenburg",
-       "homeRings": 1506,
-       "awayRings": 1621,
-       "homePoints": 2,
-       "awayPoints": 3,
+       "homeRings": 1880,
+       "awayRings": 1908,
+       "homePoints": 1,
+       "awayPoints": 4,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Walter, Robin",
-          "total": 287,
+          "total": 385,
           "series": [
            96,
            95,
            96,
-           0
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Vennekamp, Doreen",
-          "total": 288,
+          "total": 384,
           "series": [
            96,
            97,
            95,
-           0
+           96
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 2,
@@ -5926,28 +5926,28 @@
          },
          "away": {
           "name": "Tarhan, Sevval Ilayda",
-          "total": 284,
+          "total": 380,
           "series": [
            95,
            94,
            95,
-           0
+           96
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Becker, Celina Maria Paula",
-          "total": 280,
+          "total": 373,
           "series": [
            93,
            92,
            95,
-           0
+           93
           ],
           "shootOff": null
          },
@@ -5969,39 +5969,39 @@
          "position": 4,
          "home": {
           "name": "Fries, Hugo",
-          "total": 288,
+          "total": 377,
           "series": [
            95,
            96,
            97,
-           0
+           89
           ],
-          "shootOff": null
+          "shootOff": 9
          },
          "away": {
           "name": "Backes, Tobias",
-          "total": 282,
+          "total": 377,
           "series": [
            94,
            95,
            93,
-           0
+           95
           ],
-          "shootOff": null
+          "shootOff": 10
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Wußler, Marco",
-          "total": 273,
+          "total": 367,
           "series": [
            90,
            92,
            91,
-           0
+           94
           ],
           "shootOff": null
          },
@@ -6332,33 +6332,33 @@
        "time": "13:00",
        "home": "FSG Kempten 1",
        "away": "HSG München",
-       "homeRings": 1237,
-       "awayRings": 1391,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 1892,
+       "awayRings": 1858,
+       "homePoints": 5,
+       "awayPoints": 0,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Heise, Michael",
-          "total": 288,
+          "total": 383,
           "series": [
            96,
            95,
            97,
-           0
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Duneva, Adiel",
-          "total": 282,
+          "total": 378,
           "series": [
            95,
            94,
            93,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -6369,23 +6369,23 @@
          "position": 2,
          "home": {
           "name": "Fait, Alessandra",
-          "total": 288,
+          "total": 381,
           "series": [
            95,
            95,
            98,
-           0
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Martin, Andreas",
-          "total": 285,
+          "total": 380,
           "series": [
            97,
            95,
            93,
-           0
+           95
           ],
           "shootOff": null
          },
@@ -6396,23 +6396,23 @@
          "position": 3,
          "home": {
           "name": "Rinn, Marcel",
-          "total": 282,
+          "total": 373,
           "series": [
            96,
            91,
            95,
-           0
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Polischuk, Maria",
-          "total": 273,
+          "total": 361,
           "series": [
            96,
            90,
            87,
-           0
+           88
           ],
           "shootOff": null
          },
@@ -6423,55 +6423,55 @@
          "position": 4,
          "home": {
           "name": "Heise, Andreas",
-          "total": 191,
+          "total": 381,
           "series": [
            97,
            94,
-           0,
-           0
+           96,
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Adels, Nina",
-          "total": 281,
+          "total": 376,
           "series": [
            96,
            92,
            93,
-           0
+           95
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Veser, Adrian",
-          "total": 188,
+          "total": 374,
           "series": [
            96,
            92,
-           0,
-           0
+           94,
+           92
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schütt, Carsten",
-          "total": 270,
+          "total": 363,
           "series": [
            88,
            92,
            90,
-           0
+           93
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         }
        ]
       }
@@ -10709,7 +10709,7 @@
        384,
        379,
        383,
-       288,
+       384,
        0,
        0,
        0,
@@ -10729,7 +10729,7 @@
        0,
        0,
        385,
-       284,
+       380,
        0,
        0,
        0,
@@ -10769,7 +10769,7 @@
        369,
        384,
        377,
-       282,
+       377,
        0,
        0,
        0,
@@ -10966,7 +10966,7 @@
        375,
        383,
        377,
-       288,
+       383,
        0,
        0,
        0,
@@ -10986,7 +10986,7 @@
        0,
        0,
        377,
-       288,
+       381,
        0,
        0,
        0,
@@ -11006,7 +11006,7 @@
        375,
        380,
        375,
-       282,
+       373,
        0,
        0,
        0,
@@ -11026,7 +11026,7 @@
        374,
        371,
        373,
-       191,
+       381,
        0,
        0,
        0,
@@ -11066,7 +11066,7 @@
        371,
        378,
        369,
-       188,
+       374,
        0,
        0,
        0,
@@ -11480,7 +11480,7 @@
        0,
        371,
        377,
-       288,
+       377,
        0,
        0,
        0,
@@ -11974,7 +11974,7 @@
        0,
        0,
        368,
-       282,
+       378,
        0,
        0,
        0,
@@ -11994,7 +11994,7 @@
        377,
        375,
        376,
-       285,
+       380,
        0,
        0,
        0,
@@ -12014,7 +12014,7 @@
        368,
        380,
        370,
-       273,
+       361,
        0,
        0,
        0,
@@ -12034,7 +12034,7 @@
        366,
        365,
        372,
-       281,
+       376,
        0,
        0,
        0,
@@ -12114,7 +12114,7 @@
        362,
        364,
        358,
-       270,
+       363,
        0,
        0,
        0,
