@@ -52,19 +52,19 @@
   {
    "rank": 8,
    "team": "SV Schirumer Leegmoor",
-   "singlePoints": "16:18",
+   "singlePoints": "16:19",
    "teamPoints": "6:8"
   },
   {
    "rank": 9,
    "team": "Spsch Raesfeld",
-   "singlePoints": "13:22",
-   "teamPoints": "4:10"
+   "singlePoints": "14:20",
+   "teamPoints": "6:8"
   },
   {
    "rank": 10,
    "team": "SSV Fahrdorf",
-   "singlePoints": "12:22",
+   "singlePoints": "13:22",
    "teamPoints": "4:10"
   },
   {
@@ -76,8 +76,8 @@
   {
    "rank": 12,
    "team": "SV Lindwedel",
-   "singlePoints": "11:24",
-   "teamPoints": "2:12"
+   "singlePoints": "9:25",
+   "teamPoints": "0:14"
   }
  ],
  "matchDays": [
@@ -5582,31 +5582,31 @@
        "time": "10:00",
        "home": "SV Schirumer Leegmoor",
        "away": "SSV Fahrdorf",
-       "homeRings": 549,
-       "awayRings": 528,
+       "homeRings": 1287,
+       "awayRings": 1273,
        "homePoints": 3,
-       "awayPoints": 1,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Nooij, Sander",
-          "total": 94,
+          "total": 282,
           "series": [
            94,
-           0,
-           0,
+           95,
+           93,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hansen, Jonas Kofoed",
-          "total": 84,
+          "total": 178,
           "series": [
            84,
-           0,
+           94,
            0,
            0
           ],
@@ -5619,10 +5619,10 @@
          "position": 2,
          "home": {
           "name": "Stürken, Marcel",
-          "total": 89,
+          "total": 186,
           "series": [
            89,
-           0,
+           97,
            0,
            0
           ],
@@ -5630,11 +5630,11 @@
          },
          "away": {
           "name": "Buchwald, Tjark Wolfgang",
-          "total": 91,
+          "total": 277,
           "series": [
            91,
-           0,
-           0,
+           92,
+           94,
            0
           ],
           "shootOff": null
@@ -5646,49 +5646,49 @@
          "position": 3,
          "home": {
           "name": "Grünhoff, Dennis",
-          "total": 91,
+          "total": 273,
           "series": [
            91,
-           0,
-           0,
+           91,
+           91,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Wehage Strandgaard, Emil Mark",
-          "total": 91,
+          "total": 184,
           "series": [
            91,
-           0,
+           93,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Ritter, Maik",
-          "total": 95,
+          "total": 279,
           "series": [
            95,
-           0,
-           0,
+           86,
+           98,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Sahakian, Gagik",
-          "total": 88,
+          "total": 271,
           "series": [
            88,
-           0,
-           0,
+           93,
+           90,
            0
           ],
           "shootOff": null
@@ -5700,28 +5700,28 @@
          "position": 5,
          "home": {
           "name": "Lüken, Thomas",
-          "total": 180,
+          "total": 267,
           "series": [
            89,
            91,
-           0,
+           87,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Vollertsen, Stefan",
-          "total": 174,
+          "total": 363,
           "series": [
            85,
            89,
-           0,
-           0
+           94,
+           95
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         }
        ]
       },
@@ -6036,32 +6036,32 @@
        "time": "10:00",
        "home": "SV Lindwedel",
        "away": "Spsch Raesfeld",
-       "homeRings": 557,
-       "awayRings": 458,
-       "homePoints": 4,
-       "awayPoints": 1,
+       "homeRings": 1485,
+       "awayRings": 1477,
+       "homePoints": 2,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Wilkens, Boris",
-          "total": 96,
+          "total": 287,
           "series": [
            96,
-           0,
-           0,
+           96,
+           95,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Alimoglu, Abdullah Ömer",
-          "total": 95,
+          "total": 283,
           "series": [
            95,
-           0,
-           0,
+           94,
+           94,
            0
           ],
           "shootOff": null
@@ -6073,22 +6073,22 @@
          "position": 2,
          "home": {
           "name": "Schulz, Jascha",
-          "total": 87,
+          "total": 274,
           "series": [
            87,
-           0,
-           0,
+           94,
+           93,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Koch, Leon Philipp",
-          "total": 93,
+          "total": 282,
           "series": [
            93,
-           0,
-           0,
+           97,
+           92,
            0
           ],
           "shootOff": null
@@ -6100,76 +6100,76 @@
          "position": 3,
          "home": {
           "name": "Bittner, Michael",
-          "total": 186,
+          "total": 281,
           "series": [
            91,
            95,
-           0,
+           95,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Reichelt, Nadine",
-          "total": 93,
+          "total": 281,
           "series": [
            93,
-           0,
-           0,
+           95,
+           93,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 1,
+         "homePoint": 0,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Horstmann, Tim",
-          "total": 93,
+          "total": 279,
           "series": [
            93,
-           0,
-           0,
+           92,
+           94,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Ley, Manfred",
-          "total": 86,
+          "total": 358,
           "series": [
            86,
-           0,
-           0,
-           0
+           92,
+           87,
+           93
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Knaack, Thomas",
-          "total": 95,
+          "total": 364,
           "series": [
            95,
-           0,
-           0,
-           0
+           85,
+           89,
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Ermes, Andrè",
-          "total": 91,
+          "total": 273,
           "series": [
            91,
-           0,
-           0,
+           89,
+           93,
            0
           ],
           "shootOff": null
@@ -11854,7 +11854,7 @@
        378,
        382,
        374,
-       94,
+       282,
        0,
        0,
        0,
@@ -11874,7 +11874,7 @@
        370,
        380,
        370,
-       89,
+       186,
        0,
        0,
        0,
@@ -11894,7 +11894,7 @@
        364,
        373,
        376,
-       91,
+       273,
        0,
        0,
        0,
@@ -11914,7 +11914,7 @@
        363,
        365,
        363,
-       95,
+       279,
        0,
        0,
        0,
@@ -11954,7 +11954,7 @@
        364,
        364,
        367,
-       180,
+       267,
        0,
        0,
        0,
@@ -12071,7 +12071,7 @@
        0,
        0,
        373,
-       95,
+       283,
        0,
        0,
        0,
@@ -12111,7 +12111,7 @@
        0,
        370,
        0,
-       93,
+       282,
        0,
        0,
        0,
@@ -12151,7 +12151,7 @@
        366,
        361,
        373,
-       93,
+       281,
        0,
        0,
        0,
@@ -12171,7 +12171,7 @@
        356,
        0,
        371,
-       86,
+       358,
        0,
        0,
        0,
@@ -12271,7 +12271,7 @@
        354,
        362,
        366,
-       91,
+       273,
        0,
        0,
        0,
@@ -12348,7 +12348,7 @@
        379,
        370,
        371,
-       84,
+       178,
        0,
        0,
        0,
@@ -12368,7 +12368,7 @@
        366,
        362,
        369,
-       91,
+       277,
        0,
        0,
        0,
@@ -12388,7 +12388,7 @@
        0,
        370,
        368,
-       91,
+       184,
        0,
        0,
        0,
@@ -12428,7 +12428,7 @@
        0,
        364,
        368,
-       88,
+       271,
        0,
        0,
        0,
@@ -12448,7 +12448,7 @@
        354,
        364,
        366,
-       174,
+       363,
        0,
        0,
        0,
@@ -12782,7 +12782,7 @@
        371,
        374,
        0,
-       96,
+       287,
        0,
        0,
        0,
@@ -12802,7 +12802,7 @@
        367,
        366,
        377,
-       87,
+       274,
        0,
        0,
        0,
@@ -12822,7 +12822,7 @@
        361,
        372,
        371,
-       186,
+       281,
        0,
        0,
        0,
@@ -12862,7 +12862,7 @@
        0,
        360,
        363,
-       93,
+       279,
        0,
        0,
        0,
@@ -12882,7 +12882,7 @@
        0,
        360,
        366,
-       95,
+       364,
        0,
        0,
        0,
