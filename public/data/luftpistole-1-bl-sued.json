@@ -33,21 +33,21 @@
   },
   {
    "rank": 5,
-   "team": "SGi Ludwigsburg",
-   "singlePoints": "19:16",
-   "teamPoints": "8:6"
-  },
-  {
-   "rank": 6,
    "team": "KKS Hambrücken",
    "singlePoints": "16:14",
    "teamPoints": "6:6"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "team": "SSG RWS Fürth",
    "singlePoints": "14:16",
    "teamPoints": "6:6"
+  },
+  {
+   "rank": 7,
+   "team": "SGi Ludwigsburg",
+   "singlePoints": "17:18",
+   "teamPoints": "6:8"
   },
   {
    "rank": 8,
@@ -64,20 +64,20 @@
   {
    "rank": 10,
    "team": "SG 1928 Glattbach",
-   "singlePoints": "10:25",
-   "teamPoints": "2:12"
+   "singlePoints": "12:23",
+   "teamPoints": "4:10"
   },
   {
    "rank": 11,
    "team": "SV Hubertus Hitzhofen-Oberzell",
-   "singlePoints": "10:20",
-   "teamPoints": "0:12"
+   "singlePoints": "14:21",
+   "teamPoints": "2:12"
   },
   {
    "rank": 12,
    "team": "SV Willmandingen",
-   "singlePoints": "3:27",
-   "teamPoints": "0:12"
+   "singlePoints": "4:31",
+   "teamPoints": "0:14"
   }
  ],
  "matchDays": [
@@ -5582,31 +5582,31 @@
        "time": "10:00",
        "home": "SG 1928 Glattbach",
        "away": "SGi Ludwigsburg",
-       "homeRings": 365,
-       "awayRings": 285,
-       "homePoints": 2,
-       "awayPoints": 3,
+       "homeRings": 925,
+       "awayRings": 567,
+       "homePoints": 4,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Kunkel, Leon",
-          "total": 0,
+          "total": 96,
           "series": [
            0,
            0,
-           0,
+           96,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Zechmeister, Richard",
-          "total": 92,
+          "total": 185,
           "series": [
            92,
-           0,
+           93,
            0,
            0
           ],
@@ -5619,10 +5619,10 @@
          "position": 2,
          "home": {
           "name": "Junker, Katharina",
-          "total": 94,
+          "total": 186,
           "series": [
            94,
-           0,
+           92,
            0,
            0
           ],
@@ -5630,9 +5630,9 @@
          },
          "away": {
           "name": "Hlousek, Julia",
-          "total": 0,
+          "total": 93,
           "series": [
-           0,
+           93,
            0,
            0,
            0
@@ -5646,10 +5646,10 @@
          "position": 3,
          "home": {
           "name": "Ruckerbauer, Mathias",
-          "total": 92,
+          "total": 186,
           "series": [
            92,
-           0,
+           94,
            0,
            0
           ],
@@ -5673,37 +5673,37 @@
          "position": 4,
          "home": {
           "name": "Drawert, Carolin",
-          "total": 89,
+          "total": 276,
           "series": [
            89,
-           0,
-           0,
+           92,
+           95,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kerl, Lucien",
-          "total": 95,
+          "total": 191,
           "series": [
            95,
-           0,
+           96,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Geyer, Christian",
-          "total": 90,
+          "total": 181,
           "series": [
            90,
-           0,
+           91,
            0,
            0
           ],
@@ -5720,8 +5720,8 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         }
        ]
       },
@@ -6036,20 +6036,20 @@
        "time": "10:00",
        "home": "SV Willmandingen",
        "away": "SV Hubertus Hitzhofen-Oberzell",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 913,
+       "awayRings": 1197,
+       "homePoints": 1,
+       "awayPoints": 4,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Singvogel, Thomas",
-          "total": 0,
+          "total": 181,
           "series": [
-           0,
-           0,
+           90,
+           91,
            0,
            0
           ],
@@ -6057,26 +6057,26 @@
          },
          "away": {
           "name": "Mastrovalerio, Matteo",
-          "total": 0,
+          "total": 184,
           "series": [
-           0,
-           0,
+           92,
+           92,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Nicolussi, Peter",
-          "total": 0,
+          "total": 183,
           "series": [
-           0,
-           0,
+           91,
+           92,
            0,
            0
           ],
@@ -6084,26 +6084,26 @@
          },
          "away": {
           "name": "Fröhlich, Paul",
-          "total": 0,
+          "total": 184,
           "series": [
-           0,
-           0,
+           88,
+           96,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Lakner, Thomas",
-          "total": 0,
+          "total": 185,
           "series": [
-           0,
-           0,
+           92,
+           93,
            0,
            0
           ],
@@ -6111,26 +6111,26 @@
          },
          "away": {
           "name": "Strubel, Nils",
-          "total": 0,
+          "total": 373,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           92,
+           92,
+           92
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Christner, Leonie",
-          "total": 0,
+          "total": 181,
           "series": [
-           0,
-           0,
+           91,
+           90,
            0,
            0
           ],
@@ -6138,26 +6138,26 @@
          },
          "away": {
           "name": "Gruber, Kilian",
-          "total": 0,
+          "total": 180,
           "series": [
-           0,
-           0,
+           89,
+           91,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Zipperer, Robert",
-          "total": 0,
+          "total": 183,
           "series": [
-           0,
-           0,
+           90,
+           93,
            0,
            0
           ],
@@ -6165,17 +6165,17 @@
          },
          "away": {
           "name": "Negler, Stefan",
-          "total": 0,
+          "total": 276,
           "series": [
-           0,
-           0,
-           0,
+           89,
+           95,
+           92,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -11146,263 +11146,6 @@
    }
   },
   {
-   "name": "SGi Ludwigsburg",
-   "setlist": {
-    "updatedAt": "2026-11-15T08:04",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Voutilainen, Sampo",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 385.5,
-      "results": [
-       0,
-       0,
-       383,
-       388,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Goberville, Celine",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 385.33,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Zechmeister, Richard",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 378.88,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       378,
-       92,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Hlousek, Julia",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 377,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       377,
-       370,
-       93,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Spinella, Massimo",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 377,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       377,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Schmidt, Florian Daniel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 373.6,
-      "results": [
-       380,
-       375,
-       381,
-       364,
-       368,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Reitz, Florian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 372.6,
-      "results": [
-       376,
-       373,
-       369,
-       368,
-       377,
-       371,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Kerl, Lucien",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 372.25,
-      "results": [
-       376,
-       374,
-       369,
-       370,
-       0,
-       372,
-       95,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Miklis, André",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 371.5,
-      "results": [
-       379,
-       358,
-       375,
-       374,
-       0,
-       381,
-       98,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Goberville, Sandrine",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 371,
-      "results": [
-       373,
-       369,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Müller, Emanuel",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 367,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Potteck, René",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 361,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       361,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/8AC99A6C-1544-436B-BA8D-54AB8EF27BBE/3038",
-   "club": {
-    "name": "SGi Ludwigsburg",
-    "federation": "Württembergischer Schützenverband",
-    "street": "Kugelberg 28A",
-    "city": "71642 Ludwigsburg",
-    "website": "https://www.sgi-lb.de",
-    "logo": "logos/51B1A46C-6297-4F4B-A854-C4D2E21E8C0C.webp"
-   }
-  },
-  {
    "name": "KKS Hambrücken",
    "setlist": {
     "updatedAt": "2026-11-15T08:04",
@@ -11874,6 +11617,263 @@
     "city": "90765 Fürth",
     "website": "https://SSG-RWS.de",
     "logo": "logos/9589D065-C286-4EA5-AB9C-8BE877909902.webp"
+   }
+  },
+  {
+   "name": "SGi Ludwigsburg",
+   "setlist": {
+    "updatedAt": "2026-11-15T08:04",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Voutilainen, Sampo",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 385.5,
+      "results": [
+       0,
+       0,
+       383,
+       388,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Goberville, Celine",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 385.33,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Zechmeister, Richard",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 378.88,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       378,
+       185,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Hlousek, Julia",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 377,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       377,
+       370,
+       93,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Spinella, Massimo",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 377,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       377,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Schmidt, Florian Daniel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 373.6,
+      "results": [
+       380,
+       375,
+       381,
+       364,
+       368,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Reitz, Florian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 372.6,
+      "results": [
+       376,
+       373,
+       369,
+       368,
+       377,
+       371,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Kerl, Lucien",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 372.25,
+      "results": [
+       376,
+       374,
+       369,
+       370,
+       0,
+       372,
+       191,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Miklis, André",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 371.5,
+      "results": [
+       379,
+       358,
+       375,
+       374,
+       0,
+       381,
+       98,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Goberville, Sandrine",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 371,
+      "results": [
+       373,
+       369,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Müller, Emanuel",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 367,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Potteck, René",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 361,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       361,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/8AC99A6C-1544-436B-BA8D-54AB8EF27BBE/3038",
+   "club": {
+    "name": "SGi Ludwigsburg",
+    "federation": "Württembergischer Schützenverband",
+    "street": "Kugelberg 28A",
+    "city": "71642 Ludwigsburg",
+    "website": "https://www.sgi-lb.de",
+    "logo": "logos/51B1A46C-6297-4F4B-A854-C4D2E21E8C0C.webp"
    }
   },
   {
@@ -12368,7 +12368,7 @@
        368,
        376,
        377,
-       0,
+       96,
        0,
        0,
        0,
@@ -12388,7 +12388,7 @@
        0,
        365,
        364,
-       94,
+       186,
        0,
        0,
        0,
@@ -12408,7 +12408,7 @@
        371,
        371,
        380,
-       92,
+       186,
        0,
        0,
        0,
@@ -12428,7 +12428,7 @@
        371,
        359,
        365,
-       89,
+       276,
        0,
        0,
        0,
@@ -12448,7 +12448,7 @@
        0,
        0,
        0,
-       90,
+       181,
        0,
        0,
        0,
@@ -12585,7 +12585,7 @@
        381,
        379,
        379,
-       92,
+       184,
        0,
        0,
        0,
@@ -12605,7 +12605,7 @@
        378,
        375,
        380,
-       88,
+       184,
        0,
        0,
        0,
@@ -12645,7 +12645,7 @@
        367,
        379,
        370,
-       97,
+       373,
        0,
        0,
        0,
@@ -12665,7 +12665,7 @@
        367,
        0,
        370,
-       89,
+       180,
        0,
        0,
        0,
@@ -12685,7 +12685,7 @@
        370,
        366,
        361,
-       89,
+       276,
        0,
        0,
        0,
@@ -12818,7 +12818,7 @@
        369,
        369,
        367,
-       90
+       181
       ]
      },
      {
@@ -12850,7 +12850,7 @@
        0,
        368,
        379,
-       91
+       183
       ]
      },
      {
@@ -12866,7 +12866,7 @@
        0,
        0,
        367,
-       92
+       185
       ]
      },
      {
@@ -12898,7 +12898,7 @@
        0,
        0,
        0,
-       91
+       181
       ]
      },
      {
@@ -12930,7 +12930,7 @@
        362,
        366,
        364,
-       90
+       183
       ]
      },
      {

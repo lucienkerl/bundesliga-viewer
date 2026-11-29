@@ -52,19 +52,19 @@
   {
    "rank": 8,
    "team": "SV Schirumer Leegmoor",
-   "singlePoints": "13:17",
-   "teamPoints": "4:8"
+   "singlePoints": "16:18",
+   "teamPoints": "6:8"
   },
   {
    "rank": 9,
-   "team": "SSV Fahrdorf",
-   "singlePoints": "11:19",
-   "teamPoints": "4:8"
+   "team": "Spsch Raesfeld",
+   "singlePoints": "13:22",
+   "teamPoints": "4:10"
   },
   {
    "rank": 10,
-   "team": "Spsch Raesfeld",
-   "singlePoints": "13:21",
+   "team": "SSV Fahrdorf",
+   "singlePoints": "12:22",
    "teamPoints": "4:10"
   },
   {
@@ -76,7 +76,7 @@
   {
    "rank": 12,
    "team": "SV Lindwedel",
-   "singlePoints": "10:24",
+   "singlePoints": "11:24",
    "teamPoints": "2:12"
   }
  ],
@@ -5582,19 +5582,19 @@
        "time": "10:00",
        "home": "SV Schirumer Leegmoor",
        "away": "SSV Fahrdorf",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 549,
+       "awayRings": 528,
+       "homePoints": 3,
+       "awayPoints": 1,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Nooij, Sander",
-          "total": 0,
+          "total": 94,
           "series": [
-           0,
+           94,
            0,
            0,
            0
@@ -5603,25 +5603,25 @@
          },
          "away": {
           "name": "Hansen, Jonas Kofoed",
-          "total": 0,
+          "total": 84,
           "series": [
-           0,
+           84,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Stürken, Marcel",
-          "total": 0,
+          "total": 89,
           "series": [
-           0,
+           89,
            0,
            0,
            0
@@ -5630,9 +5630,9 @@
          },
          "away": {
           "name": "Buchwald, Tjark Wolfgang",
-          "total": 0,
+          "total": 91,
           "series": [
-           0,
+           91,
            0,
            0,
            0
@@ -5640,15 +5640,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Grünhoff, Dennis",
-          "total": 0,
+          "total": 91,
           "series": [
-           0,
+           91,
            0,
            0,
            0
@@ -5657,9 +5657,9 @@
          },
          "away": {
           "name": "Wehage Strandgaard, Emil Mark",
-          "total": 0,
+          "total": 91,
           "series": [
-           0,
+           91,
            0,
            0,
            0
@@ -5673,9 +5673,9 @@
          "position": 4,
          "home": {
           "name": "Ritter, Maik",
-          "total": 0,
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
@@ -5684,26 +5684,26 @@
          },
          "away": {
           "name": "Sahakian, Gagik",
-          "total": 0,
+          "total": 88,
           "series": [
-           0,
+           88,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Lüken, Thomas",
-          "total": 0,
+          "total": 180,
           "series": [
-           0,
-           0,
+           89,
+           91,
            0,
            0
           ],
@@ -5711,16 +5711,16 @@
          },
          "away": {
           "name": "Vollertsen, Stefan",
-          "total": 0,
+          "total": 174,
           "series": [
-           0,
-           0,
+           85,
+           89,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -6036,9 +6036,9 @@
        "time": "10:00",
        "home": "SV Lindwedel",
        "away": "Spsch Raesfeld",
-       "homeRings": 282,
-       "awayRings": 86,
-       "homePoints": 3,
+       "homeRings": 557,
+       "awayRings": 458,
+       "homePoints": 4,
        "awayPoints": 1,
        "played": true,
        "pairs": [
@@ -6057,9 +6057,9 @@
          },
          "away": {
           "name": "Alimoglu, Abdullah Ömer",
-          "total": 0,
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
@@ -6073,9 +6073,9 @@
          "position": 2,
          "home": {
           "name": "Schulz, Jascha",
-          "total": 0,
+          "total": 87,
           "series": [
-           0,
+           87,
            0,
            0,
            0
@@ -6084,9 +6084,9 @@
          },
          "away": {
           "name": "Koch, Leon Philipp",
-          "total": 0,
+          "total": 93,
           "series": [
-           0,
+           93,
            0,
            0,
            0
@@ -6094,16 +6094,16 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Bittner, Michael",
-          "total": 91,
+          "total": 186,
           "series": [
            91,
-           0,
+           95,
            0,
            0
           ],
@@ -6111,9 +6111,9 @@
          },
          "away": {
           "name": "Reichelt, Nadine",
-          "total": 0,
+          "total": 93,
           "series": [
-           0,
+           93,
            0,
            0,
            0
@@ -6127,9 +6127,9 @@
          "position": 4,
          "home": {
           "name": "Horstmann, Tim",
-          "total": 0,
+          "total": 93,
           "series": [
-           0,
+           93,
            0,
            0,
            0
@@ -6147,8 +6147,8 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 5,
@@ -6165,9 +6165,9 @@
          },
          "away": {
           "name": "Ermes, Andrè",
-          "total": 0,
+          "total": 91,
           "series": [
-           0,
+           91,
            0,
            0,
            0
@@ -11854,7 +11854,7 @@
        378,
        382,
        374,
-       0,
+       94,
        0,
        0,
        0,
@@ -11874,7 +11874,7 @@
        370,
        380,
        370,
-       0,
+       89,
        0,
        0,
        0,
@@ -11894,7 +11894,7 @@
        364,
        373,
        376,
-       0,
+       91,
        0,
        0,
        0,
@@ -11914,7 +11914,7 @@
        363,
        365,
        363,
-       0,
+       95,
        0,
        0,
        0,
@@ -11954,7 +11954,7 @@
        364,
        364,
        367,
-       0,
+       180,
        0,
        0,
        0,
@@ -12054,223 +12054,6 @@
    }
   },
   {
-   "name": "SSV Fahrdorf",
-   "setlist": {
-    "updatedAt": "2026-11-15T08:04",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Hansen, Jonas Kofoed",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 375.6,
-      "results": [
-       373,
-       376,
-       380,
-       379,
-       370,
-       371,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Buchwald, Tjark Wolfgang",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 371.8,
-      "results": [
-       374,
-       379,
-       378,
-       366,
-       362,
-       369,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Wehage Strandgaard, Emil Mark",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 371,
-      "results": [
-       0,
-       0,
-       372,
-       0,
-       370,
-       368,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Wehage Strandgaard, Michelle",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 365,
-      "results": [
-       362,
-       365,
-       0,
-       368,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Sahakian, Gagik",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 364,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       364,
-       368,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Vollertsen, Stefan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 361.4,
-      "results": [
-       362,
-       363,
-       364,
-       354,
-       364,
-       366,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Lütt, Jana",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 359.25,
-      "results": [
-       353,
-       366,
-       358,
-       360,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Bäcker, Michael",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 344,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Schaarschmidt, Maximilian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Bonander, Anders Alf Mikael",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/C907B9E7-B644-4C48-B0C2-8035D7526569/3036",
-   "club": {
-    "name": "Sportschützen Fahrdorf und Umgebung e.V.",
-    "federation": "Norddeutscher Schützenbund",
-    "street": "Schützenstraße 1",
-    "city": "24857 Fahrdorf",
-    "website": "https://sportschuetzenverein-fahrdorf.de",
-    "logo": "logos/5CB1087D-4164-4720-817E-ACFA012B086F.webp"
-   }
-  },
-  {
    "name": "Spsch Raesfeld",
    "setlist": {
     "updatedAt": "2026-11-15T08:04",
@@ -12288,7 +12071,7 @@
        0,
        0,
        373,
-       0,
+       95,
        0,
        0,
        0,
@@ -12328,7 +12111,7 @@
        0,
        370,
        0,
-       0,
+       93,
        0,
        0,
        0,
@@ -12368,7 +12151,7 @@
        366,
        361,
        373,
-       0,
+       93,
        0,
        0,
        0,
@@ -12488,7 +12271,7 @@
        354,
        362,
        366,
-       0,
+       91,
        0,
        0,
        0,
@@ -12545,6 +12328,223 @@
     "city": "46348 Raesfeld",
     "website": "https://spsch-raesfeld.eu/",
     "logo": "logos/3C7049D1-5E11-42DF-A3D6-D6D29A46E53F.webp"
+   }
+  },
+  {
+   "name": "SSV Fahrdorf",
+   "setlist": {
+    "updatedAt": "2026-11-15T08:04",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Hansen, Jonas Kofoed",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 375.6,
+      "results": [
+       373,
+       376,
+       380,
+       379,
+       370,
+       371,
+       84,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Buchwald, Tjark Wolfgang",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 371.8,
+      "results": [
+       374,
+       379,
+       378,
+       366,
+       362,
+       369,
+       91,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Wehage Strandgaard, Emil Mark",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 371,
+      "results": [
+       0,
+       0,
+       372,
+       0,
+       370,
+       368,
+       91,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Wehage Strandgaard, Michelle",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 365,
+      "results": [
+       362,
+       365,
+       0,
+       368,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Sahakian, Gagik",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 364,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       364,
+       368,
+       88,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Vollertsen, Stefan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 361.4,
+      "results": [
+       362,
+       363,
+       364,
+       354,
+       364,
+       366,
+       174,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Lütt, Jana",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 359.25,
+      "results": [
+       353,
+       366,
+       358,
+       360,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Bäcker, Michael",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 344,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Schaarschmidt, Maximilian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Bonander, Anders Alf Mikael",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/C907B9E7-B644-4C48-B0C2-8035D7526569/3036",
+   "club": {
+    "name": "Sportschützen Fahrdorf und Umgebung e.V.",
+    "federation": "Norddeutscher Schützenbund",
+    "street": "Schützenstraße 1",
+    "city": "24857 Fahrdorf",
+    "website": "https://sportschuetzenverein-fahrdorf.de",
+    "logo": "logos/5CB1087D-4164-4720-817E-ACFA012B086F.webp"
    }
   },
   {
@@ -12802,7 +12802,7 @@
        367,
        366,
        377,
-       0,
+       87,
        0,
        0,
        0,
@@ -12822,7 +12822,7 @@
        361,
        372,
        371,
-       91,
+       186,
        0,
        0,
        0,
@@ -12862,7 +12862,7 @@
        0,
        360,
        363,
-       0,
+       93,
        0,
        0,
        0,
