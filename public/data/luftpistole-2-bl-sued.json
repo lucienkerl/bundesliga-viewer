@@ -16,43 +16,43 @@
   {
    "rank": 2,
    "team": "Bund München",
-   "singlePoints": "18:7",
-   "teamPoints": "8:2"
+   "singlePoints": "22:7",
+   "teamPoints": "10:2"
   },
   {
    "rank": 3,
-   "team": "SG Edelweiß Scheuring 2",
-   "singlePoints": "14:11",
-   "teamPoints": "6:4"
-  },
-  {
-   "rank": 4,
    "team": "Wildbachschützen Landshut",
    "singlePoints": "16:14",
    "teamPoints": "6:6"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "team": "SV Waldkirch",
    "singlePoints": "16:14",
    "teamPoints": "6:6"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "team": "SV Pfeifferhütte",
    "singlePoints": "15:15",
    "teamPoints": "6:6"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "team": "SG 1883 Ebersdorf",
    "singlePoints": "14:16",
    "teamPoints": "6:6"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "team": "HSG München 2",
    "singlePoints": "14:16",
+   "teamPoints": "6:6"
+  },
+  {
+   "rank": 8,
+   "team": "SG Edelweiß Scheuring 2",
+   "singlePoints": "14:15",
    "teamPoints": "6:6"
   },
   {
@@ -4866,19 +4866,19 @@
        "time": "12:30",
        "home": "SG Edelweiß Scheuring 2",
        "away": "Bund München",
-       "homeRings": 0,
-       "awayRings": 0,
+       "homeRings": 449,
+       "awayRings": 555,
        "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "awayPoints": 4,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Ranzinger, Thomas",
+          "total": 90,
           "series": [
-           0,
+           90,
            0,
            0,
            0
@@ -4886,10 +4886,10 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Lehner, Markus",
+          "total": 91,
           "series": [
-           0,
+           91,
            0,
            0,
            0
@@ -4897,15 +4897,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Bösl, Michaela",
+          "total": 89,
           "series": [
-           0,
+           89,
            0,
            0,
            0
@@ -4913,10 +4913,10 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Richter, Carlotta",
+          "total": 97,
           "series": [
-           0,
+           97,
            0,
            0,
            0
@@ -4924,15 +4924,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Balg, Henrik",
+          "total": 90,
           "series": [
-           0,
+           90,
            0,
            0,
            0
@@ -4940,10 +4940,10 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Gruschka, Svenja",
+          "total": 90,
           "series": [
-           0,
+           90,
            0,
            0,
            0
@@ -4956,10 +4956,10 @@
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Maisterl, Fabian",
+          "total": 93,
           "series": [
-           0,
+           93,
            0,
            0,
            0
@@ -4967,26 +4967,26 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Trostl, Michael",
+          "total": 186,
           "series": [
-           0,
-           0,
+           92,
+           94,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Balg, Marco",
+          "total": 87,
           "series": [
-           0,
+           87,
            0,
            0,
            0
@@ -4994,10 +4994,10 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Hilger, Michael",
+          "total": 91,
           "series": [
-           0,
+           91,
            0,
            0,
            0
@@ -5005,7 +5005,7 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       }
@@ -5487,7 +5487,7 @@
         {
          "position": 1,
          "home": {
-          "name": null,
+          "name": "Ruß, Nick",
           "total": 0,
           "series": [
            0,
@@ -5498,7 +5498,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Lipp, Stefan",
           "total": 0,
           "series": [
            0,
@@ -5514,7 +5514,7 @@
         {
          "position": 2,
          "home": {
-          "name": null,
+          "name": "Bäumler, Andreas",
           "total": 0,
           "series": [
            0,
@@ -5525,7 +5525,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Höfl, Kai",
           "total": 0,
           "series": [
            0,
@@ -5541,7 +5541,7 @@
         {
          "position": 3,
          "home": {
-          "name": null,
+          "name": "Kupillas, Stefan",
           "total": 0,
           "series": [
            0,
@@ -5552,7 +5552,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Schwarzbauer, Hans",
           "total": 0,
           "series": [
            0,
@@ -5568,7 +5568,7 @@
         {
          "position": 4,
          "home": {
-          "name": null,
+          "name": "Kraus, Timo",
           "total": 0,
           "series": [
            0,
@@ -5579,7 +5579,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Mayerhofer, Hermann",
           "total": 0,
           "series": [
            0,
@@ -5595,7 +5595,7 @@
         {
          "position": 5,
          "home": {
-          "name": null,
+          "name": "Haberzeth, Lukas",
           "total": 0,
           "series": [
            0,
@@ -5606,7 +5606,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Wingruber, Josef",
           "total": 0,
           "series": [
            0,
@@ -10441,7 +10441,7 @@
        376,
        380,
        365,
-       0,
+       91,
        0,
        0,
        0,
@@ -10461,7 +10461,7 @@
        377,
        374,
        370,
-       0,
+       97,
        0,
        0,
        0,
@@ -10481,7 +10481,7 @@
        370,
        363,
        359,
-       0,
+       90,
        0,
        0,
        0,
@@ -10501,7 +10501,7 @@
        356,
        0,
        368,
-       0,
+       186,
        0,
        0,
        0,
@@ -10541,7 +10541,7 @@
        360,
        363,
        357,
-       0,
+       91,
        0,
        0,
        0,
@@ -10579,243 +10579,6 @@
     "city": "80999 München Ot. Allach",
     "website": "https://www.derbund.de",
     "logo": "logos/F5F74B8B-2D47-4404-B38D-5B1CA68C68D9.webp"
-   }
-  },
-  {
-   "name": "SG Edelweiß Scheuring 2",
-   "setlist": {
-    "updatedAt": "2026-11-23T06:20",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Deroni, Sascha",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 373,
-      "results": [
-       0,
-       0,
-       380,
-       366,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Ranzinger, Thomas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365.4,
-      "results": [
-       367,
-       357,
-       366,
-       366,
-       371,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Bösl, Michaela",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365.2,
-      "results": [
-       357,
-       370,
-       371,
-       369,
-       359,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Balg, Henrik",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 363.8,
-      "results": [
-       364,
-       360,
-       368,
-       359,
-       368,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Maisterl, Fabian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 361.25,
-      "results": [
-       368,
-       361,
-       355,
-       361,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Balg, Marco",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 361,
-      "results": [
-       356,
-       361,
-       0,
-       0,
-       366,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Schupper, Eileen",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 360,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       360,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Samol, Viktoria",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 358.29,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Sauer, Elias",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 351,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Robl, Michael",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 346,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Metrangolo, Carmen",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/44120221-655F-4674-9AF8-108FC3944BBE/3037",
-   "club": {
-    "name": "Edelweiß Scheuring",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Buchenweg 9",
-    "city": "86937 Scheuring",
-    "website": "https://www.edelweiss-scheuring.de",
-    "logo": "logos/344D365C-83B0-41B0-8451-20AC8A6488F9.webp"
    }
   },
   {
@@ -11881,6 +11644,243 @@
     "city": "81379 München",
     "website": "https://www.hauptschuetzen.de",
     "logo": "logos/7AC32355-DE44-4AA1-A690-0169E5CBD39E.webp"
+   }
+  },
+  {
+   "name": "SG Edelweiß Scheuring 2",
+   "setlist": {
+    "updatedAt": "2026-11-23T06:20",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Deroni, Sascha",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 373,
+      "results": [
+       0,
+       0,
+       380,
+       366,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Ranzinger, Thomas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365.4,
+      "results": [
+       367,
+       357,
+       366,
+       366,
+       371,
+       90,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Bösl, Michaela",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365.2,
+      "results": [
+       357,
+       370,
+       371,
+       369,
+       359,
+       89,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Balg, Henrik",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 363.8,
+      "results": [
+       364,
+       360,
+       368,
+       359,
+       368,
+       90,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Maisterl, Fabian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 361.25,
+      "results": [
+       368,
+       361,
+       355,
+       361,
+       0,
+       93,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Balg, Marco",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 361,
+      "results": [
+       356,
+       361,
+       0,
+       0,
+       366,
+       87,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Schupper, Eileen",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 360,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       360,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Samol, Viktoria",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 358.29,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Sauer, Elias",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 351,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Robl, Michael",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 346,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Metrangolo, Carmen",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/44120221-655F-4674-9AF8-108FC3944BBE/3037",
+   "club": {
+    "name": "Edelweiß Scheuring",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Buchenweg 9",
+    "city": "86937 Scheuring",
+    "website": "https://www.edelweiss-scheuring.de",
+    "logo": "logos/344D365C-83B0-41B0-8451-20AC8A6488F9.webp"
    }
   },
   {

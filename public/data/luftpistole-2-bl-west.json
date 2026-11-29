@@ -10,8 +10,8 @@
   {
    "rank": 1,
    "team": "SSG Teutoburger Wald",
-   "singlePoints": "10:5",
-   "teamPoints": "6:0"
+   "singlePoints": "14:6",
+   "teamPoints": "8:0"
   },
   {
    "rank": 2,
@@ -27,14 +27,14 @@
   },
   {
    "rank": 4,
-   "team": "SV Tell Rückingen",
-   "singlePoints": "8:7",
-   "teamPoints": "4:2"
+   "team": "Polizei SC Dinslaken",
+   "singlePoints": "10:10",
+   "teamPoints": "4:4"
   },
   {
    "rank": 5,
-   "team": "Polizei SC Dinslaken",
-   "singlePoints": "10:10",
+   "team": "SV Tell Rückingen",
+   "singlePoints": "9:11",
    "teamPoints": "4:4"
   },
   {
@@ -2076,146 +2076,146 @@
        "time": "11:30",
        "home": "SV Tell Rückingen",
        "away": "SSG Teutoburger Wald",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1814,
+       "awayRings": 1838,
+       "homePoints": 1,
+       "awayPoints": 4,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Borgmann, Liv",
+          "total": 370,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           94,
+           91,
+           93
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Kimla, Olga",
+          "total": 359,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           88,
+           90,
+           89
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Harbach, Thomas",
+          "total": 367,
           "series": [
-           0,
-           0,
-           0,
-           0
+           89,
+           93,
+           92,
+           93
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Arrighi, Luca",
+          "total": 373,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           90,
+           96,
+           95
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Borgmann, Oliver",
+          "total": 367,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           95,
+           89,
+           91
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Krause, Stefan",
+          "total": 371,
           "series": [
-           0,
-           0,
-           0,
-           0
+           93,
+           93,
+           92,
+           93
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Joswig, Yvo",
+          "total": 356,
           "series": [
-           0,
-           0,
-           0,
-           0
+           90,
+           87,
+           93,
+           86
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Münster, Frederik-Niklas",
+          "total": 360,
           "series": [
-           0,
-           0,
-           0,
-           0
+           85,
+           95,
+           87,
+           93
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Sczeburek, Frank",
+          "total": 354,
           "series": [
-           0,
-           0,
-           0,
-           0
+           89,
+           90,
+           89,
+           86
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Meister, Nathalie",
+          "total": 375,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           92,
+           93,
+           94
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       }
@@ -4416,7 +4416,7 @@
        367,
        376,
        370,
-       0,
+       359,
        0,
        0,
        0
@@ -4432,7 +4432,7 @@
        363,
        378,
        0,
-       0,
+       373,
        0,
        0,
        0
@@ -4448,7 +4448,7 @@
        367,
        365,
        374,
-       0,
+       371,
        0,
        0,
        0
@@ -4480,7 +4480,7 @@
        358,
        367,
        360,
-       0,
+       360,
        0,
        0,
        0
@@ -4496,7 +4496,7 @@
        0,
        0,
        0,
-       0,
+       375,
        0,
        0,
        0
@@ -4901,151 +4901,6 @@
    }
   },
   {
-   "name": "SV Tell Rückingen",
-   "setlist": {
-    "updatedAt": "2026-11-26T13:42",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Borgmann, Liv",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 372.67,
-      "results": [
-       373,
-       372,
-       373,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Chwalek, Jens",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 364.33,
-      "results": [
-       371,
-       365,
-       357,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Harbach, Thomas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 364,
-      "results": [
-       368,
-       365,
-       359,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Borgmann, Oliver",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 362.67,
-      "results": [
-       352,
-       366,
-       370,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Joswig, Yvo",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 353,
-      "results": [
-       0,
-       0,
-       353,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Borgmann, Leonhard",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 332.5,
-      "results": [
-       337,
-       328,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Sczeburek, Frank",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Schaaf, Wilhelm",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/E284CD1D-C18B-423D-99DB-FAB7DE058F48/3041",
-   "club": {
-    "name": "SV Tell Rückingen",
-    "federation": "Hessischer Schützenverband",
-    "street": "Hauptstraße 2",
-    "city": "63526 Erlensee",
-    "website": "https://tell-rueckingen.de/",
-    "logo": "logos/0C4322CC-9D7D-4B27-98F8-24E123D3FB80.webp"
-   }
-  },
-  {
    "name": "Polizei SC Dinslaken",
    "setlist": {
     "updatedAt": "2026-11-26T13:43",
@@ -5252,6 +5107,151 @@
     "city": "46537 Dinslaken",
     "website": "https://www.pssc-dinslaken.de",
     "logo": "logos/F3E078E5-8DF3-42B2-95C3-D9F102F9094B.webp"
+   }
+  },
+  {
+   "name": "SV Tell Rückingen",
+   "setlist": {
+    "updatedAt": "2026-11-26T13:42",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Borgmann, Liv",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 372.67,
+      "results": [
+       373,
+       372,
+       373,
+       370,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Chwalek, Jens",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 364.33,
+      "results": [
+       371,
+       365,
+       357,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Harbach, Thomas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 364,
+      "results": [
+       368,
+       365,
+       359,
+       367,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Borgmann, Oliver",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 362.67,
+      "results": [
+       352,
+       366,
+       370,
+       367,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Joswig, Yvo",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 353,
+      "results": [
+       0,
+       0,
+       353,
+       356,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Borgmann, Leonhard",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 332.5,
+      "results": [
+       337,
+       328,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Sczeburek, Frank",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       354,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Schaaf, Wilhelm",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/E284CD1D-C18B-423D-99DB-FAB7DE058F48/3041",
+   "club": {
+    "name": "SV Tell Rückingen",
+    "federation": "Hessischer Schützenverband",
+    "street": "Hauptstraße 2",
+    "city": "63526 Erlensee",
+    "website": "https://tell-rueckingen.de/",
+    "logo": "logos/0C4322CC-9D7D-4B27-98F8-24E123D3FB80.webp"
    }
   },
   {
