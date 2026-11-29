@@ -27,20 +27,20 @@
   },
   {
    "rank": 4,
-   "team": "SV Waldkirch",
-   "singlePoints": "19:16",
-   "teamPoints": "8:6"
-  },
-  {
-   "rank": 5,
    "team": "SG 1883 Ebersdorf",
    "singlePoints": "18:17",
    "teamPoints": "8:6"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "team": "SG Auerhahn Steinberg",
-   "singlePoints": "17:18",
+   "singlePoints": "18:17",
+   "teamPoints": "8:6"
+  },
+  {
+   "rank": 6,
+   "team": "SV Waldkirch",
+   "singlePoints": "18:17",
    "teamPoints": "6:8"
   },
   {
@@ -6402,32 +6402,32 @@
        "time": "16:15",
        "home": "SV Waldkirch",
        "away": "SG Auerhahn Steinberg",
-       "homeRings": 1099,
-       "awayRings": 1111,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 1467,
+       "awayRings": 1564,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Schulz, Sebastian",
-          "total": 273,
+          "total": 367,
           "series": [
            96,
            89,
            88,
-           0
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Ruß, Nick",
-          "total": 186,
+          "total": 279,
           "series": [
            94,
            92,
-           0,
+           93,
            0
           ],
           "shootOff": null
@@ -6439,28 +6439,28 @@
          "position": 2,
          "home": {
           "name": "Rogg, Simon",
-          "total": 270,
+          "total": 360,
           "series": [
            90,
            87,
            93,
-           0
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bäumler, Andreas",
-          "total": 189,
+          "total": 367,
           "series": [
            95,
            94,
-           0,
-           0
+           92,
+           86
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 3,
@@ -6493,22 +6493,22 @@
          "position": 4,
          "home": {
           "name": "Schrotter, Marie",
-          "total": 186,
+          "total": 280,
           "series": [
            93,
            93,
-           0,
+           94,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kraus, Timo",
-          "total": 182,
+          "total": 271,
           "series": [
            92,
            90,
-           0,
+           89,
            0
           ],
           "shootOff": null
@@ -6520,22 +6520,22 @@
          "position": 5,
          "home": {
           "name": "Lück, Sophia",
-          "total": 183,
+          "total": 273,
           "series": [
            93,
            90,
-           0,
+           90,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Haberzeth, Lukas",
-          "total": 185,
+          "total": 278,
           "series": [
            94,
            91,
-           0,
+           93,
            0
           ],
           "shootOff": null
@@ -10819,203 +10819,6 @@
    }
   },
   {
-   "name": "SV Waldkirch",
-   "setlist": {
-    "updatedAt": "2026-11-23T06:20",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Grgic, Dimitrije",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 378.4,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Joldea, Luca",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 375.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Schulz, Sebastian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 370.6,
-      "results": [
-       369,
-       370,
-       366,
-       379,
-       369,
-       370,
-       273,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Rogg, Simon",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 368.8,
-      "results": [
-       370,
-       370,
-       368,
-       370,
-       366,
-       353,
-       360,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Lichtl, Henrik",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 364.67,
-      "results": [
-       364,
-       362,
-       0,
-       0,
-       368,
-       370,
-       187,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Schrotter, Marie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 363.6,
-      "results": [
-       365,
-       363,
-       357,
-       365,
-       368,
-       363,
-       280,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Lück, Sophia",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 359.6,
-      "results": [
-       361,
-       353,
-       361,
-       356,
-       367,
-       367,
-       183,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Schlahsa, Andreas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 359,
-      "results": [
-       0,
-       0,
-       362,
-       356,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Schlaier, Daniel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 350,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/4A32C8BB-FDCA-42E2-A744-0B7F5A1A6D62/3037",
-   "club": {
-    "name": "SchV Edelweiß Waldkirch",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Obersorfstraße 24",
-    "city": "89368 Winterbach Ot. Waldkirch",
-    "website": null,
-    "logo": "logos/FE3CF56F-0576-4617-A57F-75F95CCDFAC4.webp"
-   }
-  },
-  {
    "name": "SG 1883 Ebersdorf",
    "setlist": {
     "updatedAt": "2026-11-23T06:20",
@@ -11467,6 +11270,203 @@
     "city": "92449 Steinberg am See",
     "website": "https://auerhahn-schuetzen-steinberg.jimdofree.com/",
     "logo": "logos/0F4A7FE9-1AC4-4734-9D2E-5ABFFF3AE5EF.webp"
+   }
+  },
+  {
+   "name": "SV Waldkirch",
+   "setlist": {
+    "updatedAt": "2026-11-23T06:20",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Grgic, Dimitrije",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 378.4,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Joldea, Luca",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 375.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Schulz, Sebastian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 370.6,
+      "results": [
+       369,
+       370,
+       366,
+       379,
+       369,
+       370,
+       273,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Rogg, Simon",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 368.8,
+      "results": [
+       370,
+       370,
+       368,
+       370,
+       366,
+       353,
+       360,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Lichtl, Henrik",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 364.67,
+      "results": [
+       364,
+       362,
+       0,
+       0,
+       368,
+       370,
+       187,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Schrotter, Marie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 363.6,
+      "results": [
+       365,
+       363,
+       357,
+       365,
+       368,
+       363,
+       280,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Lück, Sophia",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 359.6,
+      "results": [
+       361,
+       353,
+       361,
+       356,
+       367,
+       367,
+       183,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Schlahsa, Andreas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 359,
+      "results": [
+       0,
+       0,
+       362,
+       356,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Schlaier, Daniel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 350,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/4A32C8BB-FDCA-42E2-A744-0B7F5A1A6D62/3037",
+   "club": {
+    "name": "SchV Edelweiß Waldkirch",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Obersorfstraße 24",
+    "city": "89368 Winterbach Ot. Waldkirch",
+    "website": null,
+    "logo": "logos/FE3CF56F-0576-4617-A57F-75F95CCDFAC4.webp"
    }
   },
   {
