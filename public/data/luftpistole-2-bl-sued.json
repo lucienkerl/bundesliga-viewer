@@ -16,62 +16,62 @@
   {
    "rank": 2,
    "team": "Bund München",
-   "singlePoints": "25:10",
+   "singlePoints": "26:9",
    "teamPoints": "12:2"
   },
   {
    "rank": 3,
-   "team": "Wildbachschützen Landshut",
-   "singlePoints": "19:16",
-   "teamPoints": "8:6"
-  },
-  {
-   "rank": 4,
    "team": "SV Waldkirch",
    "singlePoints": "16:14",
    "teamPoints": "6:6"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "team": "SG Edelweiß Scheuring 2",
    "singlePoints": "15:15",
    "teamPoints": "6:6"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "team": "SG Auerhahn Steinberg",
    "singlePoints": "15:15",
    "teamPoints": "6:6"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "team": "SG 1883 Ebersdorf",
    "singlePoints": "14:16",
    "teamPoints": "6:6"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "team": "HSG München 2",
    "singlePoints": "14:16",
    "teamPoints": "6:6"
   },
   {
+   "rank": 8,
+   "team": "Wildbachschützen Landshut",
+   "singlePoints": "18:17",
+   "teamPoints": "6:8"
+  },
+  {
    "rank": 9,
-   "team": "SV Pfeifferhütte",
-   "singlePoints": "17:18",
+   "team": "Bogenschützen Grund",
+   "singlePoints": "16:19",
    "teamPoints": "6:8"
   },
   {
    "rank": 10,
-   "team": "Kgl. priv. FSG Bad Tölz",
-   "singlePoints": "12:18",
-   "teamPoints": "4:8"
+   "team": "SV Pfeifferhütte",
+   "singlePoints": "16:19",
+   "teamPoints": "6:8"
   },
   {
    "rank": 11,
-   "team": "Bogenschützen Grund",
-   "singlePoints": "15:20",
-   "teamPoints": "4:10"
+   "team": "Kgl. priv. FSG Bad Tölz",
+   "singlePoints": "12:18",
+   "teamPoints": "4:8"
   },
   {
    "rank": 12,
@@ -5642,10 +5642,10 @@
        "time": "14:45",
        "home": "SV Pfeifferhütte",
        "away": "Bund München",
-       "homeRings": 549,
-       "awayRings": 650,
-       "homePoints": 2,
-       "awayPoints": 3,
+       "homeRings": 734,
+       "awayRings": 1027,
+       "homePoints": 1,
+       "awayPoints": 4,
        "played": true,
        "pairs": [
         {
@@ -5663,26 +5663,26 @@
          },
          "away": {
           "name": "Lehner, Markus",
-          "total": 96,
+          "total": 283,
           "series": [
            96,
-           0,
-           0,
+           94,
+           93,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Högner, Udo",
-          "total": 96,
+          "total": 187,
           "series": [
            96,
-           0,
+           91,
            0,
            0
           ],
@@ -5706,10 +5706,10 @@
          "position": 3,
          "home": {
           "name": "Otto, Lukas",
-          "total": 89,
+          "total": 183,
           "series": [
            89,
-           0,
+           94,
            0,
            0
           ],
@@ -5717,12 +5717,12 @@
          },
          "away": {
           "name": "Trostl, Michael",
-          "total": 187,
+          "total": 377,
           "series": [
            91,
            96,
-           0,
-           0
+           96,
+           94
           ],
           "shootOff": null
          },
@@ -6254,20 +6254,20 @@
        "time": "14:45",
        "home": "Wildbachschützen Landshut",
        "away": "Bogenschützen Grund",
-       "homeRings": 456,
-       "awayRings": 450,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 919,
+       "awayRings": 994,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Lück, Christian",
-          "total": 93,
+          "total": 185,
           "series": [
            93,
-           0,
+           92,
            0,
            0
           ],
@@ -6275,10 +6275,10 @@
          },
          "away": {
           "name": "Lipp, Stefan",
-          "total": 94,
+          "total": 189,
           "series": [
            94,
-           0,
+           95,
            0,
            0
           ],
@@ -6291,10 +6291,10 @@
          "position": 2,
          "home": {
           "name": "Wimmer, Monika",
-          "total": 89,
+          "total": 180,
           "series": [
            89,
-           0,
+           91,
            0,
            0
           ],
@@ -6302,10 +6302,10 @@
          },
          "away": {
           "name": "Höfl, Kai",
-          "total": 95,
+          "total": 185,
           "series": [
            95,
-           0,
+           90,
            0,
            0
           ],
@@ -6318,10 +6318,10 @@
          "position": 3,
          "home": {
           "name": "Unterholzner, Markus",
-          "total": 92,
+          "total": 189,
           "series": [
            92,
-           0,
+           97,
            0,
            0
           ],
@@ -6329,26 +6329,26 @@
          },
          "away": {
           "name": "Schwarzbauer, Hans",
-          "total": 87,
+          "total": 266,
           "series": [
            87,
-           0,
-           0,
+           87,
+           92,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Ecker, Reinhard",
-          "total": 89,
+          "total": 180,
           "series": [
            89,
-           0,
+           91,
            0,
            0
           ],
@@ -6356,10 +6356,10 @@
          },
          "away": {
           "name": "Mayerhofer, Hermann",
-          "total": 87,
+          "total": 175,
           "series": [
            87,
-           0,
+           88,
            0,
            0
           ],
@@ -6372,10 +6372,10 @@
          "position": 5,
          "home": {
           "name": "Liedel, Andreas",
-          "total": 93,
+          "total": 185,
           "series": [
            93,
-           0,
+           92,
            0,
            0
           ],
@@ -6383,10 +6383,10 @@
          },
          "away": {
           "name": "Weber, Andreas",
-          "total": 87,
+          "total": 179,
           "series": [
            87,
-           0,
+           92,
            0,
            0
           ],
@@ -10442,7 +10442,7 @@
        380,
        365,
        368,
-       96,
+       381,
        0,
        0,
        0,
@@ -10462,7 +10462,7 @@
        374,
        370,
        379,
-       190,
+       380,
        0,
        0,
        0,
@@ -10502,7 +10502,7 @@
        0,
        368,
        374,
-       187,
+       377,
        0,
        0,
        0,
@@ -10522,7 +10522,7 @@
        362,
        0,
        0,
-       90,
+       184,
        0,
        0,
        0,
@@ -10542,7 +10542,7 @@
        363,
        357,
        362,
-       87,
+       175,
        0,
        0,
        0,
@@ -10579,243 +10579,6 @@
     "city": "80999 München Ot. Allach",
     "website": "https://www.derbund.de",
     "logo": "logos/F5F74B8B-2D47-4404-B38D-5B1CA68C68D9.webp"
-   }
-  },
-  {
-   "name": "Wildbachschützen Landshut",
-   "setlist": {
-    "updatedAt": "2026-11-23T06:20",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Kronwitter, Alexander",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 375.5,
-      "results": [
-       374,
-       376,
-       376,
-       376,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Jost, Celina Kathleen",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 371,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Lück, Christian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 368.56,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       374,
-       93,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Wimmer, Monika",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 366.4,
-      "results": [
-       360,
-       371,
-       365,
-       369,
-       367,
-       362,
-       89,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Unterholzner, Markus",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 363.2,
-      "results": [
-       360,
-       359,
-       360,
-       371,
-       366,
-       366,
-       92,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Ecker, Reinhard",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 363,
-      "results": [
-       365,
-       365,
-       361,
-       362,
-       362,
-       363,
-       89,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Liedel, Andreas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 362.4,
-      "results": [
-       368,
-       354,
-       369,
-       362,
-       359,
-       365,
-       93,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Büchl, Dana",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 359,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Jost, Luis Maximilian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 352,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       352,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Wendl, Harald",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 344,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Kronwitter, Walter",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/F6FCBF39-0F22-49C7-AF02-D64F6567EAB3/3037",
-   "club": {
-    "name": "Wildbachschützen Landshut e.V.",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Wildbachstrasse 15",
-    "city": "84036 Landshut",
-    "website": "https://www.wildbachschuetzen-landshut.de",
-    "logo": "logos/9636897C-DC5C-494F-A092-AA484BF7B787.webp"
    }
   },
   {
@@ -11924,6 +11687,380 @@
    }
   },
   {
+   "name": "Wildbachschützen Landshut",
+   "setlist": {
+    "updatedAt": "2026-11-23T06:20",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Kronwitter, Alexander",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 375.5,
+      "results": [
+       374,
+       376,
+       376,
+       376,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Jost, Celina Kathleen",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 371,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Lück, Christian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 368.56,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       374,
+       280,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Wimmer, Monika",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 366.4,
+      "results": [
+       360,
+       371,
+       365,
+       369,
+       367,
+       362,
+       272,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Unterholzner, Markus",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 363.2,
+      "results": [
+       360,
+       359,
+       360,
+       371,
+       366,
+       366,
+       280,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Ecker, Reinhard",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 363,
+      "results": [
+       365,
+       365,
+       361,
+       362,
+       362,
+       363,
+       180,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Liedel, Andreas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 362.4,
+      "results": [
+       368,
+       354,
+       369,
+       362,
+       359,
+       365,
+       185,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Büchl, Dana",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 359,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Jost, Luis Maximilian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 352,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       352,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Wendl, Harald",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 344,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Kronwitter, Walter",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/F6FCBF39-0F22-49C7-AF02-D64F6567EAB3/3037",
+   "club": {
+    "name": "Wildbachschützen Landshut e.V.",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Wildbachstrasse 15",
+    "city": "84036 Landshut",
+    "website": "https://www.wildbachschuetzen-landshut.de",
+    "logo": "logos/9636897C-DC5C-494F-A092-AA484BF7B787.webp"
+   }
+  },
+  {
+   "name": "Bogenschützen Grund",
+   "setlist": {
+    "updatedAt": "2026-11-23T06:20",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Lipp, Stefan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 370.4,
+      "results": [
+       370,
+       364,
+       373,
+       372,
+       373,
+       378,
+       281,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Höfl, Kai",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 359,
+      "results": [
+       357,
+       351,
+       363,
+       365,
+       359,
+       360,
+       277,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Schwarzbauer, Hans",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 359,
+      "results": [
+       350,
+       364,
+       352,
+       362,
+       367,
+       356,
+       266,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Mayerhofer, Hermann",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 354,
+      "results": [
+       355,
+       353,
+       0,
+       0,
+       0,
+       358,
+       263,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Wingruber, Josef",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 352.2,
+      "results": [
+       357,
+       357,
+       345,
+       353,
+       349,
+       337,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Weber, Andreas",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 351,
+      "results": [
+       0,
+       0,
+       354,
+       350,
+       349,
+       0,
+       268,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/446B8D0F-3528-4786-962D-552120C55221/3037",
+   "club": {
+    "name": "Bogenschützen Grund",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Grund 2",
+    "city": "94099 Ruhstorf a. d. Rott",
+    "website": null,
+    "logo": null
+   }
+  },
+  {
    "name": "SV Pfeifferhütte",
    "setlist": {
     "updatedAt": "2026-11-23T06:20",
@@ -11941,7 +12078,7 @@
        370,
        369,
        376,
-       188,
+       375,
        0,
        0,
        0,
@@ -11961,7 +12098,7 @@
        369,
        361,
        369,
-       96,
+       285,
        0,
        0,
        0,
@@ -11981,7 +12118,7 @@
        373,
        366,
        370,
-       89,
+       272,
        0,
        0,
        0,
@@ -12021,7 +12158,7 @@
        362,
        370,
        360,
-       92,
+       181,
        0,
        0,
        0,
@@ -12121,7 +12258,7 @@
        0,
        0,
        0,
-       84,
+       175,
        0,
        0,
        0,
@@ -12353,143 +12490,6 @@
     "federation": "Bayerischer Sportschützenbund",
     "street": "Kiefersau 138",
     "city": "83646 Bad Tölz OT Wackersberg",
-    "website": null,
-    "logo": null
-   }
-  },
-  {
-   "name": "Bogenschützen Grund",
-   "setlist": {
-    "updatedAt": "2026-11-23T06:20",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Lipp, Stefan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 370.4,
-      "results": [
-       370,
-       364,
-       373,
-       372,
-       373,
-       378,
-       94,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Höfl, Kai",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 359,
-      "results": [
-       357,
-       351,
-       363,
-       365,
-       359,
-       360,
-       95,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Schwarzbauer, Hans",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 359,
-      "results": [
-       350,
-       364,
-       352,
-       362,
-       367,
-       356,
-       87,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Mayerhofer, Hermann",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 354,
-      "results": [
-       355,
-       353,
-       0,
-       0,
-       0,
-       358,
-       87,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Wingruber, Josef",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 352.2,
-      "results": [
-       357,
-       357,
-       345,
-       353,
-       349,
-       337,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Weber, Andreas",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 351,
-      "results": [
-       0,
-       0,
-       354,
-       350,
-       349,
-       0,
-       87,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/446B8D0F-3528-4786-962D-552120C55221/3037",
-   "club": {
-    "name": "Bogenschützen Grund",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Grund 2",
-    "city": "94099 Ruhstorf a. d. Rott",
     "website": null,
     "logo": null
    }
