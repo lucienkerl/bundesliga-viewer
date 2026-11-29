@@ -22,8 +22,8 @@
   {
    "rank": 3,
    "team": "Sgi Waldenburg",
-   "singlePoints": "21:9",
-   "teamPoints": "10:2"
+   "singlePoints": "24:9",
+   "teamPoints": "12:2"
   },
   {
    "rank": 4,
@@ -40,8 +40,8 @@
   {
    "rank": 6,
    "team": "KKS Hambrücken",
-   "singlePoints": "16:14",
-   "teamPoints": "6:6"
+   "singlePoints": "16:17",
+   "teamPoints": "6:8"
   },
   {
    "rank": 7,
@@ -5878,19 +5878,19 @@
        "time": "13:00",
        "home": "KKS Hambrücken",
        "away": "Sgi Waldenburg",
-       "homeRings": 0,
-       "awayRings": 0,
+       "homeRings": 280,
+       "awayRings": 381,
        "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "awayPoints": 3,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Walter, Robin",
-          "total": 0,
+          "total": 96,
           "series": [
-           0,
+           96,
            0,
            0,
            0
@@ -5899,9 +5899,9 @@
          },
          "away": {
           "name": "Vennekamp, Doreen",
-          "total": 0,
+          "total": 96,
           "series": [
-           0,
+           96,
            0,
            0,
            0
@@ -5915,9 +5915,9 @@
          "position": 2,
          "home": {
           "name": "Baumeister, Eduard",
-          "total": 0,
+          "total": 93,
           "series": [
-           0,
+           93,
            0,
            0,
            0
@@ -5926,9 +5926,9 @@
          },
          "away": {
           "name": "Tarhan, Sevval Ilayda",
-          "total": 0,
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
@@ -5936,15 +5936,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Becker, Celina Maria Paula",
-          "total": 0,
+          "total": 91,
           "series": [
-           0,
+           91,
            0,
            0,
            0
@@ -5953,9 +5953,9 @@
          },
          "away": {
           "name": "Peter, Florian",
-          "total": 0,
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
@@ -5963,7 +5963,7 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
@@ -6007,9 +6007,9 @@
          },
          "away": {
           "name": "Köppl, Andreas",
-          "total": 0,
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
@@ -6017,7 +6017,7 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       }
@@ -10709,7 +10709,7 @@
        384,
        379,
        383,
-       0,
+       96,
        0,
        0,
        0,
@@ -10729,7 +10729,7 @@
        0,
        0,
        385,
-       0,
+       95,
        0,
        0,
        0,
@@ -10749,7 +10749,7 @@
        380,
        374,
        381,
-       0,
+       95,
        0,
        0,
        0,
@@ -10769,7 +10769,7 @@
        369,
        384,
        377,
-       0,
+       94,
        0,
        0,
        0,
@@ -10789,7 +10789,7 @@
        0,
        0,
        381,
-       0,
+       95,
        0,
        0,
        0,
@@ -11420,7 +11420,7 @@
        0,
        383,
        384,
-       0,
+       96,
        0,
        0,
        0,
@@ -11440,7 +11440,7 @@
        384,
        381,
        382,
-       0,
+       93,
        0,
        0,
        0,
@@ -11460,7 +11460,7 @@
        0,
        379,
        366,
-       0,
+       91,
        0,
        0,
        0,
@@ -11480,7 +11480,7 @@
        0,
        371,
        377,
-       0,
+       95,
        0,
        0,
        0,
