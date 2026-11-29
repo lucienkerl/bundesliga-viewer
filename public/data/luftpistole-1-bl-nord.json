@@ -21,38 +21,38 @@
   },
   {
    "rank": 3,
+   "team": "PSV Olympia Berlin",
+   "singlePoints": "20:14",
+   "teamPoints": "10:4"
+  },
+  {
+   "rank": 4,
    "team": "1. BSGi zu Oelsnitz/Vogtland",
    "singlePoints": "19:16",
    "teamPoints": "10:4"
   },
   {
-   "rank": 4,
-   "team": "PSV Olympia Berlin",
-   "singlePoints": "18:12",
-   "teamPoints": "8:4"
-  },
-  {
    "rank": 5,
-   "team": "SV Falke Dasbach",
-   "singlePoints": "15:15",
-   "teamPoints": "6:6"
+   "team": "Freischütz Wathlingen",
+   "singlePoints": "16:19",
+   "teamPoints": "6:8"
   },
   {
    "rank": 6,
-   "team": "SV Niedererbach",
-   "singlePoints": "13:17",
-   "teamPoints": "6:6"
-  },
-  {
-   "rank": 7,
    "team": "SV Schirumer Leegmoor",
    "singlePoints": "16:19",
    "teamPoints": "6:8"
   },
   {
-   "rank": 8,
-   "team": "Freischütz Wathlingen",
+   "rank": 7,
+   "team": "SV Falke Dasbach",
    "singlePoints": "16:19",
+   "teamPoints": "6:8"
+  },
+  {
+   "rank": 8,
+   "team": "SV Niedererbach",
+   "singlePoints": "15:19",
    "teamPoints": "6:8"
   },
   {
@@ -70,8 +70,8 @@
   {
    "rank": 11,
    "team": "SV Bassum von 1848",
-   "singlePoints": "9:21",
-   "teamPoints": "2:10"
+   "singlePoints": "13:22",
+   "teamPoints": "4:10"
   },
   {
    "rank": 12,
@@ -5878,20 +5878,20 @@
        "time": "13:00",
        "home": "SV Falke Dasbach",
        "away": "SV Bassum von 1848",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 908,
+       "awayRings": 925,
+       "homePoints": 1,
+       "awayPoints": 4,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Hembre, Mattis",
-          "total": 0,
+          "total": 189,
           "series": [
-           0,
-           0,
+           95,
+           94,
            0,
            0
           ],
@@ -5899,26 +5899,26 @@
          },
          "away": {
           "name": "Eknes, Erik",
-          "total": 0,
+          "total": 190,
           "series": [
-           0,
-           0,
+           94,
+           96,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Bahrmann, Ann-Kathrin",
-          "total": 0,
+          "total": 179,
           "series": [
-           0,
-           0,
+           89,
+           90,
            0,
            0
           ],
@@ -5926,26 +5926,26 @@
          },
          "away": {
           "name": "Hoppe, Thomas",
-          "total": 0,
+          "total": 188,
           "series": [
-           0,
-           0,
+           91,
+           97,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Löhr, Sven",
-          "total": 0,
+          "total": 176,
           "series": [
-           0,
-           0,
+           95,
+           81,
            0,
            0
           ],
@@ -5953,26 +5953,26 @@
          },
          "away": {
           "name": "Rother, Denis",
-          "total": 0,
+          "total": 183,
           "series": [
-           0,
-           0,
+           95,
+           88,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Haas, Philipp",
-          "total": 0,
+          "total": 184,
           "series": [
-           0,
-           0,
+           90,
+           94,
            0,
            0
           ],
@@ -5980,26 +5980,26 @@
          },
          "away": {
           "name": "Hadeler, Lea Carolin",
-          "total": 0,
+          "total": 182,
           "series": [
-           0,
-           0,
+           93,
+           89,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Schwender, Matthias",
-          "total": 0,
+          "total": 180,
           "series": [
-           0,
-           0,
+           90,
+           90,
            0,
            0
           ],
@@ -6007,17 +6007,17 @@
          },
          "away": {
           "name": "Michel, Pierre",
-          "total": 0,
+          "total": 182,
           "series": [
-           0,
-           0,
+           93,
+           89,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       }
@@ -6332,19 +6332,19 @@
        "time": "13:00",
        "home": "SV Niedererbach",
        "away": "PSV Olympia Berlin",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 557,
+       "awayRings": 556,
+       "homePoints": 2,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Günther, Sarah",
-          "total": 0,
+          "total": 90,
           "series": [
-           0,
+           90,
            0,
            0,
            0
@@ -6353,9 +6353,9 @@
          },
          "away": {
           "name": "Lamolle, Mathilde",
-          "total": 0,
+          "total": 93,
           "series": [
-           0,
+           93,
            0,
            0,
            0
@@ -6363,15 +6363,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Kozlowski, Krzysztof",
-          "total": 0,
+          "total": 93,
           "series": [
-           0,
+           93,
            0,
            0,
            0
@@ -6380,9 +6380,9 @@
          },
          "away": {
           "name": "Obenaus, David",
-          "total": 0,
+          "total": 94,
           "series": [
-           0,
+           94,
            0,
            0,
            0
@@ -6390,16 +6390,16 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Wollnitza, Pascal",
-          "total": 0,
+          "total": 191,
           "series": [
-           0,
-           0,
+           95,
+           96,
            0,
            0
           ],
@@ -6407,25 +6407,25 @@
          },
          "away": {
           "name": "Kabisch, Leon",
-          "total": 0,
+          "total": 188,
           "series": [
-           0,
-           0,
+           94,
+           94,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Röller, Dirk",
-          "total": 0,
+          "total": 93,
           "series": [
-           0,
+           93,
            0,
            0,
            0
@@ -6434,9 +6434,9 @@
          },
          "away": {
           "name": "Knapik, Wojciech",
-          "total": 0,
+          "total": 93,
           "series": [
-           0,
+           93,
            0,
            0,
            0
@@ -6450,9 +6450,9 @@
          "position": 5,
          "home": {
           "name": "Abram, Enrico",
-          "total": 0,
+          "total": 90,
           "series": [
-           0,
+           90,
            0,
            0,
            0
@@ -6461,16 +6461,16 @@
          },
          "away": {
           "name": "Fijalkowski, Marc Leon",
-          "total": 0,
+          "total": 88,
           "series": [
-           0,
+           88,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -10592,6 +10592,223 @@
    }
   },
   {
+   "name": "PSV Olympia Berlin",
+   "setlist": {
+    "updatedAt": "2026-11-15T08:04",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Lamolle, Mathilde",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 385,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       381,
+       93,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Giancamilli, Chiara",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 376.75,
+      "results": [
+       377,
+       376,
+       382,
+       372,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Obenaus, David",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 376.67,
+      "results": [
+       0,
+       0,
+       376,
+       375,
+       379,
+       381,
+       94,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Kabisch, Leon",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 372.4,
+      "results": [
+       368,
+       367,
+       374,
+       377,
+       376,
+       373,
+       188,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Johann, Maren",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 372.33,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Knapik, Wojciech",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 370.6,
+      "results": [
+       372,
+       370,
+       368,
+       369,
+       374,
+       379,
+       93,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Skeries, Michelle",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 367.8,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Fijalkowski, Marc Leon",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 366.4,
+      "results": [
+       363,
+       369,
+       365,
+       375,
+       360,
+       363,
+       88,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Janikulla, Robert",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 361,
+      "results": [
+       362,
+       362,
+       0,
+       0,
+       359,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Eder, Josefin",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/67BFC240-14CB-4184-8ADC-BA900379AF1A/3036",
+   "club": {
+    "name": "Polizeisportverein Olympia Berlin e.V.",
+    "federation": "Schützenverband Berlin - Brandenburg",
+    "street": "Kirschweg 23",
+    "city": "12524 Berlin",
+    "website": "https://psv-olympia.de",
+    "logo": "logos/0A670FCB-01B2-43C4-AE1E-1DA999028F7B.webp"
+   }
+  },
+  {
    "name": "1. BSGi zu Oelsnitz/Vogtland",
    "setlist": {
     "updatedAt": "2026-11-15T08:04",
@@ -10849,974 +11066,6 @@
    }
   },
   {
-   "name": "PSV Olympia Berlin",
-   "setlist": {
-    "updatedAt": "2026-11-15T08:04",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Lamolle, Mathilde",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 385,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       381,
-       93,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Giancamilli, Chiara",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 376.75,
-      "results": [
-       377,
-       376,
-       382,
-       372,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Obenaus, David",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 376.67,
-      "results": [
-       0,
-       0,
-       376,
-       375,
-       379,
-       381,
-       94,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Kabisch, Leon",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 372.4,
-      "results": [
-       368,
-       367,
-       374,
-       377,
-       376,
-       373,
-       94,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Johann, Maren",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 372.33,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Knapik, Wojciech",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 370.6,
-      "results": [
-       372,
-       370,
-       368,
-       369,
-       374,
-       379,
-       93,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Skeries, Michelle",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 367.8,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Fijalkowski, Marc Leon",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 366.4,
-      "results": [
-       363,
-       369,
-       365,
-       375,
-       360,
-       363,
-       88,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Janikulla, Robert",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 361,
-      "results": [
-       362,
-       362,
-       0,
-       0,
-       359,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Eder, Josefin",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/67BFC240-14CB-4184-8ADC-BA900379AF1A/3036",
-   "club": {
-    "name": "Polizeisportverein Olympia Berlin e.V.",
-    "federation": "Schützenverband Berlin - Brandenburg",
-    "street": "Kirschweg 23",
-    "city": "12524 Berlin",
-    "website": "https://psv-olympia.de",
-    "logo": "logos/0A670FCB-01B2-43C4-AE1E-1DA999028F7B.webp"
-   }
-  },
-  {
-   "name": "SV Falke Dasbach",
-   "setlist": {
-    "updatedAt": "2026-11-15T08:04",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Nelavalli, Mukesh",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 382.5,
-      "results": [
-       385,
-       380,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Hembre, Mattis",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 381.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       378,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Polgár, János",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 376,
-      "results": [
-       0,
-       0,
-       377,
-       374,
-       377,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Metten, Christian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 375,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       375,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Braun, Lars",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 369,
-      "results": [
-       0,
-       0,
-       369,
-       369,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Bahrmann, Ann-Kathrin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 368.6,
-      "results": [
-       368,
-       373,
-       367,
-       367,
-       368,
-       372,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Löhr, Sven",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 368.33,
-      "results": [
-       375,
-       364,
-       0,
-       0,
-       366,
-       367,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Remmert, Stefan",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 367,
-      "results": [
-       0,
-       0,
-       0,
-       365,
-       369,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Haas, Philipp",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 366.67,
-      "results": [
-       372,
-       364,
-       364,
-       0,
-       0,
-       374,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Schwender, Matthias",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365,
-      "results": [
-       369,
-       369,
-       364,
-       358,
-       0,
-       369,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Gather, Markus",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 363,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Block, Jens",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 353,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 13,
-      "name": "Buckler, Tinus",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/E5C45F92-8CEA-47F2-B0E1-A7F771DDC52F/3036",
-   "club": {
-    "name": "SV Falke Dasbach",
-    "federation": "Hessischer Schützenverband",
-    "street": "Leipziger Straße 14",
-    "city": "65510 Idstein",
-    "website": "https://www.svfalkedasbach1962ev.de/",
-    "logo": "logos/D22D71D2-D718-4C90-B91E-A156885CD38C.webp"
-   }
-  },
-  {
-   "name": "SV Niedererbach",
-   "setlist": {
-    "updatedAt": "2026-11-15T08:04",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Günther, Sarah",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 373.6,
-      "results": [
-       371,
-       382,
-       376,
-       371,
-       368,
-       371,
-       90,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Rehnig, Marcel",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 372.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Kozlowski, Krzysztof",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 372.4,
-      "results": [
-       373,
-       371,
-       374,
-       372,
-       372,
-       376,
-       93,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Wollnitza, Pascal",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 371.2,
-      "results": [
-       377,
-       366,
-       376,
-       365,
-       372,
-       376,
-       95,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Röller, Dirk",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 367.33,
-      "results": [
-       0,
-       0,
-       367,
-       364,
-       371,
-       370,
-       93,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Wagner, Friedhold",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 361,
-      "results": [
-       0,
-       0,
-       360,
-       362,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Pfeifer, Torsten",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 358,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Abram, Enrico",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 356,
-      "results": [
-       354,
-       354,
-       0,
-       0,
-       360,
-       376,
-       90,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Betzing, Thomas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 355.33,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Setzer, Lars",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 352.5,
-      "results": [
-       358,
-       347,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Costantino, Sara",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Klinger, Finn",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/AA99CF3C-D17F-4917-B065-3ED86C7B0803/3036",
-   "club": {
-    "name": "SV Niedererbach 1978 e.V.",
-    "federation": "Rheinischer Schützenbund",
-    "street": "Auf der Kaiserwiese 15",
-    "city": "56412 Niedererbach",
-    "website": "https://www.schuetzenvereinniedererbach.de",
-    "logo": "logos/0D497BEF-7428-47F4-A549-8FB319284CA3.webp"
-   }
-  },
-  {
-   "name": "SV Schirumer Leegmoor",
-   "setlist": {
-    "updatedAt": "2026-11-15T08:04",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Nooij, Sander",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 378.4,
-      "results": [
-       376,
-       379,
-       377,
-       378,
-       382,
-       374,
-       375,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Stürken, Marcel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 372.6,
-      "results": [
-       377,
-       373,
-       363,
-       370,
-       380,
-       370,
-       370,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Grünhoff, Dennis",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 369.4,
-      "results": [
-       370,
-       370,
-       370,
-       364,
-       373,
-       376,
-       363,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Ritter, Maik",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 366,
-      "results": [
-       0,
-       363,
-       373,
-       363,
-       365,
-       363,
-       368,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Fürst, Eike",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 365.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Lüken, Thomas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 364.4,
-      "results": [
-       370,
-       367,
-       357,
-       364,
-       364,
-       367,
-       355,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Barden, Rainer",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 360,
-      "results": [
-       360,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Broers, Michael",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 356.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Tjaden, Martin",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 351,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Slink, Andreas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/C183D12F-A024-442C-A267-D9728D544D97/3036",
-   "club": {
-    "name": "Schützenverein Schirumer Leegmoor e.V.",
-    "federation": "Nordwestdeutscher Schützenbund",
-    "street": "Korbweidenstraße 34",
-    "city": "26605 Aurich",
-    "website": "https://www.sv-schirumer-leegmoor.de",
-    "logo": "logos/16D69F85-A2CB-4380-8BEA-9C2BB7E60B99.webp"
-   }
-  },
-  {
    "name": "Freischütz Wathlingen",
    "setlist": {
     "updatedAt": "2026-11-15T08:04",
@@ -12051,6 +11300,757 @@
     "city": "29339 Wathlingen",
     "website": null,
     "logo": "logos/3B2D6EB7-670F-44BC-BE47-08890BF98B4D.webp"
+   }
+  },
+  {
+   "name": "SV Schirumer Leegmoor",
+   "setlist": {
+    "updatedAt": "2026-11-15T08:04",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Nooij, Sander",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 378.4,
+      "results": [
+       376,
+       379,
+       377,
+       378,
+       382,
+       374,
+       375,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Stürken, Marcel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 372.6,
+      "results": [
+       377,
+       373,
+       363,
+       370,
+       380,
+       370,
+       370,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Grünhoff, Dennis",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 369.4,
+      "results": [
+       370,
+       370,
+       370,
+       364,
+       373,
+       376,
+       363,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Ritter, Maik",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 366,
+      "results": [
+       0,
+       363,
+       373,
+       363,
+       365,
+       363,
+       368,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Fürst, Eike",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 365.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Lüken, Thomas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 364.4,
+      "results": [
+       370,
+       367,
+       357,
+       364,
+       364,
+       367,
+       355,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Barden, Rainer",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 360,
+      "results": [
+       360,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Broers, Michael",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 356.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Tjaden, Martin",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 351,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Slink, Andreas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/C183D12F-A024-442C-A267-D9728D544D97/3036",
+   "club": {
+    "name": "Schützenverein Schirumer Leegmoor e.V.",
+    "federation": "Nordwestdeutscher Schützenbund",
+    "street": "Korbweidenstraße 34",
+    "city": "26605 Aurich",
+    "website": "https://www.sv-schirumer-leegmoor.de",
+    "logo": "logos/16D69F85-A2CB-4380-8BEA-9C2BB7E60B99.webp"
+   }
+  },
+  {
+   "name": "SV Falke Dasbach",
+   "setlist": {
+    "updatedAt": "2026-11-15T08:04",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Nelavalli, Mukesh",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 382.5,
+      "results": [
+       385,
+       380,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Hembre, Mattis",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 381.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       378,
+       189,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Polgár, János",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 376,
+      "results": [
+       0,
+       0,
+       377,
+       374,
+       377,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Metten, Christian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 375,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       375,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Braun, Lars",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 369,
+      "results": [
+       0,
+       0,
+       369,
+       369,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Bahrmann, Ann-Kathrin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 368.6,
+      "results": [
+       368,
+       373,
+       367,
+       367,
+       368,
+       372,
+       179,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Löhr, Sven",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 368.33,
+      "results": [
+       375,
+       364,
+       0,
+       0,
+       366,
+       367,
+       176,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Remmert, Stefan",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 367,
+      "results": [
+       0,
+       0,
+       0,
+       365,
+       369,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Haas, Philipp",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 366.67,
+      "results": [
+       372,
+       364,
+       364,
+       0,
+       0,
+       374,
+       184,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Schwender, Matthias",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365,
+      "results": [
+       369,
+       369,
+       364,
+       358,
+       0,
+       369,
+       180,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Gather, Markus",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 363,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Block, Jens",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 353,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 13,
+      "name": "Buckler, Tinus",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/E5C45F92-8CEA-47F2-B0E1-A7F771DDC52F/3036",
+   "club": {
+    "name": "SV Falke Dasbach",
+    "federation": "Hessischer Schützenverband",
+    "street": "Leipziger Straße 14",
+    "city": "65510 Idstein",
+    "website": "https://www.svfalkedasbach1962ev.de/",
+    "logo": "logos/D22D71D2-D718-4C90-B91E-A156885CD38C.webp"
+   }
+  },
+  {
+   "name": "SV Niedererbach",
+   "setlist": {
+    "updatedAt": "2026-11-15T08:04",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Günther, Sarah",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 373.6,
+      "results": [
+       371,
+       382,
+       376,
+       371,
+       368,
+       371,
+       90,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Rehnig, Marcel",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 372.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Kozlowski, Krzysztof",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 372.4,
+      "results": [
+       373,
+       371,
+       374,
+       372,
+       372,
+       376,
+       93,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Wollnitza, Pascal",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 371.2,
+      "results": [
+       377,
+       366,
+       376,
+       365,
+       372,
+       376,
+       191,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Röller, Dirk",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 367.33,
+      "results": [
+       0,
+       0,
+       367,
+       364,
+       371,
+       370,
+       93,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Wagner, Friedhold",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 361,
+      "results": [
+       0,
+       0,
+       360,
+       362,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Pfeifer, Torsten",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 358,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Abram, Enrico",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 356,
+      "results": [
+       354,
+       354,
+       0,
+       0,
+       360,
+       376,
+       90,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Betzing, Thomas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 355.33,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Setzer, Lars",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 352.5,
+      "results": [
+       358,
+       347,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Costantino, Sara",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Klinger, Finn",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/AA99CF3C-D17F-4917-B065-3ED86C7B0803/3036",
+   "club": {
+    "name": "SV Niedererbach 1978 e.V.",
+    "federation": "Rheinischer Schützenbund",
+    "street": "Auf der Kaiserwiese 15",
+    "city": "56412 Niedererbach",
+    "website": "https://www.schuetzenvereinniedererbach.de",
+    "logo": "logos/0D497BEF-7428-47F4-A549-8FB319284CA3.webp"
    }
   },
   {
@@ -12565,7 +12565,7 @@
        0,
        0,
        368,
-       0,
+       190,
        0,
        0,
        0,
@@ -12585,7 +12585,7 @@
        379,
        369,
        378,
-       0,
+       188,
        0,
        0,
        0,
@@ -12605,7 +12605,7 @@
        370,
        370,
        362,
-       0,
+       183,
        0,
        0,
        0,
@@ -12625,7 +12625,7 @@
        0,
        369,
        367,
-       0,
+       182,
        0,
        0,
        0,
@@ -12645,7 +12645,7 @@
        368,
        0,
        370,
-       0,
+       182,
        0,
        0,
        0,
