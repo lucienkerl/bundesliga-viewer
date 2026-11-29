@@ -34,8 +34,8 @@
   {
    "rank": 5,
    "team": "SGi Ludwigsburg",
-   "singlePoints": "16:14",
-   "teamPoints": "6:6"
+   "singlePoints": "19:16",
+   "teamPoints": "8:6"
   },
   {
    "rank": 6,
@@ -64,8 +64,8 @@
   {
    "rank": 10,
    "team": "SG 1928 Glattbach",
-   "singlePoints": "8:22",
-   "teamPoints": "2:10"
+   "singlePoints": "10:25",
+   "teamPoints": "2:12"
   },
   {
    "rank": 11,
@@ -5582,11 +5582,11 @@
        "time": "10:00",
        "home": "SG 1928 Glattbach",
        "away": "SGi Ludwigsburg",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 365,
+       "awayRings": 285,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
        "pairs": [
         {
          "position": 1,
@@ -5603,9 +5603,9 @@
          },
          "away": {
           "name": "Zechmeister, Richard",
-          "total": 0,
+          "total": 92,
           "series": [
-           0,
+           92,
            0,
            0,
            0
@@ -5613,15 +5613,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Junker, Katharina",
-          "total": 0,
+          "total": 94,
           "series": [
-           0,
+           94,
            0,
            0,
            0
@@ -5639,16 +5639,16 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Ruckerbauer, Mathias",
-          "total": 0,
+          "total": 92,
           "series": [
-           0,
+           92,
            0,
            0,
            0
@@ -5666,16 +5666,16 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Drawert, Carolin",
-          "total": 0,
+          "total": 89,
           "series": [
-           0,
+           89,
            0,
            0,
            0
@@ -5684,9 +5684,9 @@
          },
          "away": {
           "name": "Kerl, Lucien",
-          "total": 0,
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
@@ -5694,15 +5694,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Geyer, Christian",
-          "total": 0,
+          "total": 90,
           "series": [
-           0,
+           90,
            0,
            0,
            0
@@ -5711,9 +5711,9 @@
          },
          "away": {
           "name": "Miklis, André",
-          "total": 0,
+          "total": 98,
           "series": [
-           0,
+           98,
            0,
            0,
            0
@@ -5721,7 +5721,7 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -11203,7 +11203,7 @@
        0,
        0,
        378,
-       0,
+       92,
        0,
        0,
        0,
@@ -11223,7 +11223,7 @@
        0,
        377,
        370,
-       0,
+       93,
        0,
        0,
        0,
@@ -11303,7 +11303,7 @@
        370,
        0,
        372,
-       0,
+       95,
        0,
        0,
        0,
@@ -11323,7 +11323,7 @@
        374,
        0,
        381,
-       0,
+       98,
        0,
        0,
        0,
@@ -12388,7 +12388,7 @@
        0,
        365,
        364,
-       0,
+       94,
        0,
        0,
        0,
@@ -12408,7 +12408,7 @@
        371,
        371,
        380,
-       0,
+       92,
        0,
        0,
        0,
@@ -12428,7 +12428,7 @@
        371,
        359,
        365,
-       0,
+       89,
        0,
        0,
        0,
@@ -12448,7 +12448,7 @@
        0,
        0,
        0,
-       0,
+       90,
        0,
        0,
        0,
@@ -12585,7 +12585,7 @@
        381,
        379,
        379,
-       0,
+       92,
        0,
        0,
        0,
@@ -12605,7 +12605,7 @@
        378,
        375,
        380,
-       0,
+       88,
        0,
        0,
        0,
@@ -12645,7 +12645,7 @@
        367,
        379,
        370,
-       0,
+       97,
        0,
        0,
        0,
@@ -12665,7 +12665,7 @@
        367,
        0,
        370,
-       0,
+       89,
        0,
        0,
        0,
@@ -12685,7 +12685,7 @@
        370,
        366,
        361,
-       0,
+       89,
        0,
        0,
        0,
@@ -12818,7 +12818,7 @@
        369,
        369,
        367,
-       0
+       90
       ]
      },
      {
@@ -12850,7 +12850,7 @@
        0,
        368,
        379,
-       0
+       91
       ]
      },
      {
@@ -12866,7 +12866,7 @@
        0,
        0,
        367,
-       0
+       92
       ]
      },
      {
@@ -12898,7 +12898,7 @@
        0,
        0,
        0,
-       0
+       91
       ]
      },
      {
@@ -12930,7 +12930,7 @@
        362,
        366,
        364,
-       0
+       90
       ]
      },
      {
