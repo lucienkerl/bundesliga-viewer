@@ -22,14 +22,14 @@
   {
    "rank": 3,
    "team": "Sgi Waldenburg",
-   "singlePoints": "25:9",
+   "singlePoints": "24:11",
    "teamPoints": "12:2"
   },
   {
    "rank": 4,
    "team": "FSG Kempten 1",
-   "singlePoints": "20:15",
-   "teamPoints": "10:4"
+   "singlePoints": "22:13",
+   "teamPoints": "12:2"
   },
   {
    "rank": 5,
@@ -39,21 +39,21 @@
   },
   {
    "rank": 6,
-   "team": "HSG München",
-   "singlePoints": "17:18",
+   "team": "KKS Hambrücken",
+   "singlePoints": "18:17",
    "teamPoints": "6:8"
   },
   {
    "rank": 7,
-   "team": "KKS Hambrücken",
-   "singlePoints": "16:18",
+   "team": "SSG RWS Fürth",
+   "singlePoints": "15:20",
    "teamPoints": "6:8"
   },
   {
    "rank": 8,
-   "team": "SSG RWS Fürth",
+   "team": "HSG München",
    "singlePoints": "15:20",
-   "teamPoints": "6:8"
+   "teamPoints": "4:10"
   },
   {
    "rank": 9,
@@ -5878,32 +5878,32 @@
        "time": "13:00",
        "home": "KKS Hambrücken",
        "away": "Sgi Waldenburg",
-       "homeRings": 842,
-       "awayRings": 958,
-       "homePoints": 0,
-       "awayPoints": 4,
+       "homeRings": 1506,
+       "awayRings": 1621,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Walter, Robin",
-          "total": 191,
+          "total": 287,
           "series": [
            96,
            95,
-           0,
+           96,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Vennekamp, Doreen",
-          "total": 193,
+          "total": 288,
           "series": [
            96,
            97,
-           0,
+           95,
            0
           ],
           "shootOff": null
@@ -5915,50 +5915,50 @@
          "position": 2,
          "home": {
           "name": "Baumeister, Eduard",
-          "total": 189,
+          "total": 378,
           "series": [
            93,
            96,
-           0,
-           0
+           93,
+           96
           ],
           "shootOff": null
          },
          "away": {
           "name": "Tarhan, Sevval Ilayda",
-          "total": 189,
+          "total": 284,
           "series": [
            95,
            94,
-           0,
+           95,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Becker, Celina Maria Paula",
-          "total": 185,
+          "total": 280,
           "series": [
            93,
            92,
-           0,
+           95,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Peter, Florian",
-          "total": 193,
+          "total": 381,
           "series": [
            95,
            98,
-           0,
-           0
+           96,
+           92
           ],
           "shootOff": null
          },
@@ -5969,50 +5969,50 @@
          "position": 4,
          "home": {
           "name": "Fries, Hugo",
-          "total": 95,
+          "total": 288,
           "series": [
            95,
-           0,
-           0,
+           96,
+           97,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Backes, Tobias",
-          "total": 189,
+          "total": 282,
           "series": [
            94,
            95,
-           0,
+           93,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Wußler, Marco",
-          "total": 182,
+          "total": 273,
           "series": [
            90,
            92,
-           0,
+           91,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Köppl, Andreas",
-          "total": 194,
+          "total": 386,
           "series": [
            95,
            99,
-           0,
-           0
+           95,
+           97
           ],
           "shootOff": null
          },
@@ -6332,86 +6332,86 @@
        "time": "13:00",
        "home": "FSG Kempten 1",
        "away": "HSG München",
-       "homeRings": 666,
-       "awayRings": 935,
-       "homePoints": 1,
-       "awayPoints": 4,
+       "homeRings": 1237,
+       "awayRings": 1391,
+       "homePoints": 3,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Heise, Michael",
-          "total": 96,
+          "total": 288,
           "series": [
            96,
-           0,
-           0,
+           95,
+           97,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Duneva, Adiel",
-          "total": 189,
+          "total": 282,
           "series": [
            95,
            94,
-           0,
+           93,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Fait, Alessandra",
-          "total": 190,
+          "total": 288,
           "series": [
            95,
            95,
-           0,
+           98,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Martin, Andreas",
-          "total": 192,
+          "total": 285,
           "series": [
            97,
            95,
-           0,
+           93,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Rinn, Marcel",
-          "total": 187,
+          "total": 282,
           "series": [
            96,
            91,
-           0,
+           95,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Polischuk, Maria",
-          "total": 186,
+          "total": 273,
           "series": [
            96,
            90,
-           0,
+           87,
            0
           ],
           "shootOff": null
@@ -6423,10 +6423,10 @@
          "position": 4,
          "home": {
           "name": "Heise, Andreas",
-          "total": 97,
+          "total": 191,
           "series": [
            97,
-           0,
+           94,
            0,
            0
           ],
@@ -6434,11 +6434,11 @@
          },
          "away": {
           "name": "Adels, Nina",
-          "total": 188,
+          "total": 281,
           "series": [
            96,
            92,
-           0,
+           93,
            0
           ],
           "shootOff": null
@@ -6450,10 +6450,10 @@
          "position": 5,
          "home": {
           "name": "Veser, Adrian",
-          "total": 96,
+          "total": 188,
           "series": [
            96,
-           0,
+           92,
            0,
            0
           ],
@@ -6461,11 +6461,11 @@
          },
          "away": {
           "name": "Schütt, Carsten",
-          "total": 180,
+          "total": 270,
           "series": [
            88,
            92,
-           0,
+           90,
            0
           ],
           "shootOff": null
@@ -10709,7 +10709,7 @@
        384,
        379,
        383,
-       193,
+       288,
        0,
        0,
        0,
@@ -10729,7 +10729,7 @@
        0,
        0,
        385,
-       189,
+       284,
        0,
        0,
        0,
@@ -10749,7 +10749,7 @@
        380,
        374,
        381,
-       289,
+       381,
        0,
        0,
        0,
@@ -10769,7 +10769,7 @@
        369,
        384,
        377,
-       189,
+       282,
        0,
        0,
        0,
@@ -10789,7 +10789,7 @@
        0,
        0,
        381,
-       194,
+       386,
        0,
        0,
        0,
@@ -10966,7 +10966,7 @@
        375,
        383,
        377,
-       96,
+       288,
        0,
        0,
        0,
@@ -10986,7 +10986,7 @@
        0,
        0,
        377,
-       190,
+       288,
        0,
        0,
        0,
@@ -11006,7 +11006,7 @@
        375,
        380,
        375,
-       187,
+       282,
        0,
        0,
        0,
@@ -11026,7 +11026,7 @@
        374,
        371,
        373,
-       97,
+       191,
        0,
        0,
        0,
@@ -11066,7 +11066,7 @@
        371,
        378,
        369,
-       96,
+       188,
        0,
        0,
        0,
@@ -11403,283 +11403,6 @@
    }
   },
   {
-   "name": "HSG München",
-   "setlist": {
-    "updatedAt": "2026-11-15T08:04",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Keles, Ismail",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 391,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Maldini, Federico Nilo",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 388,
-      "results": [
-       0,
-       0,
-       383,
-       393,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Kostadinova, Antoaneta",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 382,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Kostevych, Olena",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 380,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Duneva, Adiel",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 375.5,
-      "results": [
-       376,
-       375,
-       0,
-       0,
-       0,
-       368,
-       189,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Martin, Andreas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 373,
-      "results": [
-       364,
-       374,
-       375,
-       377,
-       375,
-       376,
-       192,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Polischuk, Maria",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 372.6,
-      "results": [
-       374,
-       372,
-       369,
-       368,
-       380,
-       370,
-       186,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Adels, Nina",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 370.4,
-      "results": [
-       374,
-       372,
-       375,
-       366,
-       365,
-       372,
-       188,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Todorov, Aleksandar",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 370,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Lindner, Dominikus",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 368.5,
-      "results": [
-       367,
-       0,
-       0,
-       0,
-       370,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Dann, Darius",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 366.75,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Schütt, Carsten",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 361.67,
-      "results": [
-       0,
-       0,
-       359,
-       362,
-       364,
-       358,
-       180,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 13,
-      "name": "Hoefener, Henryk",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 351,
-      "results": [
-       0,
-       351,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/3A8DF49E-ECB4-4A11-B016-247198B91C4A/3038",
-   "club": {
-    "name": "Kgl.priv. Hauptschützenges. München 1406",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Zielstattstr. 6",
-    "city": "81379 München",
-    "website": "https://www.hauptschuetzen.de",
-    "logo": "logos/7AC32355-DE44-4AA1-A690-0169E5CBD39E.webp"
-   }
-  },
-  {
    "name": "KKS Hambrücken",
    "setlist": {
     "updatedAt": "2026-11-15T08:04",
@@ -11697,7 +11420,7 @@
        0,
        383,
        384,
-       191,
+       385,
        0,
        0,
        0,
@@ -11717,7 +11440,7 @@
        384,
        381,
        382,
-       282,
+       378,
        0,
        0,
        0,
@@ -11737,7 +11460,7 @@
        0,
        379,
        366,
-       185,
+       373,
        0,
        0,
        0,
@@ -11757,7 +11480,7 @@
        0,
        371,
        377,
-       191,
+       288,
        0,
        0,
        0,
@@ -11857,7 +11580,7 @@
        370,
        0,
        376,
-       182,
+       367,
        0,
        0,
        0,
@@ -12151,6 +11874,283 @@
     "city": "90765 Fürth",
     "website": "https://SSG-RWS.de",
     "logo": "logos/9589D065-C286-4EA5-AB9C-8BE877909902.webp"
+   }
+  },
+  {
+   "name": "HSG München",
+   "setlist": {
+    "updatedAt": "2026-11-15T08:04",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Keles, Ismail",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 391,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Maldini, Federico Nilo",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 388,
+      "results": [
+       0,
+       0,
+       383,
+       393,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Kostadinova, Antoaneta",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 382,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Kostevych, Olena",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 380,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Duneva, Adiel",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 375.5,
+      "results": [
+       376,
+       375,
+       0,
+       0,
+       0,
+       368,
+       282,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Martin, Andreas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 373,
+      "results": [
+       364,
+       374,
+       375,
+       377,
+       375,
+       376,
+       285,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Polischuk, Maria",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 372.6,
+      "results": [
+       374,
+       372,
+       369,
+       368,
+       380,
+       370,
+       273,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Adels, Nina",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 370.4,
+      "results": [
+       374,
+       372,
+       375,
+       366,
+       365,
+       372,
+       281,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Todorov, Aleksandar",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 370,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Lindner, Dominikus",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 368.5,
+      "results": [
+       367,
+       0,
+       0,
+       0,
+       370,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Dann, Darius",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 366.75,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Schütt, Carsten",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 361.67,
+      "results": [
+       0,
+       0,
+       359,
+       362,
+       364,
+       358,
+       270,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 13,
+      "name": "Hoefener, Henryk",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 351,
+      "results": [
+       0,
+       351,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/3A8DF49E-ECB4-4A11-B016-247198B91C4A/3038",
+   "club": {
+    "name": "Kgl.priv. Hauptschützenges. München 1406",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Zielstattstr. 6",
+    "city": "81379 München",
+    "website": "https://www.hauptschuetzen.de",
+    "logo": "logos/7AC32355-DE44-4AA1-A690-0169E5CBD39E.webp"
    }
   },
   {
