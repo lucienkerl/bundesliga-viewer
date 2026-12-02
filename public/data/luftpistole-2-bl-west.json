@@ -4388,7 +4388,7 @@
   {
    "name": "SSG Teutoburger Wald",
    "setlist": {
-    "updatedAt": "2026-11-26T13:42",
+    "updatedAt": "2026-12-01T15:56",
     "entries": [
      {
       "rank": 1,
@@ -4408,16 +4408,16 @@
      },
      {
       "rank": 2,
-      "name": "Kimla, Olga",
+      "name": "Meister, Nathalie",
       "foreign": null,
-      "status": "S",
-      "startAverage": 371,
+      "status": "E",
+      "startAverage": 375,
       "results": [
-       367,
-       376,
-       370,
-       359,
-       368,
+       0,
+       0,
+       0,
+       375,
+       0,
        0,
        0
       ]
@@ -4427,7 +4427,7 @@
       "name": "Arrighi, Luca",
       "foreign": "A",
       "status": "S",
-      "startAverage": 370.5,
+      "startAverage": 373.25,
       "results": [
        363,
        378,
@@ -4443,7 +4443,7 @@
       "name": "Krause, Stefan",
       "foreign": null,
       "status": "S",
-      "startAverage": 368.67,
+      "startAverage": 370,
       "results": [
        367,
        365,
@@ -4456,6 +4456,38 @@
      },
      {
       "rank": 5,
+      "name": "Kimla, Olga",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 368,
+      "results": [
+       367,
+       376,
+       370,
+       359,
+       368,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Schröder, Nikolas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 368,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       368,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
       "name": "Quittschau, Michael",
       "foreign": null,
       "status": "S",
@@ -4471,11 +4503,11 @@
       ]
      },
      {
-      "rank": 6,
+      "rank": 8,
       "name": "Münster, Frederik-Niklas",
       "foreign": null,
       "status": "S",
-      "startAverage": 361.67,
+      "startAverage": 363.4,
       "results": [
        358,
        367,
@@ -4487,23 +4519,7 @@
       ]
      },
      {
-      "rank": 7,
-      "name": "Meister, Nathalie",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 361,
-      "results": [
-       0,
-       0,
-       0,
-       375,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
+      "rank": 9,
       "name": "Meiner, Lucas",
       "foreign": null,
       "status": "E",
@@ -4514,22 +4530,6 @@
        0,
        0,
        0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Schröder, Nikolas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 346,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       368,
        0,
        0
       ]
@@ -4549,7 +4549,7 @@
   {
    "name": "SSV Bad Westernkotten",
    "setlist": {
-    "updatedAt": "2026-11-26T13:42",
+    "updatedAt": "2026-12-01T15:56",
     "entries": [
      {
       "rank": 1,
@@ -4569,26 +4569,10 @@
      },
      {
       "rank": 2,
-      "name": "Januszek, Tobias",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 374,
-      "results": [
-       378,
-       368,
-       376,
-       362,
-       369,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
       "name": "Levkovska, Hanna",
       "foreign": "A",
       "status": "S",
-      "startAverage": 371,
+      "startAverage": 372.5,
       "results": [
        367,
        375,
@@ -4600,33 +4584,49 @@
       ]
      },
      {
-      "rank": 4,
-      "name": "Risse, Ralf",
+      "rank": 3,
+      "name": "Januszek, Tobias",
       "foreign": null,
       "status": "S",
-      "startAverage": 370.67,
+      "startAverage": 370.6,
       "results": [
-       367,
-       377,
+       378,
        368,
-       364,
-       358,
+       376,
+       362,
+       369,
        0,
        0
       ]
      },
      {
-      "rank": 5,
+      "rank": 4,
       "name": "Stolzenfels, Ben",
       "foreign": null,
       "status": "S",
-      "startAverage": 370.33,
+      "startAverage": 369.2,
       "results": [
        371,
        369,
        371,
        370,
        365,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Risse, Ralf",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 366.8,
+      "results": [
+       367,
+       377,
+       368,
+       364,
+       358,
        0,
        0
       ]
@@ -4649,6 +4649,22 @@
      },
      {
       "rank": 7,
+      "name": "Müller, Peter",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365,
+      "results": [
+       364,
+       364,
+       364,
+       371,
+       362,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
       "name": "Rudi, Andrey",
       "foreign": null,
       "status": "E",
@@ -4659,22 +4675,6 @@
        0,
        0,
        0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Müller, Peter",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 364,
-      "results": [
-       364,
-       364,
-       364,
-       371,
-       362,
        0,
        0
       ]
@@ -4758,14 +4758,14 @@
   {
    "name": "SV Blankenheim",
    "setlist": {
-    "updatedAt": "2026-11-26T13:42",
+    "updatedAt": "2026-12-01T15:56",
     "entries": [
      {
       "rank": 1,
       "name": "Brandau, Daniel",
       "foreign": null,
       "status": "S",
-      "startAverage": 377.67,
+      "startAverage": 377.8,
       "results": [
        380,
        376,
@@ -4778,6 +4778,22 @@
      },
      {
       "rank": 2,
+      "name": "Hucke, Erik",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 373,
+      "results": [
+       0,
+       0,
+       0,
+       372,
+       374,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
       "name": "Bingemann, Christian",
       "foreign": null,
       "status": "S",
@@ -4793,27 +4809,11 @@
       ]
      },
      {
-      "rank": 3,
-      "name": "Sitte, Jessica",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 368.67,
-      "results": [
-       371,
-       370,
-       365,
-       369,
-       369,
-       0,
-       0
-      ]
-     },
-     {
       "rank": 4,
       "name": "Hucke, Thomas",
       "foreign": null,
       "status": "S",
-      "startAverage": 364.71,
+      "startAverage": 370.5,
       "results": [
        0,
        0,
@@ -4826,10 +4826,26 @@
      },
      {
       "rank": 5,
+      "name": "Sitte, Jessica",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 368.8,
+      "results": [
+       371,
+       370,
+       365,
+       369,
+       369,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
       "name": "Kaufmann, Cornelia",
       "foreign": null,
       "status": "F",
-      "startAverage": 364,
+      "startAverage": 364.2,
       "results": [
        363,
        365,
@@ -4841,7 +4857,7 @@
       ]
      },
      {
-      "rank": 6,
+      "rank": 7,
       "name": "Ziehn, Stefan",
       "foreign": null,
       "status": "S",
@@ -4857,7 +4873,7 @@
       ]
      },
      {
-      "rank": 7,
+      "rank": 8,
       "name": "Konrad, Michael",
       "foreign": null,
       "status": "E",
@@ -4868,22 +4884,6 @@
        0,
        0,
        0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Hucke, Erik",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 360.8,
-      "results": [
-       0,
-       0,
-       0,
-       372,
-       374,
        0,
        0
       ]
@@ -4919,14 +4919,14 @@
   {
    "name": "SV Tell Rückingen",
    "setlist": {
-    "updatedAt": "2026-11-26T13:42",
+    "updatedAt": "2026-12-01T15:56",
     "entries": [
      {
       "rank": 1,
       "name": "Borgmann, Liv",
       "foreign": null,
       "status": "S",
-      "startAverage": 372.67,
+      "startAverage": 370.6,
       "results": [
        373,
        372,
@@ -4939,6 +4939,38 @@
      },
      {
       "rank": 2,
+      "name": "Harbach, Thomas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365,
+      "results": [
+       368,
+       365,
+       359,
+       367,
+       366,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Borgmann, Oliver",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 364.8,
+      "results": [
+       352,
+       366,
+       370,
+       367,
+       369,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
       "name": "Chwalek, Jens",
       "foreign": null,
       "status": "S",
@@ -4954,43 +4986,11 @@
       ]
      },
      {
-      "rank": 3,
-      "name": "Harbach, Thomas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 364,
-      "results": [
-       368,
-       365,
-       359,
-       367,
-       366,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Borgmann, Oliver",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 362.67,
-      "results": [
-       352,
-       366,
-       370,
-       367,
-       369,
-       0,
-       0
-      ]
-     },
-     {
       "rank": 5,
       "name": "Joswig, Yvo",
       "foreign": null,
       "status": "F",
-      "startAverage": 353,
+      "startAverage": 350.67,
       "results": [
        0,
        0,
@@ -5003,6 +5003,22 @@
      },
      {
       "rank": 6,
+      "name": "Sczeburek, Frank",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 349.5,
+      "results": [
+       0,
+       0,
+       0,
+       354,
+       345,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
       "name": "Borgmann, Leonhard",
       "foreign": null,
       "status": "S",
@@ -5013,22 +5029,6 @@
        0,
        0,
        0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Sczeburek, Frank",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       354,
-       345,
        0,
        0
       ]
@@ -5064,7 +5064,7 @@
   {
    "name": "SV Hettenhausen",
    "setlist": {
-    "updatedAt": "2026-11-26T13:43",
+    "updatedAt": "2026-12-01T15:57",
     "entries": [
      {
       "rank": 1,
@@ -5087,7 +5087,7 @@
       "name": "Morawietz, Stefan",
       "foreign": null,
       "status": "S",
-      "startAverage": 361.29,
+      "startAverage": 366,
       "results": [
        0,
        0,
@@ -5116,26 +5116,10 @@
      },
      {
       "rank": 4,
-      "name": "Trippel, Stephan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 357.67,
-      "results": [
-       359,
-       354,
-       360,
-       358,
-       363,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
       "name": "Grohmann, Stefan",
       "foreign": null,
       "status": "S",
-      "startAverage": 357.33,
+      "startAverage": 359,
       "results": [
        370,
        357,
@@ -5147,11 +5131,27 @@
       ]
      },
      {
+      "rank": 5,
+      "name": "Trippel, Stephan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 358.8,
+      "results": [
+       359,
+       354,
+       360,
+       358,
+       363,
+       0,
+       0
+      ]
+     },
+     {
       "rank": 6,
       "name": "Bauer, Stefan",
       "foreign": null,
       "status": "S",
-      "startAverage": 357,
+      "startAverage": 357.2,
       "results": [
        353,
        359,
@@ -5167,7 +5167,7 @@
       "name": "Vogel, Jochen",
       "foreign": null,
       "status": "S",
-      "startAverage": 353,
+      "startAverage": 356.5,
       "results": [
        360,
        346,
@@ -5209,7 +5209,7 @@
   {
    "name": "Polizei SC Dinslaken",
    "setlist": {
-    "updatedAt": "2026-11-26T13:43",
+    "updatedAt": "2026-12-01T15:56",
     "entries": [
      {
       "rank": 1,
@@ -5232,7 +5232,7 @@
       "name": "Bruns, Eike",
       "foreign": null,
       "status": "S",
-      "startAverage": 369.33,
+      "startAverage": 370,
       "results": [
        368,
        370,
@@ -5248,7 +5248,7 @@
       "name": "Klump, Sascha",
       "foreign": null,
       "status": "S",
-      "startAverage": 367.33,
+      "startAverage": 369,
       "results": [
        373,
        363,
@@ -5264,7 +5264,7 @@
       "name": "Sersch, Philipp",
       "foreign": null,
       "status": "E",
-      "startAverage": 365,
+      "startAverage": 360,
       "results": [
        0,
        0,
@@ -5280,7 +5280,7 @@
       "name": "Beuth, Dirk",
       "foreign": null,
       "status": "S",
-      "startAverage": 356,
+      "startAverage": 359.25,
       "results": [
        349,
        363,
@@ -5293,15 +5293,15 @@
      },
      {
       "rank": 6,
-      "name": "Rühl, Marion",
+      "name": "Koch, Kirstin",
       "foreign": null,
-      "status": "E",
-      "startAverage": 349.5,
+      "status": "S",
+      "startAverage": 349,
       "results": [
+       355,
+       343,
        0,
        0,
-       0,
-       345,
        0,
        0,
        0
@@ -5312,7 +5312,7 @@
       "name": "Freise, Stefan",
       "foreign": null,
       "status": "S",
-      "startAverage": 349,
+      "startAverage": 348.75,
       "results": [
        349,
        353,
@@ -5325,15 +5325,15 @@
      },
      {
       "rank": 8,
-      "name": "Koch, Kirstin",
+      "name": "Rühl, Marion",
       "foreign": null,
-      "status": "S",
-      "startAverage": 349,
+      "status": "E",
+      "startAverage": 345,
       "results": [
-       355,
-       343,
        0,
        0,
+       0,
+       345,
        0,
        0,
        0
@@ -5418,14 +5418,14 @@
   {
    "name": "SV Nieder-Florstadt",
    "setlist": {
-    "updatedAt": "2026-11-26T13:43",
+    "updatedAt": "2026-12-01T15:56",
     "entries": [
      {
       "rank": 1,
       "name": "Sonsalla, Maximilian",
       "foreign": null,
       "status": "S",
-      "startAverage": 374.67,
+      "startAverage": 373.4,
       "results": [
        374,
        378,
@@ -5441,7 +5441,7 @@
       "name": "Lappessen, Leo",
       "foreign": null,
       "status": "S",
-      "startAverage": 369.33,
+      "startAverage": 369.8,
       "results": [
        369,
        362,
@@ -5457,7 +5457,7 @@
       "name": "Lexa, Roman",
       "foreign": null,
       "status": "S",
-      "startAverage": 362,
+      "startAverage": 364.33,
       "results": [
        0,
        0,
@@ -5470,22 +5470,6 @@
      },
      {
       "rank": 4,
-      "name": "Kraft, Wolfgang",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 359.67,
-      "results": [
-       352,
-       366,
-       361,
-       352,
-       358,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
       "name": "Kraft, Jessica",
       "foreign": null,
       "status": "E",
@@ -5501,7 +5485,7 @@
       ]
      },
      {
-      "rank": 6,
+      "rank": 5,
       "name": "Sonsalla, Siegfried",
       "foreign": null,
       "status": "E",
@@ -5512,6 +5496,22 @@
        0,
        0,
        0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Kraft, Wolfgang",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357.8,
+      "results": [
+       352,
+       366,
+       361,
+       352,
+       358,
        0,
        0
       ]
@@ -5553,7 +5553,7 @@
       "name": "Kraft, Klaus",
       "foreign": null,
       "status": "E",
-      "startAverage": 346.5,
+      "startAverage": 350,
       "results": [
        0,
        0,
@@ -5579,14 +5579,14 @@
   {
    "name": "KKV Hunstig",
    "setlist": {
-    "updatedAt": "2026-11-29T15:02",
+    "updatedAt": "2026-12-01T15:57",
     "entries": [
      {
       "rank": 1,
       "name": "Dörschlen, Wilfried",
       "foreign": null,
       "status": "S",
-      "startAverage": 370.67,
+      "startAverage": 368.5,
       "results": [
        365,
        371,
@@ -5618,7 +5618,7 @@
       "name": "Niebel, Julian",
       "foreign": null,
       "status": "S",
-      "startAverage": 362.67,
+      "startAverage": 362.4,
       "results": [
        362,
        359,
@@ -5634,7 +5634,7 @@
       "name": "Hunz, Maria",
       "foreign": null,
       "status": "S",
-      "startAverage": 360.33,
+      "startAverage": 361.8,
       "results": [
        354,
        364,
@@ -5647,26 +5647,10 @@
      },
      {
       "rank": 5,
-      "name": "Spies, Alexander",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 353,
-      "results": [
-       346,
-       350,
-       363,
-       338,
-       352,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
       "name": "Birkner, Andreas",
       "foreign": null,
       "status": "S",
-      "startAverage": 351,
+      "startAverage": 350,
       "results": [
        343,
        352,
@@ -5678,7 +5662,39 @@
       ]
      },
      {
+      "rank": 6,
+      "name": "Spies, Alexander",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 349.8,
+      "results": [
+       346,
+       350,
+       363,
+       338,
+       352,
+       0,
+       0
+      ]
+     },
+     {
       "rank": 7,
+      "name": "Eck, Cornelia",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 293,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       293,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
       "name": "Birkner, Vivienne",
       "foreign": null,
       "status": "E",
@@ -5694,7 +5710,7 @@
       ]
      },
      {
-      "rank": 8,
+      "rank": 9,
       "name": "Seeber, Frank",
       "foreign": null,
       "status": "E",
@@ -5705,22 +5721,6 @@
        0,
        0,
        0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Eck, Cornelia",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       293,
        0,
        0
       ]
