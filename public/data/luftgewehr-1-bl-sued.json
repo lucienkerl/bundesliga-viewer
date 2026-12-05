@@ -69,14 +69,14 @@
   },
   {
    "rank": 11,
-   "team": "SV Pfeil Vöhringen",
-   "singlePoints": "8:17",
+   "team": "Eichenlaub Unterstall",
+   "singlePoints": "9:21",
    "teamPoints": "2:10"
   },
   {
    "rank": 12,
-   "team": "Eichenlaub Unterstall",
-   "singlePoints": "8:21",
+   "team": "SV Pfeil Vöhringen",
+   "singlePoints": "8:18",
    "teamPoints": "2:10"
   }
  ],
@@ -5418,20 +5418,20 @@
        "time": "18:00",
        "home": "SV Pfeil Vöhringen",
        "away": "Eichenlaub Unterstall",
-       "homeRings": 497,
-       "awayRings": 393,
+       "homeRings": 1193,
+       "awayRings": 1082,
        "homePoints": 3,
-       "awayPoints": 1,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Dallinger, Maximilian",
-          "total": 100,
+          "total": 199,
           "series": [
            100,
-           0,
+           99,
            0,
            0
           ],
@@ -5439,10 +5439,10 @@
          },
          "away": {
           "name": "Diem, Patrick",
-          "total": 99,
+          "total": 197,
           "series": [
            99,
-           0,
+           98,
            0,
            0
           ],
@@ -5455,21 +5455,21 @@
          "position": 2,
          "home": {
           "name": "Denes, Eszter",
-          "total": 198,
+          "total": 397,
           "series": [
            99,
            99,
-           0,
-           0
+           99,
+           100
           ],
           "shootOff": null
          },
          "away": {
           "name": "Haberl, Anna",
-          "total": 96,
+          "total": 196,
           "series": [
            96,
-           0,
+           100,
            0,
            0
           ],
@@ -5482,48 +5482,21 @@
          "position": 3,
          "home": {
           "name": "Kraus, Amelie",
-          "total": 99,
+          "total": 299,
           "series": [
            99,
-           0,
-           0,
+           100,
+           100,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Zellinger, Marc",
-          "total": 99,
+          "total": 199,
           "series": [
            99,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "homePoint": 0,
-         "awayPoint": 0
-        },
-        {
-         "position": 4,
-         "home": {
-          "name": "Koenders, David",
-          "total": 100,
-          "series": [
            100,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "away": {
-          "name": "Knoch, Felix",
-          "total": 0,
-          "series": [
-           0,
-           0,
            0,
            0
           ],
@@ -5533,12 +5506,39 @@
          "awayPoint": 0
         },
         {
+         "position": 4,
+         "home": {
+          "name": "Koenders, David",
+          "total": 200,
+          "series": [
+           100,
+           100,
+           0,
+           0
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Knoch, Felix",
+          "total": 293,
+          "series": [
+           95,
+           99,
+           99,
+           0
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
          "position": 5,
          "home": {
           "name": "Steffen-Dix, Hannah",
-          "total": 0,
+          "total": 98,
           "series": [
-           0,
+           98,
            0,
            0,
            0
@@ -5547,10 +5547,10 @@
          },
          "away": {
           "name": "Böck, Sonja",
-          "total": 99,
+          "total": 197,
           "series": [
            99,
-           0,
+           98,
            0,
            0
           ],
@@ -12488,223 +12488,6 @@
    }
   },
   {
-   "name": "SV Pfeil Vöhringen",
-   "setlist": {
-    "updatedAt": "2026-12-04T15:54",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Valarivan, Elavenil",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 400,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       400,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Privratsky, Jiri",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 399.25,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Dallinger, Maximilian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 398.33,
-      "results": [
-       398,
-       398,
-       0,
-       0,
-       399,
-       100,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Babuta, Arjun",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 398,
-      "results": [
-       398,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Denes, Eszter",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 398,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       198,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Kraus, Amelie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 397.13,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       99,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Back, Antonia",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396.43,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Vanitha Suresh, Naraen Pranav",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Koenders, David",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       100,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Steffen-Dix, Hannah",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 397.71,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A75D8C4B-1C61-4E63-9E29-4BB25CD88E02/3003",
-   "club": {
-    "name": "SchV \"Pfeil\" Vöhringen",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Illerstraße 28",
-    "city": "89269 Vöhringen",
-    "website": "https://schuetzenverein-voehringen.de/",
-    "logo": "logos/B4AB2FA3-5364-4F7B-A725-6E10583BEE81.webp"
-   }
-  },
-  {
    "name": "Eichenlaub Unterstall",
    "setlist": {
     "updatedAt": "2026-12-04T15:51",
@@ -12721,7 +12504,7 @@
        0,
        0,
        0,
-       99,
+       197,
        0,
        0,
        0,
@@ -12801,7 +12584,7 @@
        0,
        0,
        391,
-       96,
+       295,
        0,
        0,
        0,
@@ -12821,7 +12604,7 @@
        391,
        0,
        389,
-       99,
+       298,
        0,
        0,
        0,
@@ -12861,7 +12644,7 @@
        388,
        0,
        0,
-       0,
+       293,
        0,
        0,
        0,
@@ -12901,7 +12684,7 @@
        0,
        383,
        0,
-       99,
+       197,
        0,
        0,
        0,
@@ -12959,6 +12742,223 @@
     "city": "86673 Unterstall",
     "website": "https://www.eichenlaub-unterstall.de",
     "logo": "logos/5AB8D5C9-2E8F-486A-B296-DB018E1C02AA.webp"
+   }
+  },
+  {
+   "name": "SV Pfeil Vöhringen",
+   "setlist": {
+    "updatedAt": "2026-12-04T15:54",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Valarivan, Elavenil",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 400,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       400,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Privratsky, Jiri",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 399.25,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Dallinger, Maximilian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 398.33,
+      "results": [
+       398,
+       398,
+       0,
+       0,
+       399,
+       299,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Babuta, Arjun",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 398,
+      "results": [
+       398,
+       398,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Denes, Eszter",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 398,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       397,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Kraus, Amelie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 397.13,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       399,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Back, Antonia",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396.43,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Vanitha Suresh, Naraen Pranav",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Koenders, David",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       300,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Steffen-Dix, Hannah",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 397.71,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       297,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A75D8C4B-1C61-4E63-9E29-4BB25CD88E02/3003",
+   "club": {
+    "name": "SchV \"Pfeil\" Vöhringen",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Illerstraße 28",
+    "city": "89269 Vöhringen",
+    "website": "https://schuetzenverein-voehringen.de/",
+    "logo": "logos/B4AB2FA3-5364-4F7B-A725-6E10583BEE81.webp"
    }
   }
  ]
