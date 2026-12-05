@@ -16,8 +16,8 @@
   {
    "rank": 2,
    "team": "Bund München",
-   "singlePoints": "20:5",
-   "teamPoints": "10:0"
+   "singlePoints": "25:5",
+   "teamPoints": "12:0"
   },
   {
    "rank": 3,
@@ -46,8 +46,8 @@
   {
    "rank": 7,
    "team": "FSG Kempten 1",
-   "singlePoints": "10:15",
-   "teamPoints": "4:6"
+   "singlePoints": "10:20",
+   "teamPoints": "4:8"
   },
   {
    "rank": 8,
@@ -4964,146 +4964,146 @@
        "time": "18:00",
        "home": "FSG Kempten 1",
        "away": "Bund München",
-       "homeRings": 0,
-       "awayRings": 0,
+       "homeRings": 1964,
+       "awayRings": 1988,
        "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "awayPoints": 5,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Gegler, Manuel",
-          "total": 0,
+          "total": 395,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           98,
+           99,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bühlmeyer, Hanna",
-          "total": 0,
+          "total": 400,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           100,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Schläpfer, Barbara",
-          "total": 0,
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           100,
+           98,
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Ulbrich, Maximilian",
-          "total": 0,
+          "total": 399,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           100,
+           99
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Müller, Marie",
-          "total": 0,
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           96,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Entrichel, Ales",
-          "total": 0,
+          "total": 398,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           99,
+           99
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Oberhauser, Teresa",
-          "total": 0,
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           98,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bauer, Magdalena",
-          "total": 0,
+          "total": 398,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           100,
+           100,
+           99
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Schwarzer, Dominik",
-          "total": 0,
+          "total": 390,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           99,
+           96,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Mangold, Anita",
-          "total": 0,
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           98,
+           97,
+           99
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       }
@@ -5419,7 +5419,7 @@
        "home": "SV Pfeil Vöhringen",
        "away": "Eichenlaub Unterstall",
        "homeRings": 1989,
-       "awayRings": 1868,
+       "awayRings": 1963,
        "homePoints": 5,
        "awayPoints": 0,
        "played": true,
@@ -5547,12 +5547,12 @@
          },
          "away": {
           "name": "Böck, Sonja",
-          "total": 294,
+          "total": 389,
           "series": [
            99,
            98,
            97,
-           0
+           95
           ],
           "shootOff": null
          },
@@ -10451,7 +10451,7 @@
        399,
        399,
        400,
-       0,
+       400,
        0,
        0,
        0,
@@ -10471,7 +10471,7 @@
        0,
        0,
        398,
-       0,
+       399,
        0,
        0,
        0,
@@ -10511,7 +10511,7 @@
        0,
        0,
        0,
-       0,
+       398,
        0,
        0,
        0,
@@ -10551,7 +10551,7 @@
        396,
        397,
        399,
-       0,
+       398,
        0,
        0,
        0,
@@ -10591,7 +10591,7 @@
        395,
        394,
        0,
-       0,
+       393,
        0,
        0,
        0,
@@ -11596,7 +11596,7 @@
        396,
        393,
        398,
-       0,
+       395,
        0,
        0,
        0,
@@ -11616,7 +11616,7 @@
        396,
        394,
        0,
-       0,
+       393,
        0,
        0,
        0,
@@ -11636,7 +11636,7 @@
        395,
        393,
        395,
-       0,
+       393,
        0,
        0,
        0,
@@ -11656,7 +11656,7 @@
        398,
        394,
        394,
-       0,
+       393,
        0,
        0,
        0,
@@ -11776,7 +11776,7 @@
        0,
        0,
        0,
-       0,
+       390,
        0,
        0,
        0,
@@ -12901,7 +12901,7 @@
        0,
        383,
        0,
-       294,
+       389,
        0,
        0,
        0,
