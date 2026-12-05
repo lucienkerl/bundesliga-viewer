@@ -9,26 +9,26 @@
  "table": [
   {
    "rank": 1,
-   "team": "Bund München",
-   "singlePoints": "19:6",
+   "team": "SSV Kronau",
+   "singlePoints": "22:3",
    "teamPoints": "10:0"
   },
   {
    "rank": 2,
-   "team": "SSV Kronau",
-   "singlePoints": "21:4",
-   "teamPoints": "8:2"
+   "team": "Bund München",
+   "singlePoints": "20:5",
+   "teamPoints": "10:0"
   },
   {
    "rank": 3,
-   "team": "SV Pfeil Vöhringen",
-   "singlePoints": "18:7",
+   "team": "SSG RWS Fürth 1",
+   "singlePoints": "17:8",
    "teamPoints": "8:2"
   },
   {
    "rank": 4,
-   "team": "SSG RWS Fürth 1",
-   "singlePoints": "17:8",
+   "team": "SV Germania Prittlbach",
+   "singlePoints": "10:11",
    "teamPoints": "8:2"
   },
   {
@@ -39,32 +39,32 @@
   },
   {
    "rank": 6,
-   "team": "SV Germania Prittlbach",
-   "singlePoints": "9:16",
-   "teamPoints": "6:4"
-  },
-  {
-   "rank": 7,
    "team": "SV Fenken",
    "singlePoints": "14:11",
    "teamPoints": "4:6"
   },
   {
+   "rank": 7,
+   "team": "FSG Kempten 1",
+   "singlePoints": "10:15",
+   "teamPoints": "4:6"
+  },
+  {
    "rank": 8,
+   "team": "Gmütlichkeit Luckenpaint",
+   "singlePoints": "8:17",
+   "teamPoints": "4:6"
+  },
+  {
+   "rank": 9,
    "team": "Gemütlichkeit Mertingen",
    "singlePoints": "10:15",
    "teamPoints": "2:8"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "SG Endorf",
    "singlePoints": "9:16",
-   "teamPoints": "2:8"
-  },
-  {
-   "rank": 10,
-   "team": "FSG Kempten 1",
-   "singlePoints": "7:18",
    "teamPoints": "2:8"
   },
   {
@@ -75,9 +75,9 @@
   },
   {
    "rank": 12,
-   "team": "Gmütlichkeit Luckenpaint",
-   "singlePoints": "5:20",
-   "teamPoints": "2:8"
+   "team": "SV Pfeil Vöhringen",
+   "singlePoints": "5:16",
+   "teamPoints": "0:10"
   }
  ],
  "matchDays": [
@@ -247,9 +247,9 @@
        "home": "FSG Kempten 1",
        "away": "SV Pfeil Vöhringen",
        "homeRings": 1969,
-       "awayRings": 1984,
-       "homePoints": 1,
-       "awayPoints": 4,
+       "awayRings": 796,
+       "homePoints": 4,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
@@ -321,17 +321,17 @@
          },
          "away": {
           "name": "Steffen-Dix, Hannah",
-          "total": 399,
+          "total": 0,
           "series": [
-           100,
-           100,
-           99,
-           100
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 4,
@@ -348,17 +348,17 @@
          },
          "away": {
           "name": "Kraus, Amelie",
-          "total": 396,
+          "total": 0,
           "series": [
-           99,
-           98,
-           100,
-           99
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 5,
@@ -375,17 +375,17 @@
          },
          "away": {
           "name": "Back, Antonia",
-          "total": 393,
+          "total": 0,
           "series": [
-           97,
-           99,
-           98,
-           99
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         }
        ]
       },
@@ -1012,10 +1012,10 @@
        "time": "10:00",
        "home": "SV Pfeil Vöhringen",
        "away": "Gmütlichkeit Luckenpaint",
-       "homeRings": 1986,
+       "homeRings": 796,
        "awayRings": 1953,
-       "homePoints": 5,
-       "awayPoints": 0,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
@@ -1076,12 +1076,12 @@
          "position": 3,
          "home": {
           "name": "Steffen-Dix, Hannah",
-          "total": 399,
+          "total": 0,
           "series": [
-           100,
-           99,
-           100,
-           100
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
@@ -1096,19 +1096,19 @@
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Kraus, Amelie",
-          "total": 395,
+          "total": 0,
           "series": [
-           99,
-           100,
-           99,
-           97
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
@@ -1123,19 +1123,19 @@
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Back, Antonia",
-          "total": 396,
+          "total": 0,
           "series": [
-           99,
-           100,
-           99,
-           98
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
@@ -1150,8 +1150,8 @@
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         }
        ]
       },
@@ -1926,22 +1926,22 @@
        "time": "15:00",
        "home": "SV Pfeil Vöhringen",
        "away": "SV Germania Prittlbach",
-       "homeRings": 1987,
+       "homeRings": 0,
        "awayRings": 394,
-       "homePoints": 5,
-       "awayPoints": 0,
+       "homePoints": 0,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Steffen-Dix, Hannah",
-          "total": 397,
+          "total": 0,
           "series": [
-           98,
-           99,
-           100,
-           100
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
@@ -1956,19 +1956,19 @@
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Vanitha Suresh, Naraen Pranav",
-          "total": 398,
+          "total": 0,
           "series": [
-           100,
-           100,
-           99,
-           99
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
@@ -1983,19 +1983,19 @@
           ],
           "shootOff": null
          },
-         "homePoint": 1,
+         "homePoint": 0,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Kraus, Amelie",
-          "total": 398,
+          "total": 0,
           "series": [
-           99,
-           100,
-           100,
-           99
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
@@ -2010,19 +2010,19 @@
           ],
           "shootOff": null
          },
-         "homePoint": 1,
+         "homePoint": 0,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Koenders, David",
-          "total": 396,
+          "total": 0,
           "series": [
-           99,
-           97,
-           100,
-           100
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
@@ -2037,19 +2037,19 @@
           ],
           "shootOff": null
          },
-         "homePoint": 1,
+         "homePoint": 0,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Back, Antonia",
-          "total": 398,
+          "total": 0,
           "series": [
-           99,
-           99,
-           100,
-           100
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
@@ -2064,7 +2064,7 @@
           ],
           "shootOff": null
          },
-         "homePoint": 1,
+         "homePoint": 0,
          "awayPoint": 0
         }
        ]
@@ -2989,9 +2989,9 @@
        "home": "Bund München",
        "away": "SV Pfeil Vöhringen",
        "homeRings": 1984,
-       "awayRings": 1985,
-       "homePoints": 4,
-       "awayPoints": 1,
+       "awayRings": 0,
+       "homePoints": 5,
+       "awayPoints": 0,
        "played": true,
        "pairs": [
         {
@@ -3005,18 +3005,18 @@
            99,
            100
           ],
-          "shootOff": 10.8
+          "shootOff": null
          },
          "away": {
           "name": "Steffen-Dix, Hannah",
-          "total": 396,
+          "total": 0,
           "series": [
-           99,
-           99,
-           100,
-           98
+           0,
+           0,
+           0,
+           0
           ],
-          "shootOff": 9.5
+          "shootOff": null
          },
          "homePoint": 1,
          "awayPoint": 0
@@ -3036,12 +3036,12 @@
          },
          "away": {
           "name": "Vanitha Suresh, Naraen Pranav",
-          "total": 398,
+          "total": 0,
           "series": [
-           100,
-           100,
-           98,
-           100
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
@@ -3059,18 +3059,18 @@
            100,
            99
           ],
-          "shootOff": 10
+          "shootOff": null
          },
          "away": {
           "name": "Kraus, Amelie",
-          "total": 398,
+          "total": 0,
           "series": [
-           99,
-           100,
-           99,
-           100
+           0,
+           0,
+           0,
+           0
           ],
-          "shootOff": 9
+          "shootOff": null
          },
          "homePoint": 1,
          "awayPoint": 0
@@ -3090,17 +3090,17 @@
          },
          "away": {
           "name": "Koenders, David",
-          "total": 397,
+          "total": 0,
           "series": [
-           99,
-           100,
-           98,
-           100
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 5,
@@ -3117,12 +3117,12 @@
          },
          "away": {
           "name": "Back, Antonia",
-          "total": 396,
+          "total": 0,
           "series": [
-           100,
-           98,
-           99,
-           99
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
@@ -4357,9 +4357,9 @@
        "home": "SSV Kronau",
        "away": "SV Pfeil Vöhringen",
        "homeRings": 1985,
-       "awayRings": 1985,
-       "homePoints": 2,
-       "awayPoints": 3,
+       "awayRings": 799,
+       "homePoints": 3,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
@@ -4431,12 +4431,12 @@
          },
          "away": {
           "name": "Steffen-Dix, Hannah",
-          "total": 397,
+          "total": 0,
           "series": [
-           99,
-           98,
-           100,
-           100
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
@@ -4458,12 +4458,12 @@
          },
          "away": {
           "name": "Kraus, Amelie",
-          "total": 393,
+          "total": 0,
           "series": [
-           96,
-           99,
-           99,
-           99
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
@@ -4485,17 +4485,17 @@
          },
          "away": {
           "name": "Koenders, David",
-          "total": 396,
+          "total": 0,
           "series": [
-           98,
-           100,
-           100,
-           98
+           0,
+           0,
+           0,
+           0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         }
        ]
       },
@@ -10138,226 +10138,9 @@
  ],
  "teams": [
   {
-   "name": "Bund München",
-   "setlist": {
-    "updatedAt": "2026-11-22T21:38",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Gorsa, Petar",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 400,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Sollazzo, Danilo Dennis",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 400,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Bühlmeyer, Hanna",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 399.2,
-      "results": [
-       399,
-       399,
-       399,
-       399,
-       400,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Ulbrich, Maximilian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 398.67,
-      "results": [
-       398,
-       400,
-       0,
-       0,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Bühlmeyer, Daniel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 397.8,
-      "results": [
-       396,
-       398,
-       398,
-       398,
-       399,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Entrichel, Ales",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 397.33,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Tashtchiev, Olga",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 396.33,
-      "results": [
-       394,
-       398,
-       0,
-       0,
-       397,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Bauer, Magdalena",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396.2,
-      "results": [
-       394,
-       395,
-       396,
-       397,
-       399,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Ravishankar, Sri Karthik Sabari Raj",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 396,
-      "results": [
-       0,
-       0,
-       396,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Mangold, Anita",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 394.5,
-      "results": [
-       0,
-       0,
-       395,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/7BBC39A8-035F-4AA3-AFDB-F9521C2AFD79/3003",
-   "club": {
-    "name": "Kgl. priv. FSG \"Der Bund\" Allach",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Servetstr. 1",
-    "city": "80999 München Ot. Allach",
-    "website": "https://www.derbund.de",
-    "logo": "logos/F5F74B8B-2D47-4404-B38D-5B1CA68C68D9.webp"
-   }
-  },
-  {
    "name": "SSV Kronau",
    "setlist": {
-    "updatedAt": "2026-11-22T21:38",
+    "updatedAt": "2026-12-04T15:51",
     "entries": [
      {
       "rank": 1,
@@ -10612,13 +10395,13 @@
    }
   },
   {
-   "name": "SV Pfeil Vöhringen",
+   "name": "Bund München",
    "setlist": {
-    "updatedAt": "2026-11-22T21:38",
+    "updatedAt": "2026-12-04T15:51",
     "entries": [
      {
       "rank": 1,
-      "name": "Valarivan, Elavenil",
+      "name": "Gorsa, Petar",
       "foreign": "A",
       "status": "E",
       "startAverage": 400,
@@ -10627,7 +10410,7 @@
        0,
        0,
        0,
-       400,
+       0,
        0,
        0,
        0,
@@ -10638,10 +10421,10 @@
      },
      {
       "rank": 2,
-      "name": "Privratsky, Jiri",
+      "name": "Sollazzo, Danilo Dennis",
       "foreign": "A",
       "status": "E",
-      "startAverage": 399.25,
+      "startAverage": 400,
       "results": [
        0,
        0,
@@ -10658,16 +10441,16 @@
      },
      {
       "rank": 3,
-      "name": "Dallinger, Maximilian",
+      "name": "Bühlmeyer, Hanna",
       "foreign": null,
       "status": "S",
-      "startAverage": 398.33,
+      "startAverage": 399.2,
       "results": [
-       398,
-       398,
-       0,
-       0,
        399,
+       399,
+       399,
+       399,
+       400,
        0,
        0,
        0,
@@ -10678,16 +10461,16 @@
      },
      {
       "rank": 4,
-      "name": "Vanitha Suresh, Naraen Pranav",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 398,
+      "name": "Ulbrich, Maximilian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 398.67,
       "results": [
+       398,
+       400,
        0,
        0,
        398,
-       398,
-       0,
        0,
        0,
        0,
@@ -10698,16 +10481,16 @@
      },
      {
       "rank": 5,
-      "name": "Babuta, Arjun",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 398,
+      "name": "Bühlmeyer, Daniel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 397.8,
       "results": [
+       396,
        398,
        398,
-       0,
-       0,
-       0,
+       398,
+       399,
        0,
        0,
        0,
@@ -10718,10 +10501,10 @@
      },
      {
       "rank": 6,
-      "name": "Denes, Eszter",
+      "name": "Entrichel, Ales",
       "foreign": "A",
       "status": "E",
-      "startAverage": 398,
+      "startAverage": 397.33,
       "results": [
        0,
        0,
@@ -10738,15 +10521,15 @@
      },
      {
       "rank": 7,
-      "name": "Steffen-Dix, Hannah",
-      "foreign": null,
+      "name": "Tashtchiev, Olga",
+      "foreign": "A",
       "status": "S",
-      "startAverage": 397.6,
+      "startAverage": 396.33,
       "results": [
-       399,
-       399,
-       397,
-       396,
+       394,
+       398,
+       0,
+       0,
        397,
        0,
        0,
@@ -10758,16 +10541,16 @@
      },
      {
       "rank": 8,
-      "name": "Koenders, David",
+      "name": "Bauer, Magdalena",
       "foreign": null,
       "status": "S",
-      "startAverage": 396.33,
+      "startAverage": 396.2,
       "results": [
-       0,
-       0,
+       394,
+       395,
        396,
        397,
-       396,
+       399,
        0,
        0,
        0,
@@ -10778,16 +10561,16 @@
      },
      {
       "rank": 9,
-      "name": "Kraus, Amelie",
-      "foreign": null,
-      "status": "S",
+      "name": "Ravishankar, Sri Karthik Sabari Raj",
+      "foreign": "A",
+      "status": "E",
       "startAverage": 396,
       "results": [
+       0,
+       0,
        396,
-       395,
-       398,
-       398,
-       393,
+       396,
+       0,
        0,
        0,
        0,
@@ -10798,15 +10581,15 @@
      },
      {
       "rank": 10,
-      "name": "Back, Antonia",
+      "name": "Mangold, Anita",
       "foreign": null,
-      "status": "S",
-      "startAverage": 395.75,
+      "status": "E",
+      "startAverage": 394.5,
       "results": [
-       393,
-       396,
-       398,
-       396,
+       0,
+       0,
+       395,
+       394,
        0,
        0,
        0,
@@ -10818,20 +10601,20 @@
      }
     ]
    },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A75D8C4B-1C61-4E63-9E29-4BB25CD88E02/3003",
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/7BBC39A8-035F-4AA3-AFDB-F9521C2AFD79/3003",
    "club": {
-    "name": "SchV \"Pfeil\" Vöhringen",
+    "name": "Kgl. priv. FSG \"Der Bund\" Allach",
     "federation": "Bayerischer Sportschützenbund",
-    "street": "Illerstraße 28",
-    "city": "89269 Vöhringen",
-    "website": "https://schuetzenverein-voehringen.de/",
-    "logo": "logos/B4AB2FA3-5364-4F7B-A725-6E10583BEE81.webp"
+    "street": "Servetstr. 1",
+    "city": "80999 München Ot. Allach",
+    "website": "https://www.derbund.de",
+    "logo": "logos/F5F74B8B-2D47-4404-B38D-5B1CA68C68D9.webp"
    }
   },
   {
    "name": "SSG RWS Fürth 1",
    "setlist": {
-    "updatedAt": "2026-11-22T21:38",
+    "updatedAt": "2026-12-04T15:51",
     "entries": [
      {
       "rank": 1,
@@ -11026,246 +10809,9 @@
    }
   },
   {
-   "name": "Eichenlaub Saltendorf",
-   "setlist": {
-    "updatedAt": "2026-11-22T21:38",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Mainetti, Giulia",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 398.8,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Tucker, Mary",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 397.67,
-      "results": [
-       397,
-       398,
-       0,
-       0,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Lorenz, Ramona",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 396,
-      "results": [
-       396,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Preis, Andreas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396,
-      "results": [
-       398,
-       396,
-       394,
-       395,
-       397,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Hößl, Sabrina",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.67,
-      "results": [
-       0,
-       395,
-       0,
-       394,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Morgott, Sarah",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.6,
-      "results": [
-       398,
-       396,
-       397,
-       394,
-       393,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Blamauer, Nikolaus",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 395.5,
-      "results": [
-       0,
-       0,
-       395,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Gleißner, Vanessa",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395,
-      "results": [
-       0,
-       397,
-       393,
-       394,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Haberhauer, Anna",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 394.5,
-      "results": [
-       396,
-       0,
-       393,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Schmirl, Alexander",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 390.93,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Daum, Celina",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 390.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A0391AB3-DA76-43BB-8448-2DB0D24FC3DB/3003",
-   "club": {
-    "name": "Eichenlaub Saltendorf a. d. Naab e.V.",
-    "federation": "Oberpfälzer Schützenbund",
-    "street": "Zum Kronbertsanger 5",
-    "city": "93158 Teublitz Ot. Saltendorf",
-    "website": null,
-    "logo": "logos/FBBF2056-3E3B-46C6-B5BE-B034F17A1C0E.webp"
-   }
-  },
-  {
    "name": "SV Germania Prittlbach",
    "setlist": {
-    "updatedAt": "2026-11-22T21:38",
+    "updatedAt": "2026-12-04T15:51",
     "entries": [
      {
       "rank": 1,
@@ -11500,9 +11046,246 @@
    }
   },
   {
+   "name": "Eichenlaub Saltendorf",
+   "setlist": {
+    "updatedAt": "2026-12-04T15:51",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Mainetti, Giulia",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 398.8,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Tucker, Mary",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 397.67,
+      "results": [
+       397,
+       398,
+       0,
+       0,
+       398,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Lorenz, Ramona",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 396,
+      "results": [
+       396,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Preis, Andreas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396,
+      "results": [
+       398,
+       396,
+       394,
+       395,
+       397,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Hößl, Sabrina",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395.67,
+      "results": [
+       0,
+       395,
+       0,
+       394,
+       398,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Morgott, Sarah",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395.6,
+      "results": [
+       398,
+       396,
+       397,
+       394,
+       393,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Blamauer, Nikolaus",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 395.5,
+      "results": [
+       0,
+       0,
+       395,
+       396,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Gleißner, Vanessa",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395,
+      "results": [
+       0,
+       397,
+       393,
+       394,
+       396,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Haberhauer, Anna",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 394.5,
+      "results": [
+       396,
+       0,
+       393,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Schmirl, Alexander",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 390.93,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Daum, Celina",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 390.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A0391AB3-DA76-43BB-8448-2DB0D24FC3DB/3003",
+   "club": {
+    "name": "Eichenlaub Saltendorf a. d. Naab e.V.",
+    "federation": "Oberpfälzer Schützenbund",
+    "street": "Zum Kronbertsanger 5",
+    "city": "93158 Teublitz Ot. Saltendorf",
+    "website": null,
+    "logo": "logos/FBBF2056-3E3B-46C6-B5BE-B034F17A1C0E.webp"
+   }
+  },
+  {
    "name": "SV Fenken",
    "setlist": {
-    "updatedAt": "2026-11-22T21:38",
+    "updatedAt": "2026-12-04T15:51",
     "entries": [
      {
       "rank": 1,
@@ -11757,9 +11540,443 @@
    }
   },
   {
+   "name": "FSG Kempten 1",
+   "setlist": {
+    "updatedAt": "2026-12-04T15:51",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Dubska, Barbora",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 398.6,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Greuter, Sandro",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 396,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Gegler, Manuel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395.8,
+      "results": [
+       396,
+       396,
+       396,
+       393,
+       398,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Schläpfer, Barbara",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 395.75,
+      "results": [
+       398,
+       395,
+       396,
+       394,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Müller, Marie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394.8,
+      "results": [
+       395,
+       396,
+       395,
+       393,
+       395,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Oberhauser, Teresa",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394.4,
+      "results": [
+       392,
+       394,
+       398,
+       394,
+       394,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Dürr, Christoph",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 393,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       393,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Hagspiel, Elias",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 392.5,
+      "results": [
+       0,
+       0,
+       390,
+       0,
+       395,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Gegler, Jacqueline",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 391,
+      "results": [
+       388,
+       393,
+       0,
+       392,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Aichele, Clara",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 390.21,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Keck, Franziska",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 389.93,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Schwarzer, Dominik",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 388.86,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/CA033B7E-7385-449A-8544-C05A5FDB63B5/3003",
+   "club": {
+    "name": "Kgl.priv.FSG 1466 Kempten",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Lindauer Str. 173",
+    "city": "87435 Kempten",
+    "website": null,
+    "logo": "logos/DB03E928-102F-42F3-8D9B-7C5439E4E659.webp"
+   }
+  },
+  {
+   "name": "Gmütlichkeit Luckenpaint",
+   "setlist": {
+    "updatedAt": "2026-12-04T15:51",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Entner, Patrick",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 400,
+      "results": [
+       0,
+       0,
+       400,
+       400,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Züger, Muriel",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 397,
+      "results": [
+       397,
+       396,
+       0,
+       0,
+       398,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Ruhland, Noah",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394,
+      "results": [
+       396,
+       393,
+       391,
+       396,
+       394,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Karlon, Alexander",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 392.4,
+      "results": [
+       394,
+       389,
+       393,
+       392,
+       394,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Pokorny, Isabella",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 391.4,
+      "results": [
+       389,
+       389,
+       390,
+       395,
+       394,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Neumeyer, Sybille",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 391.08,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Dummer, Marion",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 388.89,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Hauner, Sara-Marie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 386.2,
+      "results": [
+       391,
+       386,
+       386,
+       382,
+       386,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/6497388B-44B6-4ED8-A0D7-D894CAB7DF56/3003",
+   "club": {
+    "name": "G`mütlichkeit Luckenpaint e. V.",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Dünzlinger Straße 6",
+    "city": "93107 Thalmassing",
+    "website": "https://www.gmuetlichkeit-luckenpaint.de",
+    "logo": "logos/19A1CFC3-5BCE-4B95-9831-6A33AF1E6309.webp"
+   }
+  },
+  {
    "name": "Gemütlichkeit Mertingen",
    "setlist": {
-    "updatedAt": "2026-11-22T21:38",
+    "updatedAt": "2026-12-04T15:51",
     "entries": [
      {
       "rank": 1,
@@ -12016,7 +12233,7 @@
   {
    "name": "SG Endorf",
    "setlist": {
-    "updatedAt": "2026-11-22T21:38",
+    "updatedAt": "2026-12-04T15:51",
     "entries": [
      {
       "rank": 1,
@@ -12271,266 +12488,9 @@
    }
   },
   {
-   "name": "FSG Kempten 1",
-   "setlist": {
-    "updatedAt": "2026-11-22T21:38",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Dubska, Barbora",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 398.6,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Greuter, Sandro",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 396,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Gegler, Manuel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.8,
-      "results": [
-       396,
-       396,
-       396,
-       393,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Schläpfer, Barbara",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 395.75,
-      "results": [
-       398,
-       395,
-       396,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Müller, Marie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 394.8,
-      "results": [
-       395,
-       396,
-       395,
-       393,
-       395,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Oberhauser, Teresa",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 394.4,
-      "results": [
-       392,
-       394,
-       398,
-       394,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Dürr, Christoph",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 393,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       393,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Hagspiel, Elias",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 392.5,
-      "results": [
-       0,
-       0,
-       390,
-       0,
-       395,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Gegler, Jacqueline",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 391,
-      "results": [
-       388,
-       393,
-       0,
-       392,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Aichele, Clara",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 390.21,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Keck, Franziska",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 389.93,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Schwarzer, Dominik",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 388.86,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/CA033B7E-7385-449A-8544-C05A5FDB63B5/3003",
-   "club": {
-    "name": "Kgl.priv.FSG 1466 Kempten",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Lindauer Str. 173",
-    "city": "87435 Kempten",
-    "website": null,
-    "logo": "logos/DB03E928-102F-42F3-8D9B-7C5439E4E659.webp"
-   }
-  },
-  {
    "name": "Eichenlaub Unterstall",
    "setlist": {
-    "updatedAt": "2026-11-22T21:38",
+    "updatedAt": "2026-12-04T15:51",
     "entries": [
      {
       "rank": 1,
@@ -12785,22 +12745,22 @@
    }
   },
   {
-   "name": "Gmütlichkeit Luckenpaint",
+   "name": "SV Pfeil Vöhringen",
    "setlist": {
-    "updatedAt": "2026-11-22T21:38",
+    "updatedAt": "2026-12-04T15:54",
     "entries": [
      {
       "rank": 1,
-      "name": "Entner, Patrick",
+      "name": "Valarivan, Elavenil",
       "foreign": "A",
       "status": "E",
       "startAverage": 400,
       "results": [
        0,
        0,
-       400,
-       400,
        0,
+       0,
+       400,
        0,
        0,
        0,
@@ -12811,16 +12771,16 @@
      },
      {
       "rank": 2,
-      "name": "Züger, Muriel",
+      "name": "Privratsky, Jiri",
       "foreign": "A",
-      "status": "S",
-      "startAverage": 397,
+      "status": "E",
+      "startAverage": 399.25,
       "results": [
-       397,
-       396,
        0,
        0,
-       398,
+       0,
+       0,
+       0,
        0,
        0,
        0,
@@ -12831,16 +12791,16 @@
      },
      {
       "rank": 3,
-      "name": "Ruhland, Noah",
+      "name": "Dallinger, Maximilian",
       "foreign": null,
       "status": "S",
-      "startAverage": 394,
+      "startAverage": 398.33,
       "results": [
-       396,
-       393,
-       391,
-       396,
-       394,
+       398,
+       398,
+       0,
+       0,
+       399,
        0,
        0,
        0,
@@ -12851,16 +12811,16 @@
      },
      {
       "rank": 4,
-      "name": "Karlon, Alexander",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 392.4,
+      "name": "Babuta, Arjun",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 398,
       "results": [
-       394,
-       389,
-       393,
-       392,
-       394,
+       398,
+       398,
+       0,
+       0,
+       0,
        0,
        0,
        0,
@@ -12871,16 +12831,16 @@
      },
      {
       "rank": 5,
-      "name": "Pokorny, Isabella",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 391.4,
+      "name": "Denes, Eszter",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 398,
       "results": [
-       389,
-       389,
-       390,
-       395,
-       394,
+       0,
+       0,
+       0,
+       0,
+       0,
        0,
        0,
        0,
@@ -12891,10 +12851,10 @@
      },
      {
       "rank": 6,
-      "name": "Neumeyer, Sybille",
+      "name": "Kraus, Amelie",
       "foreign": null,
-      "status": "E",
-      "startAverage": 391.08,
+      "status": "S",
+      "startAverage": 397.13,
       "results": [
        0,
        0,
@@ -12911,10 +12871,10 @@
      },
      {
       "rank": 7,
-      "name": "Dummer, Marion",
+      "name": "Back, Antonia",
       "foreign": null,
-      "status": "E",
-      "startAverage": 388.89,
+      "status": "S",
+      "startAverage": 396.43,
       "results": [
        0,
        0,
@@ -12931,16 +12891,56 @@
      },
      {
       "rank": 8,
-      "name": "Hauner, Sara-Marie",
+      "name": "Vanitha Suresh, Naraen Pranav",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Koenders, David",
       "foreign": null,
       "status": "S",
-      "startAverage": 386.2,
+      "startAverage": 0,
       "results": [
-       391,
-       386,
-       386,
-       382,
-       386,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Steffen-Dix, Hannah",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 397.71,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
        0,
        0,
        0,
@@ -12951,14 +12951,14 @@
      }
     ]
    },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/6497388B-44B6-4ED8-A0D7-D894CAB7DF56/3003",
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A75D8C4B-1C61-4E63-9E29-4BB25CD88E02/3003",
    "club": {
-    "name": "G`mütlichkeit Luckenpaint e. V.",
+    "name": "SchV \"Pfeil\" Vöhringen",
     "federation": "Bayerischer Sportschützenbund",
-    "street": "Dünzlinger Straße 6",
-    "city": "93107 Thalmassing",
-    "website": "https://www.gmuetlichkeit-luckenpaint.de",
-    "logo": "logos/19A1CFC3-5BCE-4B95-9831-6A33AF1E6309.webp"
+    "street": "Illerstraße 28",
+    "city": "89269 Vöhringen",
+    "website": "https://schuetzenverein-voehringen.de/",
+    "logo": "logos/B4AB2FA3-5364-4F7B-A725-6E10583BEE81.webp"
    }
   }
  ]
