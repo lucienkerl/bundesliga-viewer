@@ -9,15 +9,15 @@
  "table": [
   {
    "rank": 1,
-   "team": "Bund München",
-   "singlePoints": "20:5",
-   "teamPoints": "10:0"
+   "team": "SSV Kronau",
+   "singlePoints": "25:4",
+   "teamPoints": "12:0"
   },
   {
    "rank": 2,
-   "team": "SSV Kronau",
-   "singlePoints": "24:6",
-   "teamPoints": "10:2"
+   "team": "Bund München",
+   "singlePoints": "20:5",
+   "teamPoints": "10:0"
   },
   {
    "rank": 3,
@@ -34,8 +34,8 @@
   {
    "rank": 5,
    "team": "Eichenlaub Saltendorf",
-   "singlePoints": "17:13",
-   "teamPoints": "8:4"
+   "singlePoints": "15:14",
+   "teamPoints": "6:6"
   },
   {
    "rank": 6,
@@ -5122,10 +5122,10 @@
        "time": "15:00",
        "home": "Eichenlaub Saltendorf",
        "away": "SSV Kronau",
-       "homeRings": 1681,
-       "awayRings": 1491,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 1875,
+       "awayRings": 1790,
+       "homePoints": 1,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
@@ -5143,17 +5143,17 @@
          },
          "away": {
           "name": "Weindorf, Larissa",
-          "total": 299,
+          "total": 399,
           "series": [
            100,
            100,
            99,
-           0
+           100
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 2,
@@ -5213,23 +5213,23 @@
          "position": 4,
          "home": {
           "name": "Gleißner, Vanessa",
-          "total": 295,
+          "total": 392,
           "series": [
            100,
            98,
            97,
-           0
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Fix, Colin",
-          "total": 299,
+          "total": 399,
           "series": [
            99,
            100,
            100,
-           0
+           100
           ],
           "shootOff": null
          },
@@ -5240,27 +5240,27 @@
          "position": 5,
          "home": {
           "name": "Haberhauer, Anna",
-          "total": 198,
+          "total": 295,
           "series": [
            98,
            100,
-           0,
+           97,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Wurster, Lana",
-          "total": 196,
+          "total": 295,
           "series": [
            98,
            98,
-           0,
+           99,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 1,
+         "homePoint": 0,
          "awayPoint": 0
         }
        ]
@@ -10138,6 +10138,263 @@
  ],
  "teams": [
   {
+   "name": "SSV Kronau",
+   "setlist": {
+    "updatedAt": "2026-12-04T15:51",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Sahlin, Erik Ola Bjoern",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 399.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Weindorf, Larissa",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 398.33,
+      "results": [
+       399,
+       399,
+       0,
+       0,
+       397,
+       399,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Lotter, Annabelle",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 398.33,
+      "results": [
+       0,
+       0,
+       398,
+       398,
+       399,
+       397,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Stark, Nele",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 398.2,
+      "results": [
+       398,
+       399,
+       399,
+       397,
+       398,
+       300,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Barnick, Gavin Raymond Leigh",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 397.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Braun, Max",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 397.4,
+      "results": [
+       398,
+       397,
+       399,
+       397,
+       396,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Göransson, Hannah",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 397,
+      "results": [
+       396,
+       398,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Fix, Colin",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 396.67,
+      "results": [
+       0,
+       0,
+       399,
+       396,
+       395,
+       399,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Wurster, Lana",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395.75,
+      "results": [
+       395,
+       398,
+       395,
+       395,
+       0,
+       295,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Suck, Carmen",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 393.71,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Hauer, Emily",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 391,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Nietschke, Melanie",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 389.71,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/2B575CF7-CCAF-4ED2-8DB4-C635C5F3893C/3003",
+   "club": {
+    "name": "Sportschützenverein Kronau",
+    "federation": "Badischer Sportschützenverband",
+    "street": "Im Mühlhag",
+    "city": "76709 Kronau",
+    "website": "https://www.ssv-kronau.de",
+    "logo": "logos/DB774446-A4FB-423D-9867-463701242382.webp"
+   }
+  },
+  {
    "name": "Bund München",
    "setlist": {
     "updatedAt": "2026-12-04T15:51",
@@ -10352,263 +10609,6 @@
     "city": "80999 München Ot. Allach",
     "website": "https://www.derbund.de",
     "logo": "logos/F5F74B8B-2D47-4404-B38D-5B1CA68C68D9.webp"
-   }
-  },
-  {
-   "name": "SSV Kronau",
-   "setlist": {
-    "updatedAt": "2026-12-04T15:51",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Sahlin, Erik Ola Bjoern",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 399.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Weindorf, Larissa",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 398.33,
-      "results": [
-       399,
-       399,
-       0,
-       0,
-       397,
-       399,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Lotter, Annabelle",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 398.33,
-      "results": [
-       0,
-       0,
-       398,
-       398,
-       399,
-       397,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Stark, Nele",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 398.2,
-      "results": [
-       398,
-       399,
-       399,
-       397,
-       398,
-       300,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Barnick, Gavin Raymond Leigh",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 397.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Braun, Max",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 397.4,
-      "results": [
-       398,
-       397,
-       399,
-       397,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Göransson, Hannah",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 397,
-      "results": [
-       396,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Fix, Colin",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 396.67,
-      "results": [
-       0,
-       0,
-       399,
-       396,
-       395,
-       299,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Wurster, Lana",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.75,
-      "results": [
-       395,
-       398,
-       395,
-       395,
-       0,
-       295,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Suck, Carmen",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 393.71,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Hauer, Emily",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 391,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Nietschke, Melanie",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 389.71,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/2B575CF7-CCAF-4ED2-8DB4-C635C5F3893C/3003",
-   "club": {
-    "name": "Sportschützenverein Kronau",
-    "federation": "Badischer Sportschützenverband",
-    "street": "Im Mühlhag",
-    "city": "76709 Kronau",
-    "website": "https://www.ssv-kronau.de",
-    "logo": "logos/DB774446-A4FB-423D-9867-463701242382.webp"
    }
   },
   {
