@@ -16,7 +16,7 @@
   {
    "rank": 2,
    "team": "Falkenschützen Mauerberg",
-   "singlePoints": "20:15",
+   "singlePoints": "21:14",
    "teamPoints": "10:4"
   },
   {
@@ -70,7 +70,7 @@
   {
    "rank": 11,
    "team": "SSG RWS Fürth 2",
-   "singlePoints": "15:20",
+   "singlePoints": "14:21",
    "teamPoints": "4:10"
   },
   {
@@ -6254,22 +6254,22 @@
        "time": "14:45",
        "home": "SSG RWS Fürth 2",
        "away": "Falkenschützen Mauerberg",
-       "homeRings": 1752,
-       "awayRings": 1774,
-       "homePoints": 1,
-       "awayPoints": 4,
+       "homeRings": 1948,
+       "awayRings": 1971,
+       "homePoints": 0,
+       "awayPoints": 5,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Lindner, Mirjam",
-          "total": 292,
+          "total": 390,
           "series": [
            95,
            98,
            99,
-           0
+           98
           ],
           "shootOff": null
          },
@@ -6302,17 +6302,17 @@
          },
          "away": {
           "name": "Schmidtner, Agnes",
-          "total": 297,
+          "total": 397,
           "series": [
            99,
            99,
            99,
-           0
+           100
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 3,
@@ -6372,23 +6372,23 @@
          "position": 5,
          "home": {
           "name": "Mund, Maleen",
-          "total": 292,
+          "total": 390,
           "series": [
            97,
            96,
            99,
-           0
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bauer, Antonia",
-          "total": 294,
+          "total": 391,
           "series": [
            98,
            99,
            97,
-           0
+           97
           ],
           "shootOff": null
          },
@@ -10542,7 +10542,7 @@
        397,
        393,
        394,
-       297,
+       397,
        0,
        0,
        0,
@@ -10602,7 +10602,7 @@
        390,
        381,
        390,
-       294,
+       391,
        0,
        0,
        0,
@@ -12395,7 +12395,7 @@
        392,
        392,
        392,
-       292,
+       390,
        0,
        0,
        0,

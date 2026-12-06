@@ -2802,8 +2802,8 @@
        "time": "14:30",
        "home": "Schützengilde zu Potsdam 1465",
        "away": "Schützenverein \"Greif\" Blumenthal",
-       "homeRings": 1540,
-       "awayRings": 1621,
+       "homeRings": 1802,
+       "awayRings": 1800,
        "homePoints": 3,
        "awayPoints": 2,
        "played": true,
@@ -2839,23 +2839,23 @@
          "position": 2,
          "home": {
           "name": "Geppert, Wolfgang",
-          "total": 279,
+          "total": 362,
           "series": [
            94,
            93,
            92,
-           0
+           83
           ],
           "shootOff": null
          },
          "away": {
           "name": "Grabe, Jördis",
-          "total": 265,
+          "total": 358,
           "series": [
            86,
            90,
            89,
-           0
+           93
           ],
           "shootOff": null
          },
@@ -2893,23 +2893,23 @@
          "position": 4,
          "home": {
           "name": "Baier, Peggy",
-          "total": 271,
+          "total": 357,
           "series": [
            89,
            92,
            90,
-           0
+           86
           ],
           "shootOff": null
          },
          "away": {
           "name": "Grams, Thomas",
-          "total": 266,
+          "total": 352,
           "series": [
            90,
            90,
            86,
-           0
+           86
           ],
           "shootOff": null
          },
@@ -2920,12 +2920,12 @@
          "position": 5,
          "home": {
           "name": "Stillfried, Michael",
-          "total": 261,
+          "total": 354,
           "series": [
            84,
            90,
            86,
-           1
+           94
           ],
           "shootOff": null
          },
@@ -2950,8 +2950,8 @@
        "time": "14:30",
        "home": "Gröninger Schützenverein",
        "away": "Priv. SG zu Löbau",
-       "homeRings": 1628,
-       "awayRings": 1706,
+       "homeRings": 1802,
+       "awayRings": 1797,
        "homePoints": 2,
        "awayPoints": 3,
        "played": true,
@@ -2960,23 +2960,23 @@
          "position": 1,
          "home": {
           "name": "Herbst, Marvin",
-          "total": 281,
+          "total": 373,
           "series": [
            93,
            93,
            95,
-           0
+           92
           ],
           "shootOff": null
          },
          "away": {
           "name": "Zaharanski, Luca",
-          "total": 274,
+          "total": 365,
           "series": [
            91,
            90,
            93,
-           0
+           91
           ],
           "shootOff": null
          },
@@ -3014,12 +3014,12 @@
          "position": 3,
          "home": {
           "name": "Bohndorf, Torsten",
-          "total": 269,
+          "total": 351,
           "series": [
            93,
            90,
            86,
-           0
+           82
           ],
           "shootOff": null
          },
@@ -4556,7 +4556,7 @@
        369,
        367,
        366,
-       279,
+       362,
        0,
        0
       ]
@@ -4604,7 +4604,7 @@
        0,
        0,
        367,
-       271,
+       357,
        0,
        0
       ]
@@ -4620,7 +4620,7 @@
        0,
        0,
        0,
-       261,
+       354,
        0,
        0
       ]
@@ -4749,7 +4749,7 @@
        360,
        367,
        360,
-       265,
+       358,
        0,
        0
       ]
@@ -4797,7 +4797,7 @@
        367,
        355,
        357,
-       266,
+       352,
        0,
        0
       ]
@@ -5328,7 +5328,7 @@
        369,
        373,
        362,
-       274,
+       365,
        0,
        0
       ]
@@ -5650,7 +5650,7 @@
        366,
        374,
        371,
-       281,
+       373,
        0,
        0
       ]
@@ -5682,7 +5682,7 @@
        0,
        344,
        0,
-       269,
+       351,
        0,
        0
       ]
