@@ -40,7 +40,7 @@
   {
    "rank": 6,
    "team": "Eichenlaub Saltendorf",
-   "singlePoints": "17:17",
+   "singlePoints": "17:18",
    "teamPoints": "6:8"
   },
   {
@@ -52,7 +52,7 @@
   {
    "rank": 8,
    "team": "Eichenlaub Unterstall",
-   "singlePoints": "9:25",
+   "singlePoints": "10:25",
    "teamPoints": "4:10"
   },
   {
@@ -6184,20 +6184,20 @@
        "time": "11:30",
        "home": "Eichenlaub Saltendorf",
        "away": "Eichenlaub Unterstall",
-       "homeRings": 296,
-       "awayRings": 294,
+       "homeRings": 1084,
+       "awayRings": 1168,
        "homePoints": 2,
-       "awayPoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Preis, Andreas",
-          "total": 0,
+          "total": 198,
           "series": [
-           0,
-           0,
+           98,
+           100,
            0,
            0
           ],
@@ -6205,10 +6205,10 @@
          },
          "away": {
           "name": "Diem, Patrick",
-          "total": 100,
+          "total": 200,
           "series": [
            100,
-           0,
+           100,
            0,
            0
           ],
@@ -6221,9 +6221,9 @@
          "position": 2,
          "home": {
           "name": "Hößl, Sabrina",
-          "total": 0,
+          "total": 98,
           "series": [
-           0,
+           98,
            0,
            0,
            0
@@ -6232,11 +6232,11 @@
          },
          "away": {
           "name": "Zellinger, Marc",
-          "total": 100,
+          "total": 197,
           "series": [
            100,
            0,
-           0,
+           97,
            0
           ],
           "shootOff": null
@@ -6248,21 +6248,21 @@
          "position": 3,
          "home": {
           "name": "Morgott, Sarah",
-          "total": 197,
+          "total": 394,
           "series": [
            99,
            98,
-           0,
-           0
+           99,
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bayerle, Hannah",
-          "total": 0,
+          "total": 194,
           "series": [
-           0,
-           0,
+           96,
+           98,
            0,
            0
           ],
@@ -6275,10 +6275,10 @@
          "position": 4,
          "home": {
           "name": "Gleißner, Vanessa",
-          "total": 99,
+          "total": 195,
           "series": [
            99,
-           0,
+           96,
            0,
            0
           ],
@@ -6286,26 +6286,26 @@
          },
          "away": {
           "name": "Knoch, Felix",
-          "total": 94,
+          "total": 385,
           "series": [
            94,
-           0,
-           0,
-           0
+           95,
+           97,
+           99
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Haberhauer, Anna",
-          "total": 0,
+          "total": 199,
           "series": [
-           0,
-           0,
+           100,
+           99,
            0,
            0
           ],
@@ -6313,16 +6313,16 @@
          },
          "away": {
           "name": "Böck, Sonja",
-          "total": 0,
+          "total": 192,
           "series": [
-           0,
-           0,
+           95,
+           97,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -11380,7 +11380,7 @@
        395,
        397,
        397,
-       0,
+       298,
        0,
        0,
        0,
@@ -11400,7 +11400,7 @@
        394,
        398,
        395,
-       0,
+       297,
        0,
        0,
        0,
@@ -11420,7 +11420,7 @@
        394,
        393,
        396,
-       197,
+       394,
        0,
        0,
        0,
@@ -11460,7 +11460,7 @@
        394,
        396,
        392,
-       99,
+       295,
        0,
        0,
        0,
@@ -11480,7 +11480,7 @@
        0,
        0,
        393,
-       0,
+       199,
        0,
        0,
        0,
@@ -11814,7 +11814,7 @@
        0,
        0,
        396,
-       100,
+       200,
        0,
        0,
        0,
@@ -11914,7 +11914,7 @@
        0,
        389,
        396,
-       100,
+       197,
        0,
        0,
        0,
@@ -11934,7 +11934,7 @@
        388,
        390,
        0,
-       0,
+       194,
        0,
        0,
        0,
@@ -11954,7 +11954,7 @@
        0,
        0,
        390,
-       94,
+       385,
        0,
        0,
        0,
@@ -11994,7 +11994,7 @@
        383,
        0,
        389,
-       0,
+       192,
        0,
        0,
        0,
