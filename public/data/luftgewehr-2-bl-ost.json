@@ -9,13 +9,13 @@
  "table": [
   {
    "rank": 1,
-   "team": "SV Gölzau II",
-   "singlePoints": "20:5",
+   "team": "PSV Olympia Berlin III",
+   "singlePoints": "19:6",
    "teamPoints": "8:2"
   },
   {
    "rank": 2,
-   "team": "PSV Olympia Berlin III",
+   "team": "SV Gölzau II",
    "singlePoints": "18:7",
    "teamPoints": "8:2"
   },
@@ -34,25 +34,25 @@
   {
    "rank": 5,
    "team": "SGi Lübben",
-   "singlePoints": "12:13",
+   "singlePoints": "11:14",
    "teamPoints": "4:6"
   },
   {
    "rank": 6,
    "team": "SGI zu Werder (Havel)",
-   "singlePoints": "9:16",
+   "singlePoints": "11:14",
    "teamPoints": "4:6"
   },
   {
    "rank": 7,
    "team": "SGi Berlin & Charlottenburg",
-   "singlePoints": "8:17",
+   "singlePoints": "9:16",
    "teamPoints": "4:6"
   },
   {
    "rank": 8,
    "team": "PSSG zu Dresden",
-   "singlePoints": "6:19",
+   "singlePoints": "5:20",
    "teamPoints": "2:8"
   }
  ],
@@ -2654,60 +2654,60 @@
        "time": "13:00",
        "home": "PSV Olympia Berlin III",
        "away": "SGi Lübben",
-       "homeRings": 856,
-       "awayRings": 1046,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 1925,
+       "awayRings": 1909,
+       "homePoints": 4,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Heider, Jan",
-          "total": 98,
+          "total": 394,
           "series": [
            98,
-           0,
-           0,
-           0
+           99,
+           99,
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hebrock, Moritz",
-          "total": 295,
+          "total": 392,
           "series": [
            97,
            99,
            99,
-           0
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Ruthsatz, Frank",
-          "total": 190,
+          "total": 382,
           "series": [
            95,
            95,
-           0,
-           0
+           94,
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schaff, Sören",
-          "total": 187,
+          "total": 378,
           "series": [
            93,
            94,
-           0,
-           0
+           97,
+           94
           ],
           "shootOff": null
          },
@@ -2718,23 +2718,23 @@
          "position": 3,
          "home": {
           "name": "Breidenbach, Neele",
-          "total": 189,
+          "total": 381,
           "series": [
            96,
-           93,
-           0,
-           0
+           95,
+           95,
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Golze, Leni",
-          "total": 187,
+          "total": 376,
           "series": [
            94,
            93,
-           0,
-           0
+           95,
+           94
           ],
           "shootOff": null
          },
@@ -2745,23 +2745,23 @@
          "position": 4,
          "home": {
           "name": "Antonova, Varvara",
-          "total": 186,
+          "total": 377,
           "series": [
            93,
            93,
-           0,
-           0
+           96,
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Graßmann, Svenja",
-          "total": 187,
+          "total": 378,
           "series": [
            94,
            93,
-           0,
-           0
+           99,
+           92
           ],
           "shootOff": null
          },
@@ -2772,23 +2772,23 @@
          "position": 5,
          "home": {
           "name": "Ralle, Marlon",
-          "total": 193,
+          "total": 391,
           "series": [
            97,
            96,
-           0,
-           0
+           100,
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Lorenz, Heiko",
-          "total": 190,
+          "total": 385,
           "series": [
            94,
-           96,
-           0,
-           0
+           97,
+           99,
+           95
           ],
           "shootOff": null
          },
@@ -2802,33 +2802,33 @@
        "time": "13:00",
        "home": "SV Gölzau II",
        "away": "SGI zu Werder (Havel)",
-       "homeRings": 1160,
-       "awayRings": 295,
-       "homePoints": 5,
-       "awayPoints": 0,
+       "homeRings": 1929,
+       "awayRings": 1648,
+       "homePoints": 3,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Eichelberg, Felice",
-          "total": 198,
+          "total": 390,
           "series": [
            99,
            99,
-           0,
-           0
+           94,
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kanzler, Elea Johanna",
-          "total": 0,
+          "total": 388,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           97,
+           95
           ],
           "shootOff": null
          },
@@ -2839,23 +2839,23 @@
          "position": 2,
          "home": {
           "name": "Walter, Ida",
-          "total": 194,
+          "total": 389,
           "series": [
            96,
            98,
-           0,
-           0
+           97,
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kanzler, Maria Antonia",
-          "total": 0,
+          "total": 385,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           97,
+           96,
+           96
           ],
           "shootOff": null
          },
@@ -2866,66 +2866,66 @@
          "position": 3,
          "home": {
           "name": "Bauer, Linda Sophie",
-          "total": 292,
+          "total": 387,
           "series": [
            94,
            98,
            100,
-           0
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schmarje, Finn Felix",
-          "total": 98,
+          "total": 390,
           "series": [
            98,
-           0,
-           0,
-           0
+           97,
+           98,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Kube, Elena",
-          "total": 193,
+          "total": 385,
           "series": [
            98,
            95,
-           0,
-           0
+           95,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kienast, Sebastian",
-          "total": 99,
+          "total": 387,
           "series": [
            99,
-           0,
-           0,
-           0
+           96,
+           95,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Wenzel, Florian",
-          "total": 283,
+          "total": 378,
           "series": [
            94,
            95,
            94,
-           0
+           95
           ],
           "shootOff": null
          },
@@ -2950,33 +2950,33 @@
        "time": "13:00",
        "home": "SGi Berlin & Charlottenburg",
        "away": "PSSG zu Dresden",
-       "homeRings": 768,
-       "awayRings": 1133,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 1915,
+       "awayRings": 1893,
+       "homePoints": 4,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Höftmann, Annica",
-          "total": 195,
+          "total": 388,
           "series": [
            99,
            96,
-           0,
-           0
+           95,
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schönsee, Aspasia",
-          "total": 191,
+          "total": 382,
           "series": [
            96,
            95,
-           0,
-           0
+           95,
+           96
           ],
           "shootOff": null
          },
@@ -2987,50 +2987,50 @@
          "position": 2,
          "home": {
           "name": "Schulz, Philipp",
-          "total": 95,
+          "total": 381,
           "series": [
            95,
-           0,
-           0,
-           0
+           93,
+           96,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Gerlich, Eva",
-          "total": 282,
+          "total": 374,
           "series": [
            94,
            94,
            94,
-           0
+           92
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Stiebitz, Sofie",
-          "total": 95,
+          "total": 378,
           "series": [
            95,
-           0,
-           0,
-           0
+           91,
+           95,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Röthig, Fredrik",
-          "total": 286,
+          "total": 382,
           "series": [
            93,
            97,
            96,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -3041,23 +3041,23 @@
          "position": 4,
          "home": {
           "name": "Vaorin, Isabel",
-          "total": 189,
+          "total": 380,
           "series": [
            93,
            96,
-           0,
-           0
+           97,
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Klahre, Liara",
-          "total": 184,
+          "total": 372,
           "series": [
            93,
            91,
-           0,
-           0
+           92,
+           96
           ],
           "shootOff": null
          },
@@ -3068,23 +3068,23 @@
          "position": 5,
          "home": {
           "name": "Weismann, Jean-Pierre",
-          "total": 194,
+          "total": 388,
           "series": [
            98,
            96,
-           0,
-           0
+           95,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Braun, Maximilian",
-          "total": 190,
+          "total": 383,
           "series": [
            96,
            94,
-           0,
-           0
+           96,
+           97
           ],
           "shootOff": null
          },
@@ -4316,6 +4316,215 @@
  ],
  "teams": [
   {
+   "name": "PSV Olympia Berlin III",
+   "setlist": {
+    "updatedAt": "2026-12-02T13:38",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Kummerfeld, Thies Oskar",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 393.33,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Hanke, Maja",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 392.33,
+      "results": [
+       394,
+       389,
+       394,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Saksena, Shreya",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 392,
+      "results": [
+       392,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Heider, Jan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 387.67,
+      "results": [
+       389,
+       387,
+       387,
+       387,
+       394,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Ruthsatz, Frank",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 387.67,
+      "results": [
+       389,
+       385,
+       389,
+       395,
+       382,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Kaufmann, Charlotta",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 387,
+      "results": [
+       0,
+       0,
+       387,
+       381,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Breidenbach, Neele",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 386.5,
+      "results": [
+       384,
+       389,
+       0,
+       385,
+       381,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Antonova, Varvara",
+      "foreign": "AS",
+      "status": "S",
+      "startAverage": 383.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       377,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Ralle, Marlon",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 383.5,
+      "results": [
+       0,
+       388,
+       379,
+       390,
+       391,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Graske, Jennifer",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 378.33,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Siegel, Emma",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 375.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Jahn, Sidney Paul",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/67BFC240-14CB-4184-8ADC-BA900379AF1A/3005",
+   "club": {
+    "name": "Polizeisportverein Olympia Berlin e.V.",
+    "federation": "Schützenverband Berlin - Brandenburg",
+    "street": "Kirschweg 23",
+    "city": "12524 Berlin",
+    "website": "https://psv-olympia.de",
+    "logo": "logos/0A670FCB-01B2-43C4-AE1E-1DA999028F7B.webp"
+   }
+  },
+  {
    "name": "SV Gölzau II",
    "setlist": {
     "updatedAt": "2026-11-09T14:41",
@@ -4431,7 +4640,7 @@
        390,
        389,
        388,
-       198,
+       390,
        0,
        0,
        0,
@@ -4451,7 +4660,7 @@
        388,
        391,
        390,
-       194,
+       389,
        0,
        0,
        0,
@@ -4471,7 +4680,7 @@
        393,
        385,
        396,
-       292,
+       387,
        0,
        0,
        0,
@@ -4511,7 +4720,7 @@
        386,
        383,
        388,
-       193,
+       385,
        0,
        0,
        0,
@@ -4531,7 +4740,7 @@
        380,
        0,
        0,
-       283,
+       378,
        0,
        0,
        0,
@@ -4610,215 +4819,6 @@
     "city": "06369 Südl.Anhalt OT Weißandt-Gölzau",
     "website": null,
     "logo": null
-   }
-  },
-  {
-   "name": "PSV Olympia Berlin III",
-   "setlist": {
-    "updatedAt": "2026-12-02T13:38",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Kummerfeld, Thies Oskar",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 393.33,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Hanke, Maja",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 392.33,
-      "results": [
-       394,
-       389,
-       394,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Saksena, Shreya",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 392,
-      "results": [
-       392,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Heider, Jan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 387.67,
-      "results": [
-       389,
-       387,
-       387,
-       387,
-       98,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Ruthsatz, Frank",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 387.67,
-      "results": [
-       389,
-       385,
-       389,
-       395,
-       190,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Kaufmann, Charlotta",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 387,
-      "results": [
-       0,
-       0,
-       387,
-       381,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Breidenbach, Neele",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 386.5,
-      "results": [
-       384,
-       389,
-       0,
-       385,
-       189,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Antonova, Varvara",
-      "foreign": "AS",
-      "status": "S",
-      "startAverage": 383.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       186,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Ralle, Marlon",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 383.5,
-      "results": [
-       0,
-       388,
-       379,
-       390,
-       193,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Graske, Jennifer",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 378.33,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Siegel, Emma",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 375.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Jahn, Sidney Paul",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/67BFC240-14CB-4184-8ADC-BA900379AF1A/3005",
-   "club": {
-    "name": "Polizeisportverein Olympia Berlin e.V.",
-    "federation": "Schützenverband Berlin - Brandenburg",
-    "street": "Kirschweg 23",
-    "city": "12524 Berlin",
-    "website": "https://psv-olympia.de",
-    "logo": "logos/0A670FCB-01B2-43C4-AE1E-1DA999028F7B.webp"
    }
   },
   {
@@ -5207,7 +5207,7 @@
        388,
        388,
        393,
-       295,
+       392,
        0,
        0
       ]
@@ -5239,7 +5239,7 @@
        385,
        383,
        382,
-       187,
+       378,
        0,
        0
       ]
@@ -5255,7 +5255,7 @@
        380,
        388,
        384,
-       187,
+       376,
        0,
        0
       ]
@@ -5271,7 +5271,7 @@
        377,
        379,
        0,
-       187,
+       378,
        0,
        0
       ]
@@ -5287,7 +5287,7 @@
        0,
        0,
        375,
-       190,
+       385,
        0,
        0
       ]
@@ -5416,7 +5416,7 @@
        390,
        394,
        388,
-       0,
+       388,
        0,
        0
       ]
@@ -5464,7 +5464,7 @@
        391,
        383,
        384,
-       0,
+       385,
        0,
        0
       ]
@@ -5480,7 +5480,7 @@
        0,
        0,
        380,
-       98,
+       390,
        0,
        0
       ]
@@ -5496,7 +5496,7 @@
        0,
        0,
        377,
-       99,
+       387,
        0,
        0
       ]
@@ -5625,7 +5625,7 @@
        387,
        387,
        393,
-       195,
+       388,
        0,
        0
       ]
@@ -5657,7 +5657,7 @@
        0,
        0,
        383,
-       95,
+       381,
        0,
        0
       ]
@@ -5673,7 +5673,7 @@
        380,
        383,
        389,
-       95,
+       378,
        0,
        0
       ]
@@ -5689,7 +5689,7 @@
        377,
        385,
        382,
-       189,
+       380,
        0,
        0
       ]
@@ -5705,7 +5705,7 @@
        378,
        374,
        385,
-       194,
+       388,
        0,
        0
       ]
@@ -5802,7 +5802,7 @@
        384,
        389,
        385,
-       191,
+       382,
        0,
        0
       ]
@@ -5818,7 +5818,7 @@
        384,
        387,
        384,
-       282,
+       374,
        0,
        0
       ]
@@ -5834,7 +5834,7 @@
        383,
        382,
        380,
-       286,
+       382,
        0,
        0
       ]
@@ -5882,7 +5882,7 @@
        0,
        375,
        0,
-       184,
+       372,
        0,
        0
       ]
@@ -5930,7 +5930,7 @@
        372,
        0,
        377,
-       190,
+       383,
        0,
        0
       ]

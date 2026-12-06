@@ -46,8 +46,8 @@
   {
    "rank": 7,
    "team": "FSG Kempten 1",
-   "singlePoints": "10:20",
-   "teamPoints": "4:8"
+   "singlePoints": "13:22",
+   "teamPoints": "6:8"
   },
   {
    "rank": 8,
@@ -64,8 +64,8 @@
   {
    "rank": 10,
    "team": "Gemütlichkeit Mertingen",
-   "singlePoints": "11:19",
-   "teamPoints": "2:10"
+   "singlePoints": "13:22",
+   "teamPoints": "2:12"
   },
   {
    "rank": 11,
@@ -5878,146 +5878,146 @@
        "time": "13:00",
        "home": "FSG Kempten 1",
        "away": "Gemütlichkeit Mertingen",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1970,
+       "awayRings": 1970,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Dubska, Barbora",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           98,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Pribitzer, Marlene",
+          "total": 391,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           98,
+           99,
+           94
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Gegler, Manuel",
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           99,
+           96
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Ferner, Florian",
+          "total": 398,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           100,
+           100,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Müller, Marie",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           100,
+           98
           ],
-          "shootOff": null
+          "shootOff": 10
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Beer, Florian",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           98,
+           100,
+           99
           ],
-          "shootOff": null
+          "shootOff": 9
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Oberhauser, Teresa",
+          "total": 394,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           97,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Hafner, Katharina",
+          "total": 392,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           97,
+           100,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Hagspiel, Elias",
+          "total": 390,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           98,
+           98,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Müller, Sophia",
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           96,
+           100,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       }
@@ -11557,7 +11557,7 @@
        0,
        0,
        0,
-       0,
+       397,
        0,
        0,
        0,
@@ -11597,7 +11597,7 @@
        393,
        398,
        395,
-       0,
+       393,
        0,
        0,
        0,
@@ -11637,7 +11637,7 @@
        393,
        395,
        393,
-       0,
+       396,
        0,
        0,
        0,
@@ -11657,7 +11657,7 @@
        394,
        394,
        393,
-       0,
+       394,
        0,
        0,
        0,
@@ -11688,7 +11688,7 @@
       "rank": 8,
       "name": "Hagspiel, Elias",
       "foreign": null,
-      "status": "E",
+      "status": "F",
       "startAverage": 392.5,
       "results": [
        0,
@@ -11697,7 +11697,7 @@
        0,
        395,
        0,
-       0,
+       390,
        0,
        0,
        0,
@@ -12248,7 +12248,7 @@
        397,
        0,
        399,
-       0,
+       391,
        0,
        0,
        0,
@@ -12288,7 +12288,7 @@
        392,
        397,
        399,
-       0,
+       398,
        0,
        0,
        0,
@@ -12308,7 +12308,7 @@
        395,
        394,
        392,
-       0,
+       396,
        0,
        0,
        0,
@@ -12328,7 +12328,7 @@
        392,
        0,
        393,
-       0,
+       392,
        0,
        0,
        0,
@@ -12348,7 +12348,7 @@
        390,
        393,
        390,
-       0,
+       393,
        0,
        0,
        0,
