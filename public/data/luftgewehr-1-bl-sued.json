@@ -33,14 +33,14 @@
   },
   {
    "rank": 5,
-   "team": "SV Fenken",
-   "singlePoints": "20:15",
-   "teamPoints": "6:8"
+   "team": "Eichenlaub Saltendorf",
+   "singlePoints": "19:16",
+   "teamPoints": "8:6"
   },
   {
    "rank": 6,
-   "team": "Eichenlaub Saltendorf",
-   "singlePoints": "17:18",
+   "team": "SV Fenken",
+   "singlePoints": "20:15",
    "teamPoints": "6:8"
   },
   {
@@ -51,33 +51,33 @@
   },
   {
    "rank": 8,
-   "team": "Eichenlaub Unterstall",
-   "singlePoints": "10:25",
-   "teamPoints": "4:10"
-  },
-  {
-   "rank": 9,
    "team": "Gmütlichkeit Luckenpaint",
    "singlePoints": "8:27",
    "teamPoints": "4:10"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "team": "Gemütlichkeit Mertingen",
    "singlePoints": "11:19",
    "teamPoints": "2:10"
   },
   {
-   "rank": 11,
+   "rank": 10,
    "team": "SV Pfeil Vöhringen",
    "singlePoints": "10:16",
    "teamPoints": "2:10"
   },
   {
-   "rank": 12,
+   "rank": 11,
    "team": "SG Endorf",
    "singlePoints": "10:20",
    "teamPoints": "2:10"
+  },
+  {
+   "rank": 12,
+   "team": "Eichenlaub Unterstall",
+   "singlePoints": "8:27",
+   "teamPoints": "2:12"
   }
  ],
  "matchDays": [
@@ -6184,33 +6184,33 @@
        "time": "11:30",
        "home": "Eichenlaub Saltendorf",
        "away": "Eichenlaub Unterstall",
-       "homeRings": 1084,
-       "awayRings": 1168,
-       "homePoints": 2,
-       "awayPoints": 3,
+       "homeRings": 1880,
+       "awayRings": 1762,
+       "homePoints": 4,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Preis, Andreas",
-          "total": 198,
+          "total": 397,
           "series": [
            98,
            100,
-           0,
-           0
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Diem, Patrick",
-          "total": 200,
+          "total": 399,
           "series": [
            100,
            100,
-           0,
-           0
+           100,
+           99
           ],
           "shootOff": null
          },
@@ -6221,28 +6221,28 @@
          "position": 2,
          "home": {
           "name": "Hößl, Sabrina",
-          "total": 98,
+          "total": 396,
           "series": [
            98,
-           0,
-           0,
-           0
+           99,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Zellinger, Marc",
-          "total": 197,
+          "total": 394,
           "series": [
            100,
-           0,
            97,
-           0
+           99,
+           98
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 3,
@@ -6259,12 +6259,12 @@
          },
          "away": {
           "name": "Bayerle, Hannah",
-          "total": 194,
+          "total": 392,
           "series": [
            96,
            98,
-           0,
-           0
+           99,
+           99
           ],
           "shootOff": null
          },
@@ -6275,12 +6275,12 @@
          "position": 4,
          "home": {
           "name": "Gleißner, Vanessa",
-          "total": 195,
+          "total": 395,
           "series": [
            99,
            96,
-           0,
-           0
+           100,
+           100
           ],
           "shootOff": null
          },
@@ -6295,18 +6295,18 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Haberhauer, Anna",
-          "total": 199,
+          "total": 298,
           "series": [
            100,
            99,
-           0,
+           99,
            0
           ],
           "shootOff": null
@@ -11046,6 +11046,243 @@
    }
   },
   {
+   "name": "Eichenlaub Saltendorf",
+   "setlist": {
+    "updatedAt": "2026-12-04T15:51",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Mainetti, Giulia",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 398.8,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Tucker, Mary",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 397.67,
+      "results": [
+       397,
+       398,
+       0,
+       0,
+       398,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Lorenz, Ramona",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 396,
+      "results": [
+       396,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Preis, Andreas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396,
+      "results": [
+       398,
+       396,
+       394,
+       395,
+       397,
+       397,
+       397,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Hößl, Sabrina",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395.67,
+      "results": [
+       0,
+       395,
+       0,
+       394,
+       398,
+       395,
+       396,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Morgott, Sarah",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395.6,
+      "results": [
+       398,
+       396,
+       397,
+       394,
+       393,
+       396,
+       394,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Blamauer, Nikolaus",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 395.5,
+      "results": [
+       0,
+       0,
+       395,
+       396,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Gleißner, Vanessa",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395,
+      "results": [
+       0,
+       397,
+       393,
+       394,
+       396,
+       392,
+       395,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Haberhauer, Anna",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 394.5,
+      "results": [
+       396,
+       0,
+       393,
+       0,
+       0,
+       393,
+       397,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Schmirl, Alexander",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 390.93,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Daum, Celina",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 390.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A0391AB3-DA76-43BB-8448-2DB0D24FC3DB/3003",
+   "club": {
+    "name": "Eichenlaub Saltendorf a. d. Naab e.V.",
+    "federation": "Oberpfälzer Schützenbund",
+    "street": "Zum Kronbertsanger 5",
+    "city": "93158 Teublitz Ot. Saltendorf",
+    "website": null,
+    "logo": "logos/FBBF2056-3E3B-46C6-B5BE-B034F17A1C0E.webp"
+   }
+  },
+  {
    "name": "SV Fenken",
    "setlist": {
     "updatedAt": "2026-12-04T15:51",
@@ -11303,243 +11540,6 @@
    }
   },
   {
-   "name": "Eichenlaub Saltendorf",
-   "setlist": {
-    "updatedAt": "2026-12-04T15:51",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Mainetti, Giulia",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 398.8,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Tucker, Mary",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 397.67,
-      "results": [
-       397,
-       398,
-       0,
-       0,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Lorenz, Ramona",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 396,
-      "results": [
-       396,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Preis, Andreas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396,
-      "results": [
-       398,
-       396,
-       394,
-       395,
-       397,
-       397,
-       298,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Hößl, Sabrina",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.67,
-      "results": [
-       0,
-       395,
-       0,
-       394,
-       398,
-       395,
-       297,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Morgott, Sarah",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.6,
-      "results": [
-       398,
-       396,
-       397,
-       394,
-       393,
-       396,
-       394,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Blamauer, Nikolaus",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 395.5,
-      "results": [
-       0,
-       0,
-       395,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Gleißner, Vanessa",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395,
-      "results": [
-       0,
-       397,
-       393,
-       394,
-       396,
-       392,
-       295,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Haberhauer, Anna",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 394.5,
-      "results": [
-       396,
-       0,
-       393,
-       0,
-       0,
-       393,
-       199,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Schmirl, Alexander",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 390.93,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Daum, Celina",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 390.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A0391AB3-DA76-43BB-8448-2DB0D24FC3DB/3003",
-   "club": {
-    "name": "Eichenlaub Saltendorf a. d. Naab e.V.",
-    "federation": "Oberpfälzer Schützenbund",
-    "street": "Zum Kronbertsanger 5",
-    "city": "93158 Teublitz Ot. Saltendorf",
-    "website": null,
-    "logo": "logos/FBBF2056-3E3B-46C6-B5BE-B034F17A1C0E.webp"
-   }
-  },
-  {
    "name": "FSG Kempten 1",
    "setlist": {
     "updatedAt": "2026-12-04T15:51",
@@ -11794,263 +11794,6 @@
     "city": "87435 Kempten",
     "website": null,
     "logo": "logos/DB03E928-102F-42F3-8D9B-7C5439E4E659.webp"
-   }
-  },
-  {
-   "name": "Eichenlaub Unterstall",
-   "setlist": {
-    "updatedAt": "2026-12-04T15:51",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Diem, Patrick",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 397.75,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       396,
-       200,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Herrli, Martina",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 396.67,
-      "results": [
-       396,
-       397,
-       0,
-       0,
-       397,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Kuen, Johannes",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 394.5,
-      "results": [
-       0,
-       0,
-       394,
-       395,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Ammler, Laura Marie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 392.8,
-      "results": [
-       394,
-       392,
-       394,
-       391,
-       393,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Haberl, Anna",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 392.5,
-      "results": [
-       0,
-       394,
-       0,
-       0,
-       391,
-       392,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Zellinger, Marc",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 391,
-      "results": [
-       393,
-       0,
-       391,
-       0,
-       389,
-       396,
-       197,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Bayerle, Hannah",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 390,
-      "results": [
-       0,
-       392,
-       0,
-       388,
-       390,
-       0,
-       194,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Knoch, Felix",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 389.5,
-      "results": [
-       391,
-       0,
-       388,
-       0,
-       0,
-       390,
-       385,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Bergmann, Dominik",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 389,
-      "results": [
-       386,
-       0,
-       394,
-       387,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Böck, Sonja",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 385,
-      "results": [
-       0,
-       387,
-       0,
-       383,
-       0,
-       389,
-       192,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Frohnwieser, Sebastian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Auer, Marie-Theres",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/AB5E8D23-C835-4F52-B0C5-273FDA90C292/3003",
-   "club": {
-    "name": "SV Eichenlaub Unterstall",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Am Sportplatz 1",
-    "city": "86673 Unterstall",
-    "website": "https://www.eichenlaub-unterstall.de",
-    "logo": "logos/5AB8D5C9-2E8F-486A-B296-DB018E1C02AA.webp"
    }
   },
   {
@@ -12959,6 +12702,263 @@
     "city": "83093 Bad Endorf",
     "website": "https://www.sg-endorf.de",
     "logo": "logos/771C5E4E-2856-42F6-A449-CC17E4DC6F8A.webp"
+   }
+  },
+  {
+   "name": "Eichenlaub Unterstall",
+   "setlist": {
+    "updatedAt": "2026-12-04T15:51",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Diem, Patrick",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 397.75,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       396,
+       399,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Herrli, Martina",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 396.67,
+      "results": [
+       396,
+       397,
+       0,
+       0,
+       397,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Kuen, Johannes",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 394.5,
+      "results": [
+       0,
+       0,
+       394,
+       395,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Ammler, Laura Marie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 392.8,
+      "results": [
+       394,
+       392,
+       394,
+       391,
+       393,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Haberl, Anna",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 392.5,
+      "results": [
+       0,
+       394,
+       0,
+       0,
+       391,
+       392,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Zellinger, Marc",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 391,
+      "results": [
+       393,
+       0,
+       391,
+       0,
+       389,
+       396,
+       394,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Bayerle, Hannah",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 390,
+      "results": [
+       0,
+       392,
+       0,
+       388,
+       390,
+       0,
+       392,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Knoch, Felix",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 389.5,
+      "results": [
+       391,
+       0,
+       388,
+       0,
+       0,
+       390,
+       385,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Bergmann, Dominik",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 389,
+      "results": [
+       386,
+       0,
+       394,
+       387,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Böck, Sonja",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 385,
+      "results": [
+       0,
+       387,
+       0,
+       383,
+       0,
+       389,
+       192,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Frohnwieser, Sebastian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Auer, Marie-Theres",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/AB5E8D23-C835-4F52-B0C5-273FDA90C292/3003",
+   "club": {
+    "name": "SV Eichenlaub Unterstall",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Am Sportplatz 1",
+    "city": "86673 Unterstall",
+    "website": "https://www.eichenlaub-unterstall.de",
+    "logo": "logos/5AB8D5C9-2E8F-486A-B296-DB018E1C02AA.webp"
    }
   }
  ]
