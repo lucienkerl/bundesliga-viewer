@@ -2076,8 +2076,8 @@
        "time": "11:30",
        "home": "SV Affalterbach",
        "away": "SV Schopp",
-       "homeRings": 1174,
-       "awayRings": 1170,
+       "homeRings": 1949,
+       "awayRings": 1957,
        "homePoints": 2,
        "awayPoints": 3,
        "played": true,
@@ -2086,50 +2086,50 @@
          "position": 1,
          "home": {
           "name": "Hess, Erik",
-          "total": 197,
+          "total": 392,
           "series": [
            100,
            97,
-           0,
-           0
+           99,
+           96
           ],
           "shootOff": null
          },
          "away": {
           "name": "Naudsch, Eva",
-          "total": 292,
+          "total": 391,
           "series": [
            98,
            96,
            98,
-           0
+           99
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Klinz, Emily",
-          "total": 296,
+          "total": 395,
           "series": [
            99,
            98,
            99,
-           0
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Huber, Lukas",
-          "total": 197,
+          "total": 394,
           "series": [
            98,
            99,
-           0,
-           0
+           98,
+           99
           ],
           "shootOff": null
          },
@@ -2140,23 +2140,23 @@
          "position": 3,
          "home": {
           "name": "Namyslo, Fabian",
-          "total": 194,
+          "total": 388,
           "series": [
            98,
            96,
-           0,
-           0
+           99,
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hauck, Julia",
-          "total": 197,
+          "total": 396,
           "series": [
            99,
            98,
-           0,
-           0
+           99,
+           100
           ],
           "shootOff": null
          },
@@ -2167,23 +2167,23 @@
          "position": 4,
          "home": {
           "name": "Wagner, Saskia Christina",
-          "total": 195,
+          "total": 386,
           "series": [
            97,
            98,
-           0,
-           0
+           97,
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Morgenstern, Angelina-Marie",
-          "total": 292,
+          "total": 388,
           "series": [
            98,
            97,
            97,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -2194,28 +2194,28 @@
          "position": 5,
          "home": {
           "name": "Bühler, Timo",
-          "total": 292,
+          "total": 388,
           "series": [
            98,
            98,
            96,
-           0
+           96
           ],
-          "shootOff": null
+          "shootOff": 8
          },
          "away": {
           "name": "Ziegler, Liv",
-          "total": 192,
+          "total": 388,
           "series": [
            96,
            96,
-           0,
-           0
+           99,
+           97
           ],
-          "shootOff": null
+          "shootOff": 9
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         }
        ]
       }
@@ -4400,7 +4400,7 @@
        0,
        0,
        398,
-       0,
+       399,
        0,
        0,
        0
@@ -4416,7 +4416,7 @@
        396,
        393,
        398,
-       0,
+       397,
        0,
        0,
        0
@@ -4426,7 +4426,7 @@
       "rank": 3,
       "name": "Krucker, Fabienne",
       "foreign": "A",
-      "status": "",
+      "status": "E",
       "startAverage": 395.5,
       "results": [
        394,
@@ -4448,7 +4448,7 @@
        393,
        396,
        392,
-       0,
+       395,
        0,
        0,
        0
@@ -4464,7 +4464,7 @@
        392,
        0,
        392,
-       0,
+       392,
        0,
        0,
        0
@@ -4474,13 +4474,13 @@
       "rank": 6,
       "name": "Bibbo, Laura",
       "foreign": null,
-      "status": "",
+      "status": "E",
       "startAverage": 391,
       "results": [
        0,
        391,
        0,
-       0,
+       389,
        0,
        0,
        0
@@ -4506,7 +4506,7 @@
       "rank": 8,
       "name": "Mischler, Jasmin",
       "foreign": "A",
-      "status": "",
+      "status": "E",
       "startAverage": 388.9,
       "results": [
        0,
@@ -4522,7 +4522,7 @@
       "rank": 9,
       "name": "Schladebach, Susanne",
       "foreign": null,
-      "status": "",
+      "status": "E",
       "startAverage": 386.29,
       "results": [
        0,
@@ -4538,7 +4538,7 @@
       "rank": 10,
       "name": "Falk, Daniel",
       "foreign": null,
-      "status": "",
+      "status": "E",
       "startAverage": 384.9,
       "results": [
        0,
@@ -4554,7 +4554,7 @@
       "rank": 11,
       "name": "Schladebach, Kim",
       "foreign": null,
-      "status": "",
+      "status": "E",
       "startAverage": 0,
       "results": [
        0,
@@ -4818,7 +4818,7 @@
        398,
        398,
        395,
-       0,
+       399,
        0,
        0,
        0
@@ -4834,7 +4834,7 @@
        389,
        392,
        392,
-       0,
+       396,
        0,
        0,
        0
@@ -4850,7 +4850,7 @@
        389,
        392,
        392,
-       0,
+       392,
        0,
        0,
        0
@@ -4866,7 +4866,7 @@
        0,
        389,
        392,
-       0,
+       389,
        0,
        0,
        0
@@ -4882,7 +4882,7 @@
        386,
        389,
        392,
-       0,
+       391,
        0,
        0,
        0
@@ -5742,7 +5742,7 @@
        0,
        394,
        391,
-       292,
+       391,
        0,
        0,
        0
@@ -5758,7 +5758,7 @@
        0,
        392,
        392,
-       197,
+       394,
        0,
        0,
        0
@@ -5774,7 +5774,7 @@
        389,
        395,
        383,
-       197,
+       396,
        0,
        0,
        0
@@ -5822,7 +5822,7 @@
        388,
        378,
        388,
-       292,
+       388,
        0,
        0,
        0
@@ -5886,7 +5886,7 @@
        380,
        0,
        0,
-       192,
+       388,
        0,
        0,
        0
@@ -5919,7 +5919,7 @@
        392,
        394,
        393,
-       197,
+       392,
        0,
        0,
        0
@@ -5935,7 +5935,7 @@
        393,
        391,
        387,
-       296,
+       395,
        0,
        0,
        0
@@ -5951,7 +5951,7 @@
        389,
        388,
        392,
-       194,
+       388,
        0,
        0,
        0
@@ -5967,7 +5967,7 @@
        385,
        388,
        387,
-       195,
+       386,
        0,
        0,
        0
@@ -5999,7 +5999,7 @@
        0,
        386,
        0,
-       292,
+       388,
        0,
        0,
        0

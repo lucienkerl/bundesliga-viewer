@@ -15,19 +15,19 @@
   },
   {
    "rank": 2,
+   "team": "Schützenverein \"Greif\" Blumenthal",
+   "singlePoints": "11:9",
+   "teamPoints": "6:2"
+  },
+  {
+   "rank": 3,
    "team": "Schützengilde zu Potsdam 1465",
    "singlePoints": "10:10",
    "teamPoints": "4:4"
   },
   {
-   "rank": 3,
-   "team": "PSV Olympia Berlin II",
-   "singlePoints": "10:10",
-   "teamPoints": "4:4"
-  },
-  {
    "rank": 4,
-   "team": "Schützenverein \"Greif\" Blumenthal",
+   "team": "PSV Olympia Berlin II",
    "singlePoints": "10:10",
    "teamPoints": "4:4"
   },
@@ -52,8 +52,8 @@
   {
    "rank": 8,
    "team": "Gröninger Schützenverein",
-   "singlePoints": "7:13",
-   "teamPoints": "2:6"
+   "singlePoints": "6:14",
+   "teamPoints": "0:8"
   }
  ],
  "matchDays": [
@@ -2194,33 +2194,33 @@
        "time": "11:30",
        "home": "Schützenverein \"Greif\" Blumenthal",
        "away": "Gröninger Schützenverein",
-       "homeRings": 975,
-       "awayRings": 1067,
-       "homePoints": 2,
-       "awayPoints": 3,
+       "homeRings": 1787,
+       "awayRings": 1776,
+       "homePoints": 3,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Kutzeck, Katja",
-          "total": 175,
+          "total": 351,
           "series": [
            86,
            89,
-           0,
-           0
+           88,
+           88
           ],
           "shootOff": null
          },
          "away": {
           "name": "Herbst, Marvin",
-          "total": 187,
+          "total": 371,
           "series": [
            94,
            93,
-           0,
-           0
+           90,
+           94
           ],
           "shootOff": null
          },
@@ -2231,23 +2231,23 @@
          "position": 2,
          "home": {
           "name": "Grabe, Jördis",
-          "total": 177,
+          "total": 360,
           "series": [
            85,
            92,
-           0,
-           0
+           90,
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schmidt, Christian",
-          "total": 190,
+          "total": 368,
           "series": [
            94,
            96,
-           0,
-           0
+           89,
+           89
           ],
           "shootOff": null
          },
@@ -2258,23 +2258,23 @@
          "position": 3,
          "home": {
           "name": "Schlünz, Finja",
-          "total": 275,
+          "total": 368,
           "series": [
            91,
            92,
            92,
-           0
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Sturm, Christian",
-          "total": 261,
+          "total": 348,
           "series": [
            85,
            92,
            84,
-           0
+           87
           ],
           "shootOff": null
          },
@@ -2285,23 +2285,23 @@
          "position": 4,
          "home": {
           "name": "Grams, Thomas",
-          "total": 179,
+          "total": 357,
           "series": [
            86,
            93,
-           0,
-           0
+           89,
+           89
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bohndorf, Lea",
-          "total": 178,
+          "total": 350,
           "series": [
            90,
            88,
-           0,
-           0
+           84,
+           88
           ],
           "shootOff": null
          },
@@ -2312,28 +2312,28 @@
          "position": 5,
          "home": {
           "name": "Kehrly, Benjamin",
-          "total": 169,
+          "total": 351,
           "series": [
            82,
            87,
-           0,
-           0
+           91,
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kinzel, Peter",
-          "total": 251,
+          "total": 339,
           "series": [
            81,
            86,
            84,
-           0
+           88
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         }
        ]
       },
@@ -2342,8 +2342,8 @@
        "time": "11:30",
        "home": "Priv. SG zu Löbau",
        "away": "Schützengilde zu Potsdam 1465",
-       "homeRings": 1333,
-       "awayRings": 1257,
+       "homeRings": 1774,
+       "awayRings": 1787,
        "homePoints": 3,
        "awayPoints": 2,
        "played": true,
@@ -2352,23 +2352,23 @@
          "position": 1,
          "home": {
           "name": "Zaharanski, Luca",
-          "total": 272,
+          "total": 362,
           "series": [
            89,
            88,
            95,
-           0
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Birr, Stefan",
-          "total": 284,
+          "total": 375,
           "series": [
            93,
            97,
            94,
-           0
+           91
           ],
           "shootOff": null
          },
@@ -2379,23 +2379,23 @@
          "position": 2,
          "home": {
           "name": "Schäfer, Madlen",
-          "total": 271,
+          "total": 359,
           "series": [
            90,
            90,
            91,
-           0
+           88
           ],
           "shootOff": null
          },
          "away": {
           "name": "Geppert, Wolfgang",
-          "total": 264,
+          "total": 356,
           "series": [
            85,
            89,
            90,
-           0
+           92
           ],
           "shootOff": null
          },
@@ -2406,23 +2406,23 @@
          "position": 3,
          "home": {
           "name": "Schieweg, Finja",
-          "total": 270,
+          "total": 357,
           "series": [
            87,
            92,
            91,
-           0
+           87
           ],
           "shootOff": null
          },
          "away": {
           "name": "Böhm, Robert",
-          "total": 178,
+          "total": 351,
           "series": [
            89,
            89,
-           0,
-           0
+           84,
+           89
           ],
           "shootOff": null
          },
@@ -2433,23 +2433,23 @@
          "position": 4,
          "home": {
           "name": "May, Klaus Peter",
-          "total": 263,
+          "total": 352,
           "series": [
            85,
            89,
            89,
-           0
+           89
           ],
           "shootOff": null
          },
          "away": {
           "name": "Lausch, Sabine",
-          "total": 254,
+          "total": 338,
           "series": [
            87,
            85,
            82,
-           0
+           84
           ],
           "shootOff": null
          },
@@ -2460,23 +2460,23 @@
          "position": 5,
          "home": {
           "name": "Heidrich, Marc-Philipp",
-          "total": 257,
+          "total": 344,
           "series": [
            89,
            83,
            85,
-           0
+           87
           ],
           "shootOff": null
          },
          "away": {
           "name": "Baier, Peggy",
-          "total": 277,
+          "total": 367,
           "series": [
            90,
            95,
            92,
-           0
+           90
           ],
           "shootOff": null
          },
@@ -4525,6 +4525,135 @@
    }
   },
   {
+   "name": "Schützenverein \"Greif\" Blumenthal",
+   "setlist": {
+    "updatedAt": "2026-11-15T19:28",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Kutzeck, Katja",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 372,
+      "results": [
+       372,
+       0,
+       0,
+       351,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Grabe, Jördis",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 363.5,
+      "results": [
+       0,
+       360,
+       367,
+       360,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Schlünz, Finja",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 363,
+      "results": [
+       363,
+       364,
+       362,
+       368,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Hadrath, Theo",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 361,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Grams, Thomas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 358.33,
+      "results": [
+       353,
+       367,
+       355,
+       357,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Wiese, Mathias",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 348.67,
+      "results": [
+       348,
+       349,
+       349,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Kehrly, Benjamin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 347.33,
+      "results": [
+       343,
+       354,
+       345,
+       351,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/EA9763B3-9679-4403-BF14-8C2D6FAAAA0F/3040",
+   "club": {
+    "name": "Schützenverein Greif e.V. Blumenthal",
+    "federation": "Landesschützenverband Mecklenburg-Vorpommern",
+    "street": "Blumenthal 7A",
+    "city": "17379 Ferdinandshof",
+    "website": null,
+    "logo": null
+   }
+  },
+  {
    "name": "Schützengilde zu Potsdam 1465",
    "setlist": {
     "updatedAt": "2026-11-15T19:28",
@@ -4539,7 +4668,7 @@
        372,
        376,
        372,
-       284,
+       375,
        0,
        0,
        0
@@ -4555,7 +4684,7 @@
        354,
        369,
        367,
-       264,
+       356,
        0,
        0,
        0
@@ -4571,7 +4700,7 @@
        354,
        359,
        363,
-       178,
+       351,
        0,
        0,
        0
@@ -4587,7 +4716,7 @@
        357,
        366,
        348,
-       254,
+       338,
        0,
        0,
        0
@@ -4603,7 +4732,7 @@
        352,
        0,
        0,
-       277,
+       367,
        0,
        0,
        0
@@ -4975,135 +5104,6 @@
    }
   },
   {
-   "name": "Schützenverein \"Greif\" Blumenthal",
-   "setlist": {
-    "updatedAt": "2026-11-15T19:28",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Kutzeck, Katja",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 372,
-      "results": [
-       372,
-       0,
-       0,
-       175,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Grabe, Jördis",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 363.5,
-      "results": [
-       0,
-       360,
-       367,
-       177,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Schlünz, Finja",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 363,
-      "results": [
-       363,
-       364,
-       362,
-       275,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Hadrath, Theo",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 361,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Grams, Thomas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 358.33,
-      "results": [
-       353,
-       367,
-       355,
-       179,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Wiese, Mathias",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 348.67,
-      "results": [
-       348,
-       349,
-       349,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Kehrly, Benjamin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 347.33,
-      "results": [
-       343,
-       354,
-       345,
-       169,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/EA9763B3-9679-4403-BF14-8C2D6FAAAA0F/3040",
-   "club": {
-    "name": "Schützenverein Greif e.V. Blumenthal",
-    "federation": "Landesschützenverband Mecklenburg-Vorpommern",
-    "street": "Blumenthal 7A",
-    "city": "17379 Ferdinandshof",
-    "website": null,
-    "logo": null
-   }
-  },
-  {
    "name": "Priv. SG zu Löbau",
    "setlist": {
     "updatedAt": "2026-11-15T19:28",
@@ -5118,7 +5118,7 @@
        367,
        369,
        373,
-       272,
+       362,
        0,
        0,
        0
@@ -5134,7 +5134,7 @@
        365,
        0,
        0,
-       271,
+       359,
        0,
        0,
        0
@@ -5166,7 +5166,7 @@
        359,
        357,
        358,
-       270,
+       357,
        0,
        0,
        0
@@ -5182,7 +5182,7 @@
        0,
        0,
        0,
-       263,
+       352,
        0,
        0,
        0
@@ -5230,7 +5230,7 @@
        0,
        350,
        0,
-       257,
+       344,
        0,
        0,
        0
@@ -5649,7 +5649,7 @@
        363,
        366,
        374,
-       187,
+       371,
        0,
        0,
        0
@@ -5665,7 +5665,7 @@
        364,
        353,
        356,
-       190,
+       368,
        0,
        0,
        0
@@ -5697,7 +5697,7 @@
        341,
        353,
        348,
-       261,
+       348,
        0,
        0,
        0
@@ -5713,7 +5713,7 @@
        336,
        355,
        0,
-       178,
+       350,
        0,
        0,
        0
@@ -5729,7 +5729,7 @@
        0,
        341,
        325,
-       251,
+       339,
        0,
        0,
        0
