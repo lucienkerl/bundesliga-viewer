@@ -21,15 +21,15 @@
   },
   {
    "rank": 3,
-   "team": "Falkenschützen Mauerberg",
-   "singlePoints": "16:9",
-   "teamPoints": "8:2"
+   "team": "Erlbachtaler-Schützen Niedererlbach",
+   "singlePoints": "19:10",
+   "teamPoints": "8:4"
   },
   {
    "rank": 4,
-   "team": "Erlbachtaler-Schützen Niedererlbach",
-   "singlePoints": "15:10",
-   "teamPoints": "6:4"
+   "team": "Falkenschützen Mauerberg",
+   "singlePoints": "16:13",
+   "teamPoints": "8:4"
   },
   {
    "rank": 5,
@@ -5478,19 +5478,19 @@
        "time": "12:30",
        "home": "Erlbachtaler-Schützen Niedererlbach",
        "away": "Falkenschützen Mauerberg",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
+       "homeRings": 693,
+       "awayRings": 585,
+       "homePoints": 4,
        "awayPoints": 0,
-       "played": false,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Prinz, Jolanda",
-          "total": 0,
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
@@ -5499,25 +5499,25 @@
          },
          "away": {
           "name": "Stelzl, Elias",
-          "total": 0,
+          "total": 97,
           "series": [
-           0,
+           97,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Schmied, Manuel",
-          "total": 0,
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
@@ -5526,9 +5526,9 @@
          },
          "away": {
           "name": "Schmidtner, Agnes",
-          "total": 0,
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
@@ -5542,9 +5542,9 @@
          "position": 3,
          "home": {
           "name": "Körndl, Nicole",
-          "total": 0,
+          "total": 100,
           "series": [
-           0,
+           100,
            0,
            0,
            0
@@ -5553,26 +5553,26 @@
          },
          "away": {
           "name": "Schmidtner, Marie",
-          "total": 0,
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Hatterer, Stephane",
-          "total": 0,
+          "total": 196,
           "series": [
-           0,
-           0,
+           98,
+           98,
            0,
            0
           ],
@@ -5580,26 +5580,26 @@
          },
          "away": {
           "name": "Baur, Fabian",
-          "total": 0,
+          "total": 193,
           "series": [
-           0,
-           0,
+           97,
+           96,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Kröner, Linda",
-          "total": 0,
+          "total": 199,
           "series": [
-           0,
-           0,
+           99,
+           100,
            0,
            0
           ],
@@ -5607,16 +5607,16 @@
          },
          "away": {
           "name": "Bauer, Antonia",
-          "total": 0,
+          "total": 97,
           "series": [
-           0,
+           97,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -10702,163 +10702,6 @@
    }
   },
   {
-   "name": "Falkenschützen Mauerberg",
-   "setlist": {
-    "updatedAt": "2026-12-04T10:17",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Stelzl, Elias",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396.8,
-      "results": [
-       396,
-       397,
-       394,
-       398,
-       399,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Schmidtner, Agnes",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396.6,
-      "results": [
-       399,
-       398,
-       396,
-       397,
-       393,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Schmidtner, Marie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 391,
-      "results": [
-       386,
-       397,
-       391,
-       390,
-       391,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Baur, Fabian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 389.4,
-      "results": [
-       390,
-       392,
-       389,
-       387,
-       389,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Bauer, Antonia",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 388.4,
-      "results": [
-       391,
-       393,
-       387,
-       390,
-       381,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Goldbrunner, Veronika",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 379.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Schmidtner, Thomas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/437A06E4-B630-4DC4-A4DC-CACCC31C4871/3008",
-   "club": {
-    "name": "Mörntaler-Falkenschützen Mauerberg",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Altöttinger Str. 36",
-    "city": "84518 Garching a.d. Alz",
-    "website": "https://www.falkenschuetzen-mauerberg.de",
-    "logo": "logos/BB52F911-4753-4A5A-B429-304D85665C24.webp"
-   }
-  },
-  {
    "name": "Erlbachtaler-Schützen Niedererlbach",
    "setlist": {
     "updatedAt": "2026-12-04T10:17",
@@ -10875,7 +10718,7 @@
        398,
        394,
        393,
-       0,
+       99,
        0,
        0,
        0,
@@ -10895,7 +10738,7 @@
        392,
        395,
        395,
-       0,
+       99,
        0,
        0,
        0,
@@ -10915,7 +10758,7 @@
        394,
        397,
        395,
-       0,
+       100,
        0,
        0,
        0,
@@ -10935,7 +10778,7 @@
        0,
        0,
        0,
-       0,
+       98,
        0,
        0,
        0,
@@ -10955,7 +10798,7 @@
        392,
        396,
        390,
-       0,
+       99,
        0,
        0,
        0,
@@ -11033,6 +10876,163 @@
     "city": "84172 Niedererlbach",
     "website": "https://erlbachtaler-schuetzen.de",
     "logo": "logos/FE1F415C-9C75-4C14-BB42-088982CFE20A.webp"
+   }
+  },
+  {
+   "name": "Falkenschützen Mauerberg",
+   "setlist": {
+    "updatedAt": "2026-12-04T10:17",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Stelzl, Elias",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396.8,
+      "results": [
+       396,
+       397,
+       394,
+       398,
+       399,
+       97,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Schmidtner, Agnes",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396.6,
+      "results": [
+       399,
+       398,
+       396,
+       397,
+       393,
+       99,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Schmidtner, Marie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 391,
+      "results": [
+       386,
+       397,
+       391,
+       390,
+       391,
+       195,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Baur, Fabian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 389.4,
+      "results": [
+       390,
+       392,
+       389,
+       387,
+       389,
+       293,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Bauer, Antonia",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 388.4,
+      "results": [
+       391,
+       393,
+       387,
+       390,
+       381,
+       97,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Goldbrunner, Veronika",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 379.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Schmidtner, Thomas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/437A06E4-B630-4DC4-A4DC-CACCC31C4871/3008",
+   "club": {
+    "name": "Mörntaler-Falkenschützen Mauerberg",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Altöttinger Str. 36",
+    "city": "84518 Garching a.d. Alz",
+    "website": "https://www.falkenschuetzen-mauerberg.de",
+    "logo": "logos/BB52F911-4753-4A5A-B429-304D85665C24.webp"
    }
   },
   {
