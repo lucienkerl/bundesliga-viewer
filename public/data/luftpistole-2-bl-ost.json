@@ -10,44 +10,44 @@
   {
    "rank": 1,
    "team": "SG Frankfurt/Oder",
-   "singlePoints": "14:1",
-   "teamPoints": "6:0"
+   "singlePoints": "17:3",
+   "teamPoints": "8:0"
   },
   {
    "rank": 2,
-   "team": "Schützengilde zu Potsdam 1465",
+   "team": "Schützenverein \"Greif\" Blumenthal",
    "singlePoints": "8:7",
    "teamPoints": "4:2"
   },
   {
    "rank": 3,
-   "team": "Schützenverein \"Greif\" Blumenthal",
+   "team": "Schützengilde zu Potsdam 1465",
    "singlePoints": "8:7",
    "teamPoints": "4:2"
   },
   {
    "rank": 4,
    "team": "PSV Olympia Berlin II",
-   "singlePoints": "8:7",
-   "teamPoints": "4:2"
+   "singlePoints": "10:10",
+   "teamPoints": "4:4"
   },
   {
    "rank": 5,
+   "team": "SV Schönholzer Heide",
+   "singlePoints": "9:11",
+   "teamPoints": "4:4"
+  },
+  {
+   "rank": 6,
    "team": "Priv. SG zu Löbau",
    "singlePoints": "6:9",
    "teamPoints": "2:4"
   },
   {
-   "rank": 6,
-   "team": "Zehlendorfer SGI",
-   "singlePoints": "6:9",
-   "teamPoints": "2:4"
-  },
-  {
    "rank": 7,
-   "team": "SV Schönholzer Heide",
-   "singlePoints": "6:9",
-   "teamPoints": "2:4"
+   "team": "Zehlendorfer SGI",
+   "singlePoints": "8:12",
+   "teamPoints": "2:6"
   },
   {
    "rank": 8,
@@ -1898,20 +1898,20 @@
        "time": "10:00",
        "home": "SG Frankfurt/Oder",
        "away": "Zehlendorfer SGI",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1290,
+       "awayRings": 1334,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Schulz, Cecilio",
-          "total": 0,
+          "total": 184,
           "series": [
-           0,
-           0,
+           92,
+           92,
            0,
            0
           ],
@@ -1919,107 +1919,107 @@
          },
          "away": {
           "name": "Hartmann, Viktor",
-          "total": 0,
+          "total": 189,
           "series": [
-           0,
-           0,
+           94,
+           95,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Putzke, Lenny",
-          "total": 0,
+          "total": 376,
           "series": [
-           0,
-           0,
-           0,
-           0
+           91,
+           91,
+           97,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Heinrici, Joachim",
-          "total": 0,
+          "total": 263,
           "series": [
-           0,
-           0,
-           0,
+           89,
+           92,
+           82,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Thiel, Andrew",
-          "total": 0,
+          "total": 285,
           "series": [
-           0,
-           0,
-           0,
+           92,
+           94,
+           99,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Poppicht, Henry",
-          "total": 0,
+          "total": 265,
           "series": [
-           0,
-           0,
-           0,
+           91,
+           89,
+           85,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Bömer, Louisa",
-          "total": 0,
+          "total": 267,
           "series": [
-           0,
-           0,
-           0,
+           88,
+           88,
+           91,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Heinrici, Albrecht",
-          "total": 0,
+          "total": 265,
           "series": [
-           0,
-           0,
-           0,
+           91,
+           88,
+           86,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Warsow, Maya Elisabeth",
-          "total": 0,
+          "total": 178,
           "series": [
-           0,
-           0,
+           91,
+           87,
            0,
            0
           ],
@@ -2027,17 +2027,17 @@
          },
          "away": {
           "name": "Hellmuth, Daniela",
-          "total": 0,
+          "total": 352,
           "series": [
-           0,
-           0,
-           0,
-           0
+           87,
+           86,
+           91,
+           88
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -2046,146 +2046,146 @@
        "time": "10:00",
        "home": "PSV Olympia Berlin II",
        "away": "SV Schönholzer Heide",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1420,
+       "awayRings": 1446,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Dworzak, Torsten",
-          "total": 0,
+          "total": 367,
           "series": [
-           0,
-           0,
-           0,
-           0
+           89,
+           91,
+           95,
+           92
           ],
           "shootOff": null
          },
          "away": {
           "name": "Nitschke, Marcus",
-          "total": 0,
+          "total": 276,
           "series": [
-           0,
-           0,
-           0,
+           93,
+           88,
+           95,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Soldatova, Evgenia",
-          "total": 0,
+          "total": 259,
           "series": [
-           0,
-           0,
-           0,
+           91,
+           86,
+           82,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Grimm, Dominik",
-          "total": 0,
+          "total": 276,
           "series": [
-           0,
-           0,
-           0,
+           90,
+           94,
+           92,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Avramenko, Irina",
-          "total": 0,
+          "total": 270,
           "series": [
-           0,
-           0,
-           0,
+           89,
+           91,
+           90,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Weilmünster, Katharina",
-          "total": 0,
+          "total": 269,
           "series": [
-           0,
-           0,
-           0,
+           88,
+           88,
+           93,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Avramenko, Alexander",
-          "total": 0,
+          "total": 261,
           "series": [
-           0,
-           0,
-           0,
+           88,
+           87,
+           86,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schlemminger, Christian",
-          "total": 0,
+          "total": 350,
           "series": [
-           0,
-           0,
-           0,
-           0
+           88,
+           84,
+           87,
+           91
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Brand, Barbara",
-          "total": 0,
+          "total": 263,
           "series": [
-           0,
-           0,
-           0,
+           89,
+           86,
+           88,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kammler, Wolfgang",
-          "total": 0,
+          "total": 275,
           "series": [
-           0,
-           0,
-           0,
+           92,
+           92,
+           91,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -2362,7 +2362,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Birr, Stefan",
           "total": 0,
           "series": [
            0,
@@ -2389,7 +2389,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Geppert, Wolfgang",
           "total": 0,
           "series": [
            0,
@@ -2416,7 +2416,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Böhm, Robert",
           "total": 0,
           "series": [
            0,
@@ -2443,7 +2443,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Lausch, Sabine",
           "total": 0,
           "series": [
            0,
@@ -2470,7 +2470,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Baier, Peggy",
           "total": 0,
           "series": [
            0,
@@ -4330,7 +4330,7 @@
        373,
        376,
        376,
-       0,
+       184,
        0,
        0,
        0
@@ -4362,7 +4362,7 @@
        367,
        377,
        379,
-       0,
+       376,
        0,
        0,
        0
@@ -4410,7 +4410,7 @@
        0,
        0,
        0,
-       0,
+       285,
        0,
        0,
        0
@@ -4474,7 +4474,7 @@
        0,
        0,
        0,
-       0,
+       267,
        0,
        0,
        0
@@ -4490,7 +4490,7 @@
        0,
        0,
        0,
-       0,
+       178,
        0,
        0,
        0
@@ -4522,6 +4522,135 @@
     "city": "15236 Frankfurt (Oder)",
     "website": "https://www.sgi-ffo.de",
     "logo": "logos/5A3F1062-08A1-47B8-8949-D66D650E0015.webp"
+   }
+  },
+  {
+   "name": "Schützenverein \"Greif\" Blumenthal",
+   "setlist": {
+    "updatedAt": "2026-11-15T19:28",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Kutzeck, Katja",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 372,
+      "results": [
+       372,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Grabe, Jördis",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 363.5,
+      "results": [
+       0,
+       360,
+       367,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Schlünz, Finja",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 363,
+      "results": [
+       363,
+       364,
+       362,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Hadrath, Theo",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 361,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Grams, Thomas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 358.33,
+      "results": [
+       353,
+       367,
+       355,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Wiese, Mathias",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 348.67,
+      "results": [
+       348,
+       349,
+       349,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Kehrly, Benjamin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 347.33,
+      "results": [
+       343,
+       354,
+       345,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/EA9763B3-9679-4403-BF14-8C2D6FAAAA0F/3040",
+   "club": {
+    "name": "Schützenverein Greif e.V. Blumenthal",
+    "federation": "Landesschützenverband Mecklenburg-Vorpommern",
+    "street": "Blumenthal 7A",
+    "city": "17379 Ferdinandshof",
+    "website": null,
+    "logo": null
    }
   },
   {
@@ -4718,135 +4847,6 @@
    }
   },
   {
-   "name": "Schützenverein \"Greif\" Blumenthal",
-   "setlist": {
-    "updatedAt": "2026-11-15T19:28",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Kutzeck, Katja",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 372,
-      "results": [
-       372,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Grabe, Jördis",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 363.5,
-      "results": [
-       0,
-       360,
-       367,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Schlünz, Finja",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 363,
-      "results": [
-       363,
-       364,
-       362,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Hadrath, Theo",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 361,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Grams, Thomas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 358.33,
-      "results": [
-       353,
-       367,
-       355,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Wiese, Mathias",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 348.67,
-      "results": [
-       348,
-       349,
-       349,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Kehrly, Benjamin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 347.33,
-      "results": [
-       343,
-       354,
-       345,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/EA9763B3-9679-4403-BF14-8C2D6FAAAA0F/3040",
-   "club": {
-    "name": "Schützenverein Greif e.V. Blumenthal",
-    "federation": "Landesschützenverband Mecklenburg-Vorpommern",
-    "street": "Blumenthal 7A",
-    "city": "17379 Ferdinandshof",
-    "website": null,
-    "logo": null
-   }
-  },
-  {
    "name": "PSV Olympia Berlin II",
    "setlist": {
     "updatedAt": "2026-11-15T19:28",
@@ -4877,7 +4877,7 @@
        379,
        370,
        360,
-       0,
+       367,
        0,
        0,
        0
@@ -4941,7 +4941,7 @@
        364,
        362,
        365,
-       0,
+       259,
        0,
        0,
        0
@@ -4957,7 +4957,7 @@
        360,
        0,
        0,
-       0,
+       270,
        0,
        0,
        0
@@ -4973,7 +4973,7 @@
        352,
        361,
        362,
-       0,
+       261,
        0,
        0,
        0
@@ -5005,7 +5005,7 @@
        0,
        354,
        357,
-       0,
+       263,
        0,
        0,
        0
@@ -5101,6 +5101,215 @@
     "city": "12524 Berlin",
     "website": "https://psv-olympia.de",
     "logo": "logos/0A670FCB-01B2-43C4-AE1E-1DA999028F7B.webp"
+   }
+  },
+  {
+   "name": "SV Schönholzer Heide",
+   "setlist": {
+    "updatedAt": "2026-11-15T19:28",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Nitschke, Marcus",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 361,
+      "results": [
+       361,
+       359,
+       363,
+       276,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Grimm, Dominik",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 360,
+      "results": [
+       0,
+       362,
+       358,
+       276,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Litvinov, Leon",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 360,
+      "results": [
+       0,
+       0,
+       360,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Weilmünster, Katharina",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357.67,
+      "results": [
+       359,
+       355,
+       359,
+       269,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Olschewski, Manja",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 357,
+      "results": [
+       357,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Pottien, Camille",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 354,
+      "results": [
+       354,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Schlemminger, Christian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 350,
+      "results": [
+       0,
+       0,
+       350,
+       350,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Jagemann, Jonas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 349,
+      "results": [
+       0,
+       349,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Tödt, Cosima",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 346.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Kammler, Wolfgang",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 344.5,
+      "results": [
+       342,
+       347,
+       0,
+       275,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Pausch, Gordon",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 303,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Jäde, Oliver",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/335DB0CF-D2EE-4F2F-AACF-8C275AA015CF/3040",
+   "club": {
+    "name": "Schützenverein Schönholzer Heide e.V.",
+    "federation": "Schützenverband Berlin - Brandenburg",
+    "street": "Hermann-Hesse-Straße 82",
+    "city": "13156 Berlin",
+    "website": "https://www.svsh.org",
+    "logo": "logos/D2B68C4C-A1F9-47BB-BAAB-D9902F2A8855.webp"
    }
   },
   {
@@ -5279,7 +5488,7 @@
        364,
        365,
        368,
-       0,
+       189,
        0,
        0,
        0
@@ -5295,7 +5504,7 @@
        349,
        366,
        356,
-       0,
+       263,
        0,
        0,
        0
@@ -5311,7 +5520,7 @@
        347,
        352,
        358,
-       0,
+       265,
        0,
        0,
        0
@@ -5343,7 +5552,7 @@
        338,
        347,
        340,
-       0,
+       265,
        0,
        0,
        0
@@ -5407,7 +5616,7 @@
        0,
        0,
        0,
-       0,
+       352,
        0,
        0,
        0
@@ -5423,215 +5632,6 @@
     "city": "14169 Berlin",
     "website": "https://zehlendorfer-schuetzengilde.de",
     "logo": "logos/DAC0F735-1618-4519-80DC-7F1251CE45E3.webp"
-   }
-  },
-  {
-   "name": "SV Schönholzer Heide",
-   "setlist": {
-    "updatedAt": "2026-11-15T19:28",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Nitschke, Marcus",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 361,
-      "results": [
-       361,
-       359,
-       363,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Grimm, Dominik",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 360,
-      "results": [
-       0,
-       362,
-       358,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Litvinov, Leon",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 360,
-      "results": [
-       0,
-       0,
-       360,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Weilmünster, Katharina",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 357.67,
-      "results": [
-       359,
-       355,
-       359,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Olschewski, Manja",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 357,
-      "results": [
-       357,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Pottien, Camille",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 354,
-      "results": [
-       354,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Schlemminger, Christian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 350,
-      "results": [
-       0,
-       0,
-       350,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Jagemann, Jonas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 349,
-      "results": [
-       0,
-       349,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Tödt, Cosima",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 346.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Kammler, Wolfgang",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 344.5,
-      "results": [
-       342,
-       347,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Pausch, Gordon",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 303,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Jäde, Oliver",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/335DB0CF-D2EE-4F2F-AACF-8C275AA015CF/3040",
-   "club": {
-    "name": "Schützenverein Schönholzer Heide e.V.",
-    "federation": "Schützenverband Berlin - Brandenburg",
-    "street": "Hermann-Hesse-Straße 82",
-    "city": "13156 Berlin",
-    "website": "https://www.svsh.org",
-    "logo": "logos/D2B68C4C-A1F9-47BB-BAAB-D9902F2A8855.webp"
    }
   },
   {

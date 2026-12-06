@@ -21,21 +21,21 @@
   },
   {
    "rank": 3,
-   "team": "SSV Kronau II",
-   "singlePoints": "10:5",
-   "teamPoints": "4:2"
-  },
-  {
-   "rank": 4,
    "team": "SV Jockgrim",
    "singlePoints": "8:7",
    "teamPoints": "4:2"
   },
   {
+   "rank": 4,
+   "team": "SSV Kronau II",
+   "singlePoints": "12:8",
+   "teamPoints": "4:4"
+  },
+  {
    "rank": 5,
    "team": "SSVg Brigachtal",
-   "singlePoints": "7:8",
-   "teamPoints": "2:4"
+   "singlePoints": "10:10",
+   "teamPoints": "4:4"
   },
   {
    "rank": 6,
@@ -1928,146 +1928,146 @@
        "time": "10:00",
        "home": "SSVg Brigachtal",
        "away": "SSV Kronau II",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1963,
+       "awayRings": 1948,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Sidi, Peter",
-          "total": 0,
+          "total": 399,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           100,
+           100,
+           100
           ],
           "shootOff": null
          },
          "away": {
           "name": "Dürr, Lisa",
-          "total": 0,
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           99,
+           99
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Schneider, Marco",
-          "total": 0,
+          "total": 390,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           97,
+           99,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Suck, Carmen",
-          "total": 0,
+          "total": 379,
           "series": [
-           0,
-           0,
-           0,
-           0
+           86,
+           98,
+           98,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Leicht, Maya",
-          "total": 0,
+          "total": 394,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           98,
+           98,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Nietschke, Melanie",
-          "total": 0,
+          "total": 395,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           100,
+           100,
+           98
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Bauer, Saskia",
-          "total": 0,
+          "total": 395,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           99,
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hauer, Emily",
-          "total": 0,
+          "total": 390,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           99,
+           99,
+           96
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Klauer, Torsten",
-          "total": 0,
+          "total": 385,
           "series": [
-           0,
-           0,
-           0,
-           0
+           95,
+           99,
+           95,
+           96
           ],
           "shootOff": null
          },
          "away": {
           "name": "Pinter, Andreas",
-          "total": 0,
+          "total": 388,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           99,
+           96,
+           96
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -4788,303 +4788,6 @@
    }
   },
   {
-   "name": "SSV Kronau II",
-   "setlist": {
-    "updatedAt": "2026-11-08T19:43",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Sahlin, Erik Ola Bjoern",
-      "foreign": "A",
-      "status": "",
-      "startAverage": 399.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Dürr, Lisa",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 398,
-      "results": [
-       397,
-       398,
-       399,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Göransson, Hannah",
-      "foreign": "A",
-      "status": "",
-      "startAverage": 396.87,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Suck, Carmen",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396,
-      "results": [
-       398,
-       397,
-       393,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Braun, Max",
-      "foreign": null,
-      "status": "",
-      "startAverage": 394.43,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Fix, Colin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 394,
-      "results": [
-       393,
-       395,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Nietschke, Melanie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 391.33,
-      "results": [
-       391,
-       391,
-       392,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Hillenbrand, Steffen",
-      "foreign": null,
-      "status": "",
-      "startAverage": 390,
-      "results": [
-       0,
-       0,
-       390,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Hillenbrand, Ralf",
-      "foreign": null,
-      "status": "",
-      "startAverage": 388.2,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Hauer, Emily",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 388,
-      "results": [
-       390,
-       386,
-       388,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Pinter, Andreas",
-      "foreign": null,
-      "status": "",
-      "startAverage": 386.71,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Butz, Benjamin",
-      "foreign": null,
-      "status": "",
-      "startAverage": 386.57,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 13,
-      "name": "Gregori, Marisa",
-      "foreign": null,
-      "status": "",
-      "startAverage": 386.14,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 14,
-      "name": "Häderle, Alena",
-      "foreign": null,
-      "status": "",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/2B575CF7-CCAF-4ED2-8DB4-C635C5F3893C/3007",
-   "club": {
-    "name": "Sportschützenverein Kronau",
-    "federation": "Badischer Sportschützenverband",
-    "street": "Im Mühlhag",
-    "city": "76709 Kronau",
-    "website": "https://www.ssv-kronau.de",
-    "logo": "logos/DB774446-A4FB-423D-9867-463701242382.webp"
-   }
-  },
-  {
    "name": "SV Jockgrim",
    "setlist": {
     "updatedAt": "2026-11-08T19:41",
@@ -5230,6 +4933,303 @@
    }
   },
   {
+   "name": "SSV Kronau II",
+   "setlist": {
+    "updatedAt": "2026-11-08T19:43",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Sahlin, Erik Ola Bjoern",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 399.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Dürr, Lisa",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 398,
+      "results": [
+       397,
+       398,
+       399,
+       396,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Göransson, Hannah",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 396.87,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Suck, Carmen",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396,
+      "results": [
+       398,
+       397,
+       393,
+       379,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Braun, Max",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 394.43,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Fix, Colin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394,
+      "results": [
+       393,
+       395,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Nietschke, Melanie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 391.33,
+      "results": [
+       391,
+       391,
+       392,
+       395,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Hillenbrand, Steffen",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 390,
+      "results": [
+       0,
+       0,
+       390,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Hillenbrand, Ralf",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 388.2,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Hauer, Emily",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 388,
+      "results": [
+       390,
+       386,
+       388,
+       390,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Pinter, Andreas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 386.71,
+      "results": [
+       0,
+       0,
+       0,
+       388,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Butz, Benjamin",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 386.57,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 13,
+      "name": "Gregori, Marisa",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 386.14,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 14,
+      "name": "Häderle, Alena",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/2B575CF7-CCAF-4ED2-8DB4-C635C5F3893C/3007",
+   "club": {
+    "name": "Sportschützenverein Kronau",
+    "federation": "Badischer Sportschützenverband",
+    "street": "Im Mühlhag",
+    "city": "76709 Kronau",
+    "website": "https://www.ssv-kronau.de",
+    "logo": "logos/DB774446-A4FB-423D-9867-463701242382.webp"
+   }
+  },
+  {
    "name": "SSVg Brigachtal",
    "setlist": {
     "updatedAt": "2026-11-08T19:42",
@@ -5264,7 +5264,7 @@
        0,
        0,
        0,
-       0,
+       399,
        0,
        0,
        0,
@@ -5324,7 +5324,7 @@
        392,
        395,
        392,
-       0,
+       390,
        0,
        0,
        0,
@@ -5344,7 +5344,7 @@
        387,
        396,
        393,
-       0,
+       394,
        0,
        0,
        0,
@@ -5364,7 +5364,7 @@
        392,
        388,
        391,
-       0,
+       395,
        0,
        0,
        0,
@@ -5424,7 +5424,7 @@
        383,
        387,
        379,
-       0,
+       385,
        0,
        0,
        0,
