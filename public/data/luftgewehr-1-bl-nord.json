@@ -28,8 +28,8 @@
   {
    "rank": 4,
    "team": "SF Emsdetten",
-   "singlePoints": "16:14",
-   "teamPoints": "8:4"
+   "singlePoints": "21:14",
+   "teamPoints": "10:4"
   },
   {
    "rank": 5,
@@ -46,20 +46,20 @@
   {
    "rank": 7,
    "team": "Ohligser SGem 75/03",
-   "singlePoints": "15:15",
-   "teamPoints": "4:8"
+   "singlePoints": "18:17",
+   "teamPoints": "6:8"
   },
   {
    "rank": 8,
-   "team": "SV Kamen",
-   "singlePoints": "13:17",
+   "team": "Wissener SV",
+   "singlePoints": "11:19",
    "teamPoints": "4:8"
   },
   {
    "rank": 9,
-   "team": "Wissener SV",
-   "singlePoints": "11:19",
-   "teamPoints": "4:8"
+   "team": "SV Kamen",
+   "singlePoints": "15:20",
+   "teamPoints": "4:10"
   },
   {
    "rank": 10,
@@ -69,15 +69,15 @@
   },
   {
    "rank": 11,
-   "team": "SV Gölzau",
-   "singlePoints": "8:22",
+   "team": "BSV Buer-Bülse",
+   "singlePoints": "5:25",
    "teamPoints": "2:10"
   },
   {
    "rank": 12,
-   "team": "BSV Buer-Bülse",
-   "singlePoints": "5:25",
-   "teamPoints": "2:10"
+   "team": "SV Gölzau",
+   "singlePoints": "8:27",
+   "teamPoints": "2:12"
   }
  ],
  "matchDays": [
@@ -5582,146 +5582,146 @@
        "time": "10:00",
        "home": "Ohligser SGem 75/03",
        "away": "SV Kamen",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1984,
+       "awayRings": 1979,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Destefanis, Bastien",
+          "total": 398,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           99,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Rizzo, Alissa",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           99,
+           99,
+           99
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Blos, Bastian",
+          "total": 394,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           99,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Navez, Rachel",
+          "total": 399,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           100,
+           100,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Blos, Michelle",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           98,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Möller, Lenja Charlene",
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           98,
+           100,
+           98
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Ziegler, Antonia Sofie",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           98,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Niklasch, Tim",
+          "total": 391,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           97,
+           100,
+           96
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Hoffmann, Leila",
+          "total": 398,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           99,
+           99,
+           100
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Pohlmann, Emma",
+          "total": 399,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           99,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -6036,145 +6036,145 @@
        "time": "10:00",
        "home": "SF Emsdetten",
        "away": "SV Gölzau",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
+       "homeRings": 1980,
+       "awayRings": 1950,
+       "homePoints": 5,
        "awayPoints": 0,
-       "played": false,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Fischer, Nike",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           99,
+           100
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Mikolowska, Julia",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           98,
+           100,
+           98
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Strik, Tessa",
+          "total": 398,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           100,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Neumann, Annika",
+          "total": 394,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           98,
+           98,
+           99
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Aleksandrova, Sabine Krista",
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           99,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Lipinski, Lina",
+          "total": 383,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           97,
+           96,
+           94
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Valera-Soldan, Cedric",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           100,
+           100
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Schäfer, Maria",
+          "total": 389,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           98,
+           96,
+           99
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Glohr, Christina",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           100,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Pfeiffer, Natalie",
+          "total": 388,
           "series": [
-           0,
-           0,
-           0,
-           0
+           93,
+           97,
+           99,
+           99
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -10806,7 +10806,7 @@
        399,
        396,
        399,
-       0
+       397
       ]
      },
      {
@@ -10822,7 +10822,7 @@
        394,
        395,
        395,
-       0
+       398
       ]
      },
      {
@@ -10838,7 +10838,7 @@
        394,
        396,
        395,
-       0
+       393
       ]
      },
      {
@@ -10854,7 +10854,7 @@
        398,
        389,
        394,
-       0
+       396
       ]
      },
      {
@@ -10870,7 +10870,7 @@
        386,
        389,
        0,
-       0
+       396
       ]
      },
      {
@@ -11529,7 +11529,7 @@
        0,
        0,
        397,
-       0,
+       398,
        0,
        0,
        0,
@@ -11629,7 +11629,7 @@
        397,
        395,
        399,
-       0,
+       394,
        0,
        0,
        0,
@@ -11649,7 +11649,7 @@
        395,
        397,
        397,
-       0,
+       397,
        0,
        0,
        0,
@@ -11669,7 +11669,7 @@
        390,
        397,
        395,
-       0,
+       397,
        0,
        0,
        0,
@@ -11709,7 +11709,7 @@
        0,
        0,
        0,
-       0,
+       398,
        0,
        0,
        0,
@@ -11766,343 +11766,6 @@
     "city": "42697 Solingen",
     "website": "https://www.Ohligser-SG.de",
     "logo": null
-   }
-  },
-  {
-   "name": "SV Kamen",
-   "setlist": {
-    "updatedAt": "2026-11-22T21:38",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Köse, Damla",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 400,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Patil, Rudrankksh",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 400,
-      "results": [
-       400,
-       400,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Pomes, Tifenn",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 400,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Martinón Borrás, Inés",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 397.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Beer, Alicia",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 397.5,
-      "results": [
-       0,
-       0,
-       396,
-       399,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Bajos, Gitta",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 397.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Rizzo, Alissa",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396.4,
-      "results": [
-       397,
-       397,
-       397,
-       396,
-       395,
-       397,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Flach, Sarah",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396.4,
-      "results": [
-       396,
-       396,
-       396,
-       397,
-       397,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Kochanska, Natalia",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 396,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Navez, Rachel",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 396,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       399,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Müller, Liana",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 394,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Mertens, Robin",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 392,
-      "results": [
-       0,
-       394,
-       390,
-       0,
-       0,
-       388,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 13,
-      "name": "Möller, Lenja Charlene",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 390,
-      "results": [
-       0,
-       388,
-       392,
-       0,
-       0,
-       393,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 14,
-      "name": "Hönge, Marie-Christin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 389,
-      "results": [
-       390,
-       0,
-       0,
-       391,
-       386,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 15,
-      "name": "Niklasch, Tim",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 386,
-      "results": [
-       386,
-       0,
-       0,
-       386,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 16,
-      "name": "Pohlmann, Emma",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       397,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/C572E68E-4C64-42E9-A973-22C39F30D2AE/3002",
-   "club": {
-    "name": "SV Kamen e.V.",
-    "federation": "Westfälischer Schützenbund",
-    "street": "An der Schützenheide 17",
-    "city": "59192 Bergkamen",
-    "website": "https://sv-kamen.eu",
-    "logo": "logos/FC7CEA54-3A00-4A2B-963B-9561A38DE7B3.webp"
    }
   },
   {
@@ -12363,6 +12026,343 @@
    }
   },
   {
+   "name": "SV Kamen",
+   "setlist": {
+    "updatedAt": "2026-11-22T21:38",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Köse, Damla",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 400,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Patil, Rudrankksh",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 400,
+      "results": [
+       400,
+       400,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Pomes, Tifenn",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 400,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Martinón Borrás, Inés",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 397.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Beer, Alicia",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 397.5,
+      "results": [
+       0,
+       0,
+       396,
+       399,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Bajos, Gitta",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 397.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Rizzo, Alissa",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396.4,
+      "results": [
+       397,
+       397,
+       397,
+       396,
+       395,
+       397,
+       397,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Flach, Sarah",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396.4,
+      "results": [
+       396,
+       396,
+       396,
+       397,
+       397,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Kochanska, Natalia",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 396,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       396,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Navez, Rachel",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 396,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       399,
+       399,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Müller, Liana",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 394,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       394,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Mertens, Robin",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 392,
+      "results": [
+       0,
+       394,
+       390,
+       0,
+       0,
+       388,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 13,
+      "name": "Möller, Lenja Charlene",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 390,
+      "results": [
+       0,
+       388,
+       392,
+       0,
+       0,
+       393,
+       393,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 14,
+      "name": "Hönge, Marie-Christin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 389,
+      "results": [
+       390,
+       0,
+       0,
+       391,
+       386,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 15,
+      "name": "Niklasch, Tim",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 386,
+      "results": [
+       386,
+       0,
+       0,
+       386,
+       0,
+       0,
+       391,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 16,
+      "name": "Pohlmann, Emma",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       397,
+       399,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/C572E68E-4C64-42E9-A973-22C39F30D2AE/3002",
+   "club": {
+    "name": "SV Kamen e.V.",
+    "federation": "Westfälischer Schützenbund",
+    "street": "An der Schützenheide 17",
+    "city": "59192 Bergkamen",
+    "website": "https://sv-kamen.eu",
+    "logo": "logos/FC7CEA54-3A00-4A2B-963B-9561A38DE7B3.webp"
+   }
+  },
+  {
    "name": "Braunschweiger SG 1545",
    "setlist": {
     "updatedAt": "2026-11-22T21:38",
@@ -12577,263 +12577,6 @@
     "city": "38114 Braunschweig",
     "website": "https://www.schuetzenplatz-bs.de/",
     "logo": "logos/A5F2BA58-68C7-41B2-A43F-1792BD71846C.webp"
-   }
-  },
-  {
-   "name": "SV Gölzau",
-   "setlist": {
-    "updatedAt": "2026-12-05T10:30",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Bartnik, Tomasz",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 399,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       399,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Mikolowska, Julia",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 397,
-      "results": [
-       0,
-       0,
-       397,
-       0,
-       0,
-       395,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Goldhorn, Magdalena",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395,
-      "results": [
-       399,
-       393,
-       396,
-       392,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Thurnwaldova, Sabina",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 395,
-      "results": [
-       0,
-       0,
-       0,
-       395,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Neumann, Annika",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 394.4,
-      "results": [
-       392,
-       396,
-       396,
-       396,
-       392,
-       395,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Lukaszyk, Rafal",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 393.5,
-      "results": [
-       395,
-       392,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Bartnik, Weronika",
-      "foreign": "EU",
-      "status": "F",
-      "startAverage": 393.33,
-      "results": [
-       0,
-       0,
-       394,
-       391,
-       395,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Lipinski, Lina",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 392.33,
-      "results": [
-       0,
-       391,
-       391,
-       0,
-       395,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Gross, Charleen",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 391.75,
-      "results": [
-       394,
-       390,
-       0,
-       391,
-       392,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Schäfer, Maria",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 391,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       393,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Pfeiffer, Natalie",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 391,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       392,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Bauer, Linda Sophie",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 385,
-      "results": [
-       385,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/BD595B85-E4BB-4817-8ECD-1435DDEF955D/3002",
-   "club": {
-    "name": "SV Gölzau 1990 e.V.",
-    "federation": "Landesschützenverband Sachsen-Anhalt",
-    "street": "Cösitzer Weg 6",
-    "city": "06369 Südl.Anhalt OT Weißandt-Gölzau",
-    "website": null,
-    "logo": null
    }
   },
   {
@@ -13111,6 +12854,263 @@
     "city": "45896 Gelsenkirchen",
     "website": "https://bsv-buer-buelse.de/",
     "logo": "logos/27FBB405-C10B-4FA9-B613-93F5BF1C2569.webp"
+   }
+  },
+  {
+   "name": "SV Gölzau",
+   "setlist": {
+    "updatedAt": "2026-12-05T10:30",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Bartnik, Tomasz",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 399,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       399,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Mikolowska, Julia",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 397,
+      "results": [
+       0,
+       0,
+       397,
+       0,
+       0,
+       395,
+       396,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Goldhorn, Magdalena",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395,
+      "results": [
+       399,
+       393,
+       396,
+       392,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Thurnwaldova, Sabina",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 395,
+      "results": [
+       0,
+       0,
+       0,
+       395,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Neumann, Annika",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394.4,
+      "results": [
+       392,
+       396,
+       396,
+       396,
+       392,
+       395,
+       394,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Lukaszyk, Rafal",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 393.5,
+      "results": [
+       395,
+       392,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Bartnik, Weronika",
+      "foreign": "EU",
+      "status": "F",
+      "startAverage": 393.33,
+      "results": [
+       0,
+       0,
+       394,
+       391,
+       395,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Lipinski, Lina",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 392.33,
+      "results": [
+       0,
+       391,
+       391,
+       0,
+       395,
+       394,
+       383,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Gross, Charleen",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 391.75,
+      "results": [
+       394,
+       390,
+       0,
+       391,
+       392,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Schäfer, Maria",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 391,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       393,
+       389,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Pfeiffer, Natalie",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 391,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       392,
+       388,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Bauer, Linda Sophie",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 385,
+      "results": [
+       385,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/BD595B85-E4BB-4817-8ECD-1435DDEF955D/3002",
+   "club": {
+    "name": "SV Gölzau 1990 e.V.",
+    "federation": "Landesschützenverband Sachsen-Anhalt",
+    "street": "Cösitzer Weg 6",
+    "city": "06369 Südl.Anhalt OT Weißandt-Gölzau",
+    "website": null,
+    "logo": null
    }
   }
  ]

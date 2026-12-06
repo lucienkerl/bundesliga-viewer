@@ -10,7 +10,7 @@
   {
    "rank": 1,
    "team": "SG Frankfurt/Oder",
-   "singlePoints": "17:3",
+   "singlePoints": "18:2",
    "teamPoints": "8:0"
   },
   {
@@ -46,7 +46,7 @@
   {
    "rank": 7,
    "team": "Zehlendorfer SGI",
-   "singlePoints": "8:12",
+   "singlePoints": "7:13",
    "teamPoints": "2:6"
   },
   {
@@ -1898,38 +1898,38 @@
        "time": "10:00",
        "home": "SG Frankfurt/Oder",
        "away": "Zehlendorfer SGI",
-       "homeRings": 1290,
-       "awayRings": 1334,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 1831,
+       "awayRings": 1775,
+       "homePoints": 4,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Schulz, Cecilio",
-          "total": 184,
+          "total": 368,
           "series": [
            92,
            92,
-           0,
-           0
+           94,
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hartmann, Viktor",
-          "total": 189,
+          "total": 367,
           "series": [
            94,
            95,
-           0,
-           0
+           89,
+           89
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 2,
@@ -1946,12 +1946,12 @@
          },
          "away": {
           "name": "Heinrici, Joachim",
-          "total": 263,
+          "total": 354,
           "series": [
            89,
            92,
            82,
-           0
+           91
           ],
           "shootOff": null
          },
@@ -1962,23 +1962,23 @@
          "position": 3,
          "home": {
           "name": "Thiel, Andrew",
-          "total": 285,
+          "total": 378,
           "series": [
            92,
            94,
            99,
-           0
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Poppicht, Henry",
-          "total": 265,
+          "total": 347,
           "series": [
            91,
            89,
            85,
-           0
+           82
           ],
           "shootOff": null
          },
@@ -1989,39 +1989,39 @@
          "position": 4,
          "home": {
           "name": "Bömer, Louisa",
-          "total": 267,
+          "total": 355,
           "series": [
            88,
            88,
            91,
-           0
+           88
           ],
-          "shootOff": null
+          "shootOff": 8
          },
          "away": {
           "name": "Heinrici, Albrecht",
-          "total": 265,
+          "total": 355,
           "series": [
            91,
            88,
            86,
-           0
+           90
           ],
-          "shootOff": null
+          "shootOff": 9
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Warsow, Maya Elisabeth",
-          "total": 178,
+          "total": 354,
           "series": [
            91,
            87,
-           0,
-           0
+           86,
+           90
           ],
           "shootOff": null
          },
@@ -2036,8 +2036,8 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         }
        ]
       },
@@ -2046,8 +2046,8 @@
        "time": "10:00",
        "home": "PSV Olympia Berlin II",
        "away": "SV Schönholzer Heide",
-       "homeRings": 1420,
-       "awayRings": 1446,
+       "homeRings": 1774,
+       "awayRings": 1794,
        "homePoints": 2,
        "awayPoints": 3,
        "played": true,
@@ -2067,12 +2067,12 @@
          },
          "away": {
           "name": "Nitschke, Marcus",
-          "total": 276,
+          "total": 362,
           "series": [
            93,
            88,
            95,
-           0
+           86
           ],
           "shootOff": null
          },
@@ -2083,23 +2083,23 @@
          "position": 2,
          "home": {
           "name": "Soldatova, Evgenia",
-          "total": 259,
+          "total": 346,
           "series": [
            91,
            86,
            82,
-           0
+           87
           ],
           "shootOff": null
          },
          "away": {
           "name": "Grimm, Dominik",
-          "total": 276,
+          "total": 366,
           "series": [
            90,
            94,
            92,
-           0
+           90
           ],
           "shootOff": null
          },
@@ -2110,23 +2110,23 @@
          "position": 3,
          "home": {
           "name": "Avramenko, Irina",
-          "total": 270,
+          "total": 360,
           "series": [
            89,
            91,
            90,
-           0
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Weilmünster, Katharina",
-          "total": 269,
+          "total": 355,
           "series": [
            88,
            88,
            93,
-           0
+           86
           ],
           "shootOff": null
          },
@@ -2137,12 +2137,12 @@
          "position": 4,
          "home": {
           "name": "Avramenko, Alexander",
-          "total": 261,
+          "total": 349,
           "series": [
            88,
            87,
            86,
-           0
+           88
           ],
           "shootOff": null
          },
@@ -2164,23 +2164,23 @@
          "position": 5,
          "home": {
           "name": "Brand, Barbara",
-          "total": 263,
+          "total": 352,
           "series": [
            89,
            86,
            88,
-           0
+           89
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kammler, Wolfgang",
-          "total": 275,
+          "total": 361,
           "series": [
            92,
            92,
            91,
-           0
+           86
           ],
           "shootOff": null
          },
@@ -4330,7 +4330,7 @@
        373,
        376,
        376,
-       184,
+       368,
        0,
        0,
        0
@@ -4410,7 +4410,7 @@
        0,
        0,
        0,
-       285,
+       378,
        0,
        0,
        0
@@ -4474,7 +4474,7 @@
        0,
        0,
        0,
-       267,
+       355,
        0,
        0,
        0
@@ -4490,7 +4490,7 @@
        0,
        0,
        0,
-       178,
+       354,
        0,
        0,
        0
@@ -4941,7 +4941,7 @@
        364,
        362,
        365,
-       259,
+       346,
        0,
        0,
        0
@@ -4957,7 +4957,7 @@
        360,
        0,
        0,
-       270,
+       360,
        0,
        0,
        0
@@ -4973,7 +4973,7 @@
        352,
        361,
        362,
-       261,
+       349,
        0,
        0,
        0
@@ -5005,7 +5005,7 @@
        0,
        354,
        357,
-       263,
+       352,
        0,
        0,
        0
@@ -5118,7 +5118,7 @@
        361,
        359,
        363,
-       276,
+       362,
        0,
        0,
        0
@@ -5134,7 +5134,7 @@
        0,
        362,
        358,
-       276,
+       366,
        0,
        0,
        0
@@ -5166,7 +5166,7 @@
        359,
        355,
        359,
-       269,
+       355,
        0,
        0,
        0
@@ -5262,7 +5262,7 @@
        342,
        347,
        0,
-       275,
+       361,
        0,
        0,
        0
@@ -5488,7 +5488,7 @@
        364,
        365,
        368,
-       189,
+       367,
        0,
        0,
        0
@@ -5504,7 +5504,7 @@
        349,
        366,
        356,
-       263,
+       354,
        0,
        0,
        0
@@ -5520,7 +5520,7 @@
        347,
        352,
        358,
-       265,
+       347,
        0,
        0,
        0
@@ -5552,7 +5552,7 @@
        338,
        347,
        340,
-       265,
+       355,
        0,
        0,
        0

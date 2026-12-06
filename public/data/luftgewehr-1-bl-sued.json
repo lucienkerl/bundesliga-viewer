@@ -9,39 +9,39 @@
  "table": [
   {
    "rank": 1,
+   "team": "SSV Kronau",
+   "singlePoints": "29:6",
+   "teamPoints": "14:0"
+  },
+  {
+   "rank": 2,
    "team": "Bund München",
    "singlePoints": "25:5",
    "teamPoints": "12:0"
   },
   {
-   "rank": 2,
-   "team": "SSV Kronau",
-   "singlePoints": "27:7",
+   "rank": 3,
+   "team": "SV Germania Prittlbach",
+   "singlePoints": "19:12",
    "teamPoints": "12:2"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "team": "SSG RWS Fürth 1",
    "singlePoints": "22:8",
    "teamPoints": "10:2"
   },
   {
-   "rank": 4,
-   "team": "SV Germania Prittlbach",
-   "singlePoints": "14:12",
-   "teamPoints": "10:2"
-  },
-  {
    "rank": 5,
-   "team": "SV Fenken",
-   "singlePoints": "21:13",
-   "teamPoints": "8:6"
-  },
-  {
-   "rank": 6,
    "team": "Eichenlaub Saltendorf",
    "singlePoints": "15:15",
    "teamPoints": "6:6"
+  },
+  {
+   "rank": 6,
+   "team": "SV Fenken",
+   "singlePoints": "20:15",
+   "teamPoints": "6:8"
   },
   {
    "rank": 7,
@@ -52,8 +52,8 @@
   {
    "rank": 8,
    "team": "Gmütlichkeit Luckenpaint",
-   "singlePoints": "8:22",
-   "teamPoints": "4:8"
+   "singlePoints": "8:27",
+   "teamPoints": "4:10"
   },
   {
    "rank": 9,
@@ -5582,146 +5582,146 @@
        "time": "10:00",
        "home": "Gmütlichkeit Luckenpaint",
        "away": "SV Germania Prittlbach",
-       "homeRings": 0,
-       "awayRings": 0,
+       "homeRings": 1966,
+       "awayRings": 1983,
        "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "awayPoints": 5,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Züger, Muriel",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           99,
+           100,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Straub, Isabella",
+          "total": 398,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           98,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Ruhland, Noah",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           100,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Zuntz, Hoshen",
+          "total": 399,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           100,
+           99
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Karlon, Alexander",
+          "total": 392,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           99,
+           98,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Stadler, Lisa",
+          "total": 395,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           98,
+           99,
+           98
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Pokorny, Isabella",
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           98,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Germond, Etienne",
+          "total": 395,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           99,
+           99,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Dummer, Marion",
+          "total": 388,
           "series": [
-           0,
-           0,
-           0,
-           0
+           95,
+           100,
+           99,
+           94
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Buchmayer, Iris",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           98,
+           100,
+           98
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -6036,22 +6036,22 @@
        "time": "10:00",
        "home": "SV Fenken",
        "away": "SSV Kronau",
-       "homeRings": 1885,
-       "awayRings": 1793,
-       "homePoints": 3,
-       "awayPoints": 1,
+       "homeRings": 1981,
+       "awayRings": 1990,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Friedmann, Nils",
-          "total": 297,
+          "total": 393,
           "series": [
            98,
            100,
            99,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -6080,7 +6080,7 @@
            99,
            100
           ],
-          "shootOff": null
+          "shootOff": 10.1
          },
          "away": {
           "name": "Lotter, Annabelle",
@@ -6091,9 +6091,9 @@
            100,
            100
           ],
-          "shootOff": null
+          "shootOff": 9.6
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
@@ -6111,17 +6111,17 @@
          },
          "away": {
           "name": "Stark, Nele",
-          "total": 300,
+          "total": 399,
           "series": [
            100,
            100,
            100,
-           0
+           99
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 4,
@@ -6165,17 +6165,17 @@
          },
          "away": {
           "name": "Fix, Colin",
-          "total": 300,
+          "total": 398,
           "series": [
            100,
            100,
            100,
-           0
+           98
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         }
        ]
       },
@@ -10138,223 +10138,6 @@
  ],
  "teams": [
   {
-   "name": "Bund München",
-   "setlist": {
-    "updatedAt": "2026-12-04T15:51",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Gorsa, Petar",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 400,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Sollazzo, Danilo Dennis",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 400,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Bühlmeyer, Hanna",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 399.2,
-      "results": [
-       399,
-       399,
-       399,
-       399,
-       400,
-       400,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Ulbrich, Maximilian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 398.67,
-      "results": [
-       398,
-       400,
-       0,
-       0,
-       398,
-       399,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Bühlmeyer, Daniel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 397.8,
-      "results": [
-       396,
-       398,
-       398,
-       398,
-       399,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Entrichel, Ales",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 397.33,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Tashtchiev, Olga",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 396.33,
-      "results": [
-       394,
-       398,
-       0,
-       0,
-       397,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Bauer, Magdalena",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396.2,
-      "results": [
-       394,
-       395,
-       396,
-       397,
-       399,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Ravishankar, Sri Karthik Sabari Raj",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 396,
-      "results": [
-       0,
-       0,
-       396,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Mangold, Anita",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 394.5,
-      "results": [
-       0,
-       0,
-       395,
-       394,
-       0,
-       393,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/7BBC39A8-035F-4AA3-AFDB-F9521C2AFD79/3003",
-   "club": {
-    "name": "Kgl. priv. FSG \"Der Bund\" Allach",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Servetstr. 1",
-    "city": "80999 München Ot. Allach",
-    "website": "https://www.derbund.de",
-    "logo": "logos/F5F74B8B-2D47-4404-B38D-5B1CA68C68D9.webp"
-   }
-  },
-  {
    "name": "SSV Kronau",
    "setlist": {
     "updatedAt": "2026-12-04T15:51",
@@ -10612,6 +10395,460 @@
    }
   },
   {
+   "name": "Bund München",
+   "setlist": {
+    "updatedAt": "2026-12-04T15:51",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Gorsa, Petar",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 400,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Sollazzo, Danilo Dennis",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 400,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Bühlmeyer, Hanna",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 399.2,
+      "results": [
+       399,
+       399,
+       399,
+       399,
+       400,
+       400,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Ulbrich, Maximilian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 398.67,
+      "results": [
+       398,
+       400,
+       0,
+       0,
+       398,
+       399,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Bühlmeyer, Daniel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 397.8,
+      "results": [
+       396,
+       398,
+       398,
+       398,
+       399,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Entrichel, Ales",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 397.33,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       398,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Tashtchiev, Olga",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 396.33,
+      "results": [
+       394,
+       398,
+       0,
+       0,
+       397,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Bauer, Magdalena",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396.2,
+      "results": [
+       394,
+       395,
+       396,
+       397,
+       399,
+       398,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Ravishankar, Sri Karthik Sabari Raj",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 396,
+      "results": [
+       0,
+       0,
+       396,
+       396,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Mangold, Anita",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 394.5,
+      "results": [
+       0,
+       0,
+       395,
+       394,
+       0,
+       393,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/7BBC39A8-035F-4AA3-AFDB-F9521C2AFD79/3003",
+   "club": {
+    "name": "Kgl. priv. FSG \"Der Bund\" Allach",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Servetstr. 1",
+    "city": "80999 München Ot. Allach",
+    "website": "https://www.derbund.de",
+    "logo": "logos/F5F74B8B-2D47-4404-B38D-5B1CA68C68D9.webp"
+   }
+  },
+  {
+   "name": "SV Germania Prittlbach",
+   "setlist": {
+    "updatedAt": "2026-12-04T15:51",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Mane, Shahu Tushar",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 399,
+      "results": [
+       400,
+       398,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Strempfl, Martin",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 399,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Sukhorukova, Viktoriya",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 397,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Haunsperger, Sarah",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 397,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       397,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Straub, Isabella",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396.2,
+      "results": [
+       398,
+       397,
+       394,
+       394,
+       398,
+       399,
+       398,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Zuntz, Hoshen",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396,
+      "results": [
+       0,
+       0,
+       0,
+       396,
+       0,
+       398,
+       399,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Stadler, Lisa",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395.25,
+      "results": [
+       396,
+       398,
+       0,
+       394,
+       393,
+       394,
+       395,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Germond, Etienne",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 394,
+      "results": [
+       0,
+       0,
+       0,
+       394,
+       0,
+       396,
+       395,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Buchmayer, Iris",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 393.75,
+      "results": [
+       391,
+       393,
+       0,
+       395,
+       396,
+       394,
+       396,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Franz, Sebastian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 392,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       392,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Schneider, Mariella",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 392,
+      "results": [
+       393,
+       391,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/0C43B703-9D45-482A-B116-A6AACDF52F00/3003",
+   "club": {
+    "name": "SV Germania Prittlbach",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Kirchstr. 12",
+    "city": "85241 Hebertshausen Ot. Prittlbach",
+    "website": null,
+    "logo": "logos/CFBCD15C-C506-4481-8E11-A854B418C8AC.webp"
+   }
+  },
+  {
    "name": "SSG RWS Fürth 1",
    "setlist": {
     "updatedAt": "2026-12-04T15:51",
@@ -10806,500 +11043,6 @@
     "city": "90765 Fürth",
     "website": "https://SSG-RWS.de",
     "logo": "logos/9589D065-C286-4EA5-AB9C-8BE877909902.webp"
-   }
-  },
-  {
-   "name": "SV Germania Prittlbach",
-   "setlist": {
-    "updatedAt": "2026-12-04T15:51",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Mane, Shahu Tushar",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 399,
-      "results": [
-       400,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Strempfl, Martin",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 399,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Sukhorukova, Viktoriya",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 397,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Haunsperger, Sarah",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 397,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       397,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Straub, Isabella",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396.2,
-      "results": [
-       398,
-       397,
-       394,
-       394,
-       398,
-       399,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Zuntz, Hoshen",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396,
-      "results": [
-       0,
-       0,
-       0,
-       396,
-       0,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Stadler, Lisa",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.25,
-      "results": [
-       396,
-       398,
-       0,
-       394,
-       393,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Germond, Etienne",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 394,
-      "results": [
-       0,
-       0,
-       0,
-       394,
-       0,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Buchmayer, Iris",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 393.75,
-      "results": [
-       391,
-       393,
-       0,
-       395,
-       396,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Franz, Sebastian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 392,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       392,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Schneider, Mariella",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 392,
-      "results": [
-       393,
-       391,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/0C43B703-9D45-482A-B116-A6AACDF52F00/3003",
-   "club": {
-    "name": "SV Germania Prittlbach",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Kirchstr. 12",
-    "city": "85241 Hebertshausen Ot. Prittlbach",
-    "website": null,
-    "logo": "logos/CFBCD15C-C506-4481-8E11-A854B418C8AC.webp"
-   }
-  },
-  {
-   "name": "SV Fenken",
-   "setlist": {
-    "updatedAt": "2026-12-04T15:51",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Blazickova, Veronika",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 398,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Friedmann, Nils",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 397,
-      "results": [
-       396,
-       397,
-       0,
-       0,
-       398,
-       399,
-       297,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Leppa, Aleksi",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 396.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       396,
-       399,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Sauter, Sophie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396.4,
-      "results": [
-       397,
-       399,
-       395,
-       395,
-       396,
-       397,
-       397,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Panwar, Divyansh Singh",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 396,
-      "results": [
-       398,
-       393,
-       395,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Abt, Markus",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 393.67,
-      "results": [
-       0,
-       0,
-       397,
-       392,
-       392,
-       396,
-       397,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Wehren, Hannah",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 393.6,
-      "results": [
-       394,
-       397,
-       395,
-       391,
-       391,
-       0,
-       395,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Günther, Luisa",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 393,
-      "results": [
-       392,
-       396,
-       391,
-       0,
-       0,
-       390,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Kohler, Kerstin",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 391,
-      "results": [
-       0,
-       0,
-       0,
-       391,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Schwendner, Theresa",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 391,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Huzel, Tobias",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 378,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Klein, Jenny",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/12318527-2C70-465F-827B-BF50C033B8A9/3003",
-   "club": {
-    "name": "SV Fenken",
-    "federation": "Württembergischer Schützenverband",
-    "street": "Waldeckweg 1",
-    "city": "88281 Schlier-Fenken",
-    "website": null,
-    "logo": "logos/AD7752DA-1A8A-468F-9613-8092663C6D8C.webp"
    }
   },
   {
@@ -11537,6 +11280,263 @@
     "city": "93158 Teublitz Ot. Saltendorf",
     "website": null,
     "logo": "logos/FBBF2056-3E3B-46C6-B5BE-B034F17A1C0E.webp"
+   }
+  },
+  {
+   "name": "SV Fenken",
+   "setlist": {
+    "updatedAt": "2026-12-04T15:51",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Blazickova, Veronika",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 398,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       398,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Friedmann, Nils",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 397,
+      "results": [
+       396,
+       397,
+       0,
+       0,
+       398,
+       399,
+       393,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Leppa, Aleksi",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 396.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       396,
+       399,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Sauter, Sophie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396.4,
+      "results": [
+       397,
+       399,
+       395,
+       395,
+       396,
+       397,
+       397,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Panwar, Divyansh Singh",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 396,
+      "results": [
+       398,
+       393,
+       395,
+       398,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Abt, Markus",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 393.67,
+      "results": [
+       0,
+       0,
+       397,
+       392,
+       392,
+       396,
+       397,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Wehren, Hannah",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 393.6,
+      "results": [
+       394,
+       397,
+       395,
+       391,
+       391,
+       0,
+       395,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Günther, Luisa",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 393,
+      "results": [
+       392,
+       396,
+       391,
+       0,
+       0,
+       390,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Kohler, Kerstin",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 391,
+      "results": [
+       0,
+       0,
+       0,
+       391,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Schwendner, Theresa",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 391,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Huzel, Tobias",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 378,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Klein, Jenny",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/12318527-2C70-465F-827B-BF50C033B8A9/3003",
+   "club": {
+    "name": "SV Fenken",
+    "federation": "Württembergischer Schützenverband",
+    "street": "Waldeckweg 1",
+    "city": "88281 Schlier-Fenken",
+    "website": null,
+    "logo": "logos/AD7752DA-1A8A-468F-9613-8092663C6D8C.webp"
    }
   },
   {
@@ -11834,7 +11834,7 @@
        0,
        398,
        398,
-       0,
+       397,
        0,
        0,
        0,
@@ -11854,7 +11854,7 @@
        396,
        394,
        392,
-       0,
+       396,
        0,
        0,
        0,
@@ -11874,7 +11874,7 @@
        392,
        394,
        393,
-       0,
+       392,
        0,
        0,
        0,
@@ -11894,7 +11894,7 @@
        395,
        394,
        395,
-       0,
+       393,
        0,
        0,
        0,
@@ -11934,7 +11934,7 @@
        0,
        0,
        0,
-       0,
+       388,
        0,
        0,
        0,
