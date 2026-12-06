@@ -15,20 +15,20 @@
   },
   {
    "rank": 2,
+   "team": "Falkenschützen Mauerberg",
+   "singlePoints": "20:15",
+   "teamPoints": "10:4"
+  },
+  {
+   "rank": 3,
    "team": "Erlbachtaler-Schützen Niedererlbach",
    "singlePoints": "20:10",
    "teamPoints": "8:4"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "team": "Sportschützen Niederlauterbach",
    "singlePoints": "18:12",
-   "teamPoints": "8:4"
-  },
-  {
-   "rank": 4,
-   "team": "Falkenschützen Mauerberg",
-   "singlePoints": "16:14",
    "teamPoints": "8:4"
   },
   {
@@ -45,21 +45,21 @@
   },
   {
    "rank": 7,
-   "team": "Isental Lengdorf",
-   "singlePoints": "15:15",
-   "teamPoints": "6:6"
-  },
-  {
-   "rank": 8,
    "team": "SG Aich",
    "singlePoints": "13:17",
    "teamPoints": "6:6"
   },
   {
+   "rank": 8,
+   "team": "Isental Lengdorf",
+   "singlePoints": "17:18",
+   "teamPoints": "6:8"
+  },
+  {
    "rank": 9,
-   "team": "SSG RWS Fürth 2",
-   "singlePoints": "14:16",
-   "teamPoints": "4:8"
+   "team": "SV Pfeil Vöhringen II",
+   "singlePoints": "12:23",
+   "teamPoints": "6:8"
   },
   {
    "rank": 10,
@@ -69,9 +69,9 @@
   },
   {
    "rank": 11,
-   "team": "SV Pfeil Vöhringen II",
-   "singlePoints": "9:21",
-   "teamPoints": "4:8"
+   "team": "SSG RWS Fürth 2",
+   "singlePoints": "15:20",
+   "teamPoints": "4:10"
   },
   {
    "rank": 12,
@@ -5642,20 +5642,20 @@
        "time": "14:45",
        "home": "Isental Lengdorf",
        "away": "SV Pfeil Vöhringen II",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 296,
+       "awayRings": 487,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Zimmer, Christine",
-          "total": 0,
+          "total": 198,
           "series": [
-           0,
-           0,
+           98,
+           100,
            0,
            0
           ],
@@ -5663,16 +5663,16 @@
          },
          "away": {
           "name": "Krumm, Florian",
-          "total": 0,
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
@@ -5690,9 +5690,9 @@
          },
          "away": {
           "name": "Fischer, Bernd",
-          "total": 0,
+          "total": 98,
           "series": [
-           0,
+           98,
            0,
            0,
            0
@@ -5700,7 +5700,7 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
@@ -5717,9 +5717,9 @@
          },
          "away": {
           "name": "Asprian, Valerie",
-          "total": 0,
+          "total": 98,
           "series": [
-           0,
+           98,
            0,
            0,
            0
@@ -5727,7 +5727,7 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
@@ -5744,9 +5744,9 @@
          },
          "away": {
           "name": "Hugon, Nour",
-          "total": 0,
+          "total": 96,
           "series": [
-           0,
+           96,
            0,
            0,
            0
@@ -5754,15 +5754,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Obermaier, Stefan",
-          "total": 0,
+          "total": 98,
           "series": [
-           0,
+           98,
            0,
            0,
            0
@@ -5771,16 +5771,16 @@
          },
          "away": {
           "name": "Schwärzer, Florian",
-          "total": 0,
+          "total": 96,
           "series": [
-           0,
+           96,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -6254,19 +6254,19 @@
        "time": "14:45",
        "home": "SSG RWS Fürth 2",
        "away": "Falkenschützen Mauerberg",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 681,
+       "awayRings": 788,
+       "homePoints": 1,
+       "awayPoints": 4,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Lindner, Mirjam",
-          "total": 0,
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
@@ -6275,26 +6275,26 @@
          },
          "away": {
           "name": "Stelzl, Elias",
-          "total": 0,
+          "total": 198,
           "series": [
-           0,
-           0,
+           99,
+           99,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Scherzer, Paula",
-          "total": 0,
+          "total": 197,
           "series": [
-           0,
-           0,
+           99,
+           98,
            0,
            0
           ],
@@ -6302,25 +6302,25 @@
          },
          "away": {
           "name": "Schmidtner, Agnes",
-          "total": 0,
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Lederer, Finja",
-          "total": 0,
+          "total": 97,
           "series": [
-           0,
+           97,
            0,
            0,
            0
@@ -6329,9 +6329,9 @@
          },
          "away": {
           "name": "Schmidtner, Marie",
-          "total": 0,
+          "total": 98,
           "series": [
-           0,
+           98,
            0,
            0,
            0
@@ -6339,16 +6339,16 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Fichtl, Kilian",
-          "total": 0,
+          "total": 195,
           "series": [
-           0,
-           0,
+           98,
+           97,
            0,
            0
           ],
@@ -6356,25 +6356,25 @@
          },
          "away": {
           "name": "Baur, Fabian",
-          "total": 0,
+          "total": 295,
           "series": [
-           0,
-           0,
-           0,
+           96,
+           99,
+           100,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Mund, Maleen",
-          "total": 0,
+          "total": 97,
           "series": [
-           0,
+           97,
            0,
            0,
            0
@@ -6383,9 +6383,9 @@
          },
          "away": {
           "name": "Bauer, Antonia",
-          "total": 0,
+          "total": 98,
           "series": [
-           0,
+           98,
            0,
            0,
            0
@@ -6393,7 +6393,7 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -10505,6 +10505,163 @@
    }
   },
   {
+   "name": "Falkenschützen Mauerberg",
+   "setlist": {
+    "updatedAt": "2026-12-04T10:17",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Stelzl, Elias",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396.8,
+      "results": [
+       396,
+       397,
+       394,
+       398,
+       399,
+       395,
+       198,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Schmidtner, Agnes",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396.6,
+      "results": [
+       399,
+       398,
+       396,
+       397,
+       393,
+       394,
+       99,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Schmidtner, Marie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 391,
+      "results": [
+       386,
+       397,
+       391,
+       390,
+       391,
+       394,
+       98,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Baur, Fabian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 389.4,
+      "results": [
+       390,
+       392,
+       389,
+       387,
+       389,
+       388,
+       295,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Bauer, Antonia",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 388.4,
+      "results": [
+       391,
+       393,
+       387,
+       390,
+       381,
+       390,
+       98,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Goldbrunner, Veronika",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 379.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Schmidtner, Thomas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/437A06E4-B630-4DC4-A4DC-CACCC31C4871/3008",
+   "club": {
+    "name": "Mörntaler-Falkenschützen Mauerberg",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Altöttinger Str. 36",
+    "city": "84518 Garching a.d. Alz",
+    "website": "https://www.falkenschuetzen-mauerberg.de",
+    "logo": "logos/BB52F911-4753-4A5A-B429-304D85665C24.webp"
+   }
+  },
+  {
    "name": "Erlbachtaler-Schützen Niedererlbach",
    "setlist": {
     "updatedAt": "2026-12-04T10:17",
@@ -10876,163 +11033,6 @@
     "city": "85283 Niederlauterbach",
     "website": "https://www.sportschuetzen-niederlauterbach.de",
     "logo": "logos/B4A33213-DB17-472A-9B7D-CCA4B9061D6A.webp"
-   }
-  },
-  {
-   "name": "Falkenschützen Mauerberg",
-   "setlist": {
-    "updatedAt": "2026-12-04T10:17",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Stelzl, Elias",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396.8,
-      "results": [
-       396,
-       397,
-       394,
-       398,
-       399,
-       395,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Schmidtner, Agnes",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396.6,
-      "results": [
-       399,
-       398,
-       396,
-       397,
-       393,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Schmidtner, Marie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 391,
-      "results": [
-       386,
-       397,
-       391,
-       390,
-       391,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Baur, Fabian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 389.4,
-      "results": [
-       390,
-       392,
-       389,
-       387,
-       389,
-       388,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Bauer, Antonia",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 388.4,
-      "results": [
-       391,
-       393,
-       387,
-       390,
-       381,
-       390,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Goldbrunner, Veronika",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 379.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Schmidtner, Thomas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/437A06E4-B630-4DC4-A4DC-CACCC31C4871/3008",
-   "club": {
-    "name": "Mörntaler-Falkenschützen Mauerberg",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Altöttinger Str. 36",
-    "city": "84518 Garching a.d. Alz",
-    "website": "https://www.falkenschuetzen-mauerberg.de",
-    "logo": "logos/BB52F911-4753-4A5A-B429-304D85665C24.webp"
    }
   },
   {
@@ -11530,223 +11530,6 @@
    }
   },
   {
-   "name": "Isental Lengdorf",
-   "setlist": {
-    "updatedAt": "2026-12-04T10:17",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Zimmer, Christine",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 396,
-      "results": [
-       0,
-       0,
-       0,
-       398,
-       394,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Lanzinger, Lena",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.4,
-      "results": [
-       395,
-       394,
-       396,
-       396,
-       396,
-       390,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Muxel, Thomas",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 393.2,
-      "results": [
-       393,
-       395,
-       392,
-       394,
-       392,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Thurner, Marie-Christin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 392,
-      "results": [
-       394,
-       394,
-       391,
-       392,
-       389,
-       389,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Obermaier, Alexander",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 390.5,
-      "results": [
-       388,
-       393,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Obermaier, Kerstin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 388,
-      "results": [
-       0,
-       0,
-       388,
-       388,
-       0,
-       393,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Obermaier, Stefan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 387.5,
-      "results": [
-       0,
-       0,
-       388,
-       0,
-       387,
-       389,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Hoffmann, Matthias",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 387.5,
-      "results": [
-       389,
-       386,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Heiß, Sophie",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 383.25,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Wurm, Maximilian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/9D8D75C8-F5EA-4FAE-8A98-4CCA301A7C47/3008",
-   "club": {
-    "name": "SV Isental Lengdorf",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Hauptstraße 3",
-    "city": "84435 Lengdorf",
-    "website": "https://www.isental-lengdorf.de",
-    "logo": "logos/69A01603-ED8A-4C49-A805-C0FF967318E8.webp"
-   }
-  },
-  {
    "name": "SG Aich",
    "setlist": {
     "updatedAt": "2026-12-04T10:17",
@@ -11944,24 +11727,24 @@
    }
   },
   {
-   "name": "SSG RWS Fürth 2",
+   "name": "Isental Lengdorf",
    "setlist": {
     "updatedAt": "2026-12-04T10:17",
     "entries": [
      {
       "rank": 1,
-      "name": "Nieberle, Andrea",
+      "name": "Zimmer, Christine",
       "foreign": null,
-      "status": "S",
-      "startAverage": 394,
+      "status": "F",
+      "startAverage": 396,
       "results": [
-       397,
-       395,
-       395,
-       387,
-       396,
-       389,
        0,
+       0,
+       0,
+       398,
+       394,
+       396,
+       198,
        0,
        0,
        0,
@@ -11970,17 +11753,17 @@
      },
      {
       "rank": 2,
-      "name": "Lindner, Mirjam",
+      "name": "Lanzinger, Lena",
       "foreign": null,
       "status": "S",
-      "startAverage": 393.8,
+      "startAverage": 395.4,
       "results": [
+       395,
        394,
-       392,
-       399,
-       392,
-       392,
-       392,
+       396,
+       396,
+       396,
+       390,
        0,
        0,
        0,
@@ -11990,17 +11773,17 @@
      },
      {
       "rank": 3,
-      "name": "Scherzer, Paula",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 393.67,
+      "name": "Muxel, Thomas",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 393.2,
       "results": [
-       0,
-       397,
-       391,
        393,
+       395,
+       392,
+       394,
+       392,
        0,
-       391,
        0,
        0,
        0,
@@ -12010,17 +11793,17 @@
      },
      {
       "rank": 4,
-      "name": "Rani, Parashara Kodandapani",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 391.4,
+      "name": "Thurner, Marie-Christin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 392,
       "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
+       394,
+       394,
+       391,
+       392,
+       389,
+       389,
        0,
        0,
        0,
@@ -12030,17 +11813,17 @@
      },
      {
       "rank": 5,
-      "name": "Lederer, Finja",
+      "name": "Obermaier, Alexander",
       "foreign": null,
-      "status": "S",
+      "status": "E",
       "startAverage": 390.5,
       "results": [
-       389,
-       391,
-       389,
-       0,
+       388,
        393,
-       392,
+       0,
+       0,
+       0,
+       0,
        0,
        0,
        0,
@@ -12050,17 +11833,17 @@
      },
      {
       "rank": 6,
-      "name": "Wolf, Maximilian",
+      "name": "Obermaier, Kerstin",
       "foreign": null,
-      "status": "E",
-      "startAverage": 390,
+      "status": "S",
+      "startAverage": 388,
       "results": [
        0,
        0,
+       388,
+       388,
        0,
-       0,
-       0,
-       0,
+       393,
        0,
        0,
        0,
@@ -12070,18 +11853,18 @@
      },
      {
       "rank": 7,
-      "name": "Fichtl, Kilian",
+      "name": "Obermaier, Stefan",
       "foreign": null,
       "status": "S",
-      "startAverage": 389.67,
+      "startAverage": 387.5,
       "results": [
        0,
+       0,
+       388,
+       0,
+       387,
        389,
-       0,
-       385,
-       395,
-       0,
-       0,
+       98,
        0,
        0,
        0,
@@ -12090,13 +11873,13 @@
      },
      {
       "rank": 8,
-      "name": "Schrüfer, Sandro",
+      "name": "Hoffmann, Matthias",
       "foreign": null,
       "status": "E",
-      "startAverage": 389.5,
+      "startAverage": 387.5,
       "results": [
-       0,
-       0,
+       389,
+       386,
        0,
        0,
        0,
@@ -12110,32 +11893,12 @@
      },
      {
       "rank": 9,
-      "name": "Mund, Maleen",
+      "name": "Heiß, Sophie",
       "foreign": null,
-      "status": "S",
-      "startAverage": 389.25,
-      "results": [
-       383,
-       0,
-       390,
-       389,
-       395,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Petrenko, Dmytro",
-      "foreign": "A",
       "status": "E",
-      "startAverage": 388,
+      "startAverage": 383.25,
       "results": [
-       388,
+       0,
        0,
        0,
        0,
@@ -12149,11 +11912,11 @@
       ]
      },
      {
-      "rank": 11,
-      "name": "Lawendel, Julian",
+      "rank": 10,
+      "name": "Wurm, Maximilian",
       "foreign": null,
       "status": "E",
-      "startAverage": 381.5,
+      "startAverage": 0,
       "results": [
        0,
        0,
@@ -12170,14 +11933,251 @@
      }
     ]
    },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/65168CD6-1090-45E2-AE6B-EF3CC63031C4/3008",
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/9D8D75C8-F5EA-4FAE-8A98-4CCA301A7C47/3008",
    "club": {
-    "name": "SSG RWS Fürth",
+    "name": "SV Isental Lengdorf",
     "federation": "Bayerischer Sportschützenbund",
-    "street": "Kronacher Str. 63",
-    "city": "90765 Fürth",
-    "website": "https://SSG-RWS.de",
-    "logo": "logos/9589D065-C286-4EA5-AB9C-8BE877909902.webp"
+    "street": "Hauptstraße 3",
+    "city": "84435 Lengdorf",
+    "website": "https://www.isental-lengdorf.de",
+    "logo": "logos/69A01603-ED8A-4C49-A805-C0FF967318E8.webp"
+   }
+  },
+  {
+   "name": "SV Pfeil Vöhringen II",
+   "setlist": {
+    "updatedAt": "2026-12-04T10:17",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Krumm, Florian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396,
+      "results": [
+       396,
+       397,
+       395,
+       396,
+       396,
+       395,
+       99,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Grosch, Mia",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 394,
+      "results": [
+       392,
+       396,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Fischer, Bernd",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394,
+      "results": [
+       392,
+       396,
+       392,
+       394,
+       396,
+       395,
+       98,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Rauer, Dominik",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 393.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Asprian, Valerie",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 392,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       392,
+       394,
+       98,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Hugon, Nour",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 389.6,
+      "results": [
+       388,
+       392,
+       390,
+       388,
+       390,
+       390,
+       96,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Wegerer, Mark",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 387,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       373,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Schwärzer, Florian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 385.4,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       96,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Strydom, Adriaan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 384.6,
+      "results": [
+       388,
+       388,
+       382,
+       386,
+       379,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Hausner, Michael",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 382.6,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Hausner, Stefan",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 381,
+      "results": [
+       0,
+       0,
+       380,
+       382,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A75D8C4B-1C61-4E63-9E29-4BB25CD88E02/3008",
+   "club": {
+    "name": "SchV \"Pfeil\" Vöhringen",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Illerstraße 28",
+    "city": "89269 Vöhringen",
+    "website": "https://schuetzenverein-voehringen.de/",
+    "logo": "logos/B4AB2FA3-5364-4F7B-A725-6E10583BEE81.webp"
    }
   },
   {
@@ -12358,23 +12358,23 @@
    }
   },
   {
-   "name": "SV Pfeil Vöhringen II",
+   "name": "SSG RWS Fürth 2",
    "setlist": {
     "updatedAt": "2026-12-04T10:17",
     "entries": [
      {
       "rank": 1,
-      "name": "Krumm, Florian",
+      "name": "Nieberle, Andrea",
       "foreign": null,
       "status": "S",
-      "startAverage": 396,
+      "startAverage": 394,
       "results": [
-       396,
        397,
        395,
-       396,
-       396,
        395,
+       387,
+       396,
+       389,
        0,
        0,
        0,
@@ -12384,18 +12384,18 @@
      },
      {
       "rank": 2,
-      "name": "Grosch, Mia",
-      "foreign": "A",
+      "name": "Lindner, Mirjam",
+      "foreign": null,
       "status": "S",
-      "startAverage": 394,
+      "startAverage": 393.8,
       "results": [
+       394,
        392,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0,
+       399,
+       392,
+       392,
+       392,
+       95,
        0,
        0,
        0,
@@ -12404,18 +12404,18 @@
      },
      {
       "rank": 3,
-      "name": "Fischer, Bernd",
+      "name": "Scherzer, Paula",
       "foreign": null,
-      "status": "S",
-      "startAverage": 394,
+      "status": "F",
+      "startAverage": 393.67,
       "results": [
-       392,
-       396,
-       392,
-       394,
-       396,
-       395,
        0,
+       397,
+       391,
+       393,
+       0,
+       391,
+       197,
        0,
        0,
        0,
@@ -12424,10 +12424,10 @@
      },
      {
       "rank": 4,
-      "name": "Rauer, Dominik",
+      "name": "Rani, Parashara Kodandapani",
       "foreign": "A",
       "status": "E",
-      "startAverage": 393.5,
+      "startAverage": 391.4,
       "results": [
        0,
        0,
@@ -12444,18 +12444,18 @@
      },
      {
       "rank": 5,
-      "name": "Asprian, Valerie",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 392,
+      "name": "Lederer, Finja",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 390.5,
       "results": [
+       389,
+       391,
+       389,
        0,
-       0,
-       0,
-       0,
+       393,
        392,
-       394,
-       0,
+       97,
        0,
        0,
        0,
@@ -12464,17 +12464,17 @@
      },
      {
       "rank": 6,
-      "name": "Hugon, Nour",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 389.6,
+      "name": "Wolf, Maximilian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 390,
       "results": [
-       388,
-       392,
-       390,
-       388,
-       390,
-       390,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
        0,
        0,
        0,
@@ -12484,18 +12484,18 @@
      },
      {
       "rank": 7,
-      "name": "Wegerer, Mark",
+      "name": "Fichtl, Kilian",
       "foreign": null,
-      "status": "E",
-      "startAverage": 387,
+      "status": "S",
+      "startAverage": 389.67,
       "results": [
        0,
+       389,
        0,
+       385,
+       395,
        0,
-       0,
-       0,
-       373,
-       0,
+       195,
        0,
        0,
        0,
@@ -12504,10 +12504,10 @@
      },
      {
       "rank": 8,
-      "name": "Schwärzer, Florian",
+      "name": "Schrüfer, Sandro",
       "foreign": null,
       "status": "E",
-      "startAverage": 385.4,
+      "startAverage": 389.5,
       "results": [
        0,
        0,
@@ -12524,18 +12524,18 @@
      },
      {
       "rank": 9,
-      "name": "Strydom, Adriaan",
+      "name": "Mund, Maleen",
       "foreign": null,
       "status": "S",
-      "startAverage": 384.6,
+      "startAverage": 389.25,
       "results": [
-       388,
-       388,
-       382,
-       386,
-       379,
+       383,
        0,
-       0,
+       390,
+       389,
+       395,
+       394,
+       97,
        0,
        0,
        0,
@@ -12544,12 +12544,12 @@
      },
      {
       "rank": 10,
-      "name": "Hausner, Michael",
-      "foreign": null,
+      "name": "Petrenko, Dmytro",
+      "foreign": "A",
       "status": "E",
-      "startAverage": 382.6,
+      "startAverage": 388,
       "results": [
-       0,
+       388,
        0,
        0,
        0,
@@ -12564,15 +12564,15 @@
      },
      {
       "rank": 11,
-      "name": "Hausner, Stefan",
+      "name": "Lawendel, Julian",
       "foreign": null,
       "status": "E",
-      "startAverage": 381,
+      "startAverage": 381.5,
       "results": [
        0,
        0,
-       380,
-       382,
+       0,
+       0,
        0,
        0,
        0,
@@ -12584,14 +12584,14 @@
      }
     ]
    },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A75D8C4B-1C61-4E63-9E29-4BB25CD88E02/3008",
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/65168CD6-1090-45E2-AE6B-EF3CC63031C4/3008",
    "club": {
-    "name": "SchV \"Pfeil\" Vöhringen",
+    "name": "SSG RWS Fürth",
     "federation": "Bayerischer Sportschützenbund",
-    "street": "Illerstraße 28",
-    "city": "89269 Vöhringen",
-    "website": "https://schuetzenverein-voehringen.de/",
-    "logo": "logos/B4AB2FA3-5364-4F7B-A725-6E10583BEE81.webp"
+    "street": "Kronacher Str. 63",
+    "city": "90765 Fürth",
+    "website": "https://SSG-RWS.de",
+    "logo": "logos/9589D065-C286-4EA5-AB9C-8BE877909902.webp"
    }
   },
   {
