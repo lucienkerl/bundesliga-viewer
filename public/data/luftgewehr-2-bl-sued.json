@@ -45,39 +45,39 @@
   },
   {
    "rank": 7,
-   "team": "SG Aich",
-   "singlePoints": "13:17",
-   "teamPoints": "6:6"
-  },
-  {
-   "rank": 8,
    "team": "SV 1889 Ickelheim",
    "singlePoints": "17:18",
    "teamPoints": "6:8"
   },
   {
+   "rank": 8,
+   "team": "SG Aich",
+   "singlePoints": "15:20",
+   "teamPoints": "6:8"
+  },
+  {
    "rank": 9,
+   "team": "Hubertus Kastl",
+   "singlePoints": "16:19",
+   "teamPoints": "4:10"
+  },
+  {
+   "rank": 10,
    "team": "SSG RWS Fürth 2",
    "singlePoints": "14:21",
    "teamPoints": "4:10"
   },
   {
-   "rank": 10,
+   "rank": 11,
    "team": "SV Pfeil Vöhringen II",
    "singlePoints": "10:25",
    "teamPoints": "4:10"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "team": "SV Edelweiß Mendorf",
    "singlePoints": "9:26",
    "teamPoints": "4:10"
-  },
-  {
-   "rank": 12,
-   "team": "Hubertus Kastl",
-   "singlePoints": "13:17",
-   "teamPoints": "2:10"
   }
  ],
  "matchDays": [
@@ -6096,145 +6096,145 @@
        "time": "16:15",
        "home": "Hubertus Kastl",
        "away": "SG Aich",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1971,
+       "awayRings": 1973,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Merkl, Eva",
+          "total": 390,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           98,
+           99,
+           97
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Tristl, Martina",
+          "total": 399,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           99,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Pöllath, Maria",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           98,
+           100,
+           100
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Eberlberger, Florian",
+          "total": 395,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           98,
+           99,
+           98
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Schuller, Christina",
+          "total": 391,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           98,
+           99,
+           97
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Lang, Angelika",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           100,
+           99,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Kitzbichler, Jasmin",
+          "total": 399,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Schwerer, Marie",
+          "total": 395,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           98,
+           100,
+           100
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Kausler, Maria",
+          "total": 394,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           99,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Schwerer, Hannah",
+          "total": 388,
           "series": [
-           0,
-           0,
-           0,
-           0
+           95,
+           98,
+           98,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -10285,7 +10285,7 @@
        399,
        399,
        395,
-       299,
+       399,
        0,
        0,
        0,
@@ -10325,7 +10325,7 @@
        397,
        394,
        395,
-       99,
+       398,
        0,
        0,
        0,
@@ -10365,7 +10365,7 @@
        0,
        0,
        396,
-       194,
+       391,
        0,
        0,
        0,
@@ -10425,7 +10425,7 @@
        392,
        383,
        387,
-       295,
+       395,
        0,
        0,
        0,
@@ -10485,7 +10485,7 @@
        0,
        0,
        386,
-       197,
+       391,
        0,
        0,
        0,
@@ -11530,203 +11530,6 @@
    }
   },
   {
-   "name": "SG Aich",
-   "setlist": {
-    "updatedAt": "2026-12-04T10:17",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Tristl, Martina",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 397.6,
-      "results": [
-       397,
-       396,
-       398,
-       399,
-       398,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Eberlberger, Florian",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 394,
-      "results": [
-       393,
-       396,
-       392,
-       395,
-       394,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Lang, Angelika",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 393.4,
-      "results": [
-       395,
-       394,
-       392,
-       395,
-       391,
-       391,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Schwerer, Marie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 388.8,
-      "results": [
-       391,
-       391,
-       388,
-       385,
-       389,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Schwerer, Hannah",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 388.33,
-      "results": [
-       0,
-       388,
-       390,
-       0,
-       387,
-       392,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Schober, Samuel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 385.5,
-      "results": [
-       388,
-       0,
-       0,
-       383,
-       0,
-       386,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Tristl, Florian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 382.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Wild, Lea",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Schürf, Johann",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/CB4A3C52-6C24-466B-96BB-2033D7FCDAAE/3008",
-   "club": {
-    "name": "SG Aich e.V.",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Moosstr. 21",
-    "city": "85368 Moosburg a.d. Isar/Aich",
-    "website": "https://sgaich.de",
-    "logo": null
-   }
-  },
-  {
    "name": "SV 1889 Ickelheim",
    "setlist": {
     "updatedAt": "2026-12-04T10:17",
@@ -11941,6 +11744,440 @@
     "city": "91438 Bad Windsheim",
     "website": "https://www.sv1889.de",
     "logo": "logos/E1DC7768-5C9B-4F45-BEBB-6B4D971650F5.webp"
+   }
+  },
+  {
+   "name": "SG Aich",
+   "setlist": {
+    "updatedAt": "2026-12-04T10:17",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Tristl, Martina",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 397.6,
+      "results": [
+       397,
+       396,
+       398,
+       399,
+       398,
+       396,
+       399,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Eberlberger, Florian",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 394,
+      "results": [
+       393,
+       396,
+       392,
+       395,
+       394,
+       396,
+       395,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Lang, Angelika",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 393.4,
+      "results": [
+       395,
+       394,
+       392,
+       395,
+       391,
+       391,
+       396,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Schwerer, Marie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 388.8,
+      "results": [
+       391,
+       391,
+       388,
+       385,
+       389,
+       0,
+       395,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Schwerer, Hannah",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 388.33,
+      "results": [
+       0,
+       388,
+       390,
+       0,
+       387,
+       392,
+       388,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Schober, Samuel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 385.5,
+      "results": [
+       388,
+       0,
+       0,
+       383,
+       0,
+       386,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Tristl, Florian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 382.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Wild, Lea",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Schürf, Johann",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/CB4A3C52-6C24-466B-96BB-2033D7FCDAAE/3008",
+   "club": {
+    "name": "SG Aich e.V.",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Moosstr. 21",
+    "city": "85368 Moosburg a.d. Isar/Aich",
+    "website": "https://sgaich.de",
+    "logo": null
+   }
+  },
+  {
+   "name": "Hubertus Kastl",
+   "setlist": {
+    "updatedAt": "2026-12-04T10:17",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Exenberger, Theresa",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 395.25,
+      "results": [
+       391,
+       398,
+       398,
+       394,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Merkl, Eva",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 393.25,
+      "results": [
+       0,
+       393,
+       394,
+       394,
+       392,
+       385,
+       390,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Pöllath, Maria",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 392.8,
+      "results": [
+       393,
+       389,
+       395,
+       396,
+       391,
+       391,
+       397,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Schuller, Christina",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 392.4,
+      "results": [
+       395,
+       392,
+       390,
+       395,
+       390,
+       388,
+       391,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Kitzbichler, Jasmin",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 392,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       392,
+       398,
+       399,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Kausler, Maria",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 391.8,
+      "results": [
+       390,
+       393,
+       395,
+       384,
+       397,
+       394,
+       394,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Miedl, Marie",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 385,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Buchbinder, Michael",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 384.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Herbst, Janine",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 382,
+      "results": [
+       382,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Neukam, Silvia",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Zimmermann, Elena",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/5FD1810D-F886-4E05-8C59-92ED792DDDBB/3008",
+   "club": {
+    "name": "Sportschützen Einigkeit Hubertus Kastl 1921 e.V.",
+    "federation": "Oberpfälzer Schützenbund",
+    "street": "Jahnstraße 6",
+    "city": "95506 Kastl",
+    "website": "http://www.sportschuetzen-kastl.de/",
+    "logo": "logos/58348C25-323A-47A2-B157-23910F03E24B.webp"
    }
   },
   {
@@ -12592,243 +12829,6 @@
     "city": "93336 Mendorf",
     "website": "https://www.sv-edelweiss-mendorf.de/",
     "logo": "logos/C141B6BD-1B54-4128-A037-FBC9583822FA.webp"
-   }
-  },
-  {
-   "name": "Hubertus Kastl",
-   "setlist": {
-    "updatedAt": "2026-12-04T10:17",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Exenberger, Theresa",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 395.25,
-      "results": [
-       391,
-       398,
-       398,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Merkl, Eva",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 393.25,
-      "results": [
-       0,
-       393,
-       394,
-       394,
-       392,
-       385,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Pöllath, Maria",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 392.8,
-      "results": [
-       393,
-       389,
-       395,
-       396,
-       391,
-       391,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Schuller, Christina",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 392.4,
-      "results": [
-       395,
-       392,
-       390,
-       395,
-       390,
-       388,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Kitzbichler, Jasmin",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 392,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       392,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Kausler, Maria",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 391.8,
-      "results": [
-       390,
-       393,
-       395,
-       384,
-       397,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Miedl, Marie",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 385,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Buchbinder, Michael",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 384.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Herbst, Janine",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 382,
-      "results": [
-       382,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Neukam, Silvia",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Zimmermann, Elena",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/5FD1810D-F886-4E05-8C59-92ED792DDDBB/3008",
-   "club": {
-    "name": "Sportschützen Einigkeit Hubertus Kastl 1921 e.V.",
-    "federation": "Oberpfälzer Schützenbund",
-    "street": "Jahnstraße 6",
-    "city": "95506 Kastl",
-    "website": "http://www.sportschuetzen-kastl.de/",
-    "logo": "logos/58348C25-323A-47A2-B157-23910F03E24B.webp"
    }
   }
  ]
