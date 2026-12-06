@@ -52,7 +52,7 @@
   {
    "rank": 8,
    "team": "SV Pfeil Vöhringen",
-   "singlePoints": "15:16",
+   "singlePoints": "14:16",
    "teamPoints": "4:10"
   },
   {
@@ -70,7 +70,7 @@
   {
    "rank": 11,
    "team": "SG Endorf",
-   "singlePoints": "10:25",
+   "singlePoints": "10:24",
    "teamPoints": "2:12"
   },
   {
@@ -6332,9 +6332,9 @@
        "time": "13:00",
        "home": "SV Pfeil Vöhringen",
        "away": "SG Endorf",
-       "homeRings": 1692,
-       "awayRings": 1177,
-       "homePoints": 5,
+       "homeRings": 1989,
+       "awayRings": 1954,
+       "homePoints": 4,
        "awayPoints": 0,
        "played": true,
        "pairs": [
@@ -6342,23 +6342,23 @@
          "position": 1,
          "home": {
           "name": "Dallinger, Maximilian",
-          "total": 300,
+          "total": 400,
           "series": [
            100,
            100,
            100,
-           0
+           100
           ],
           "shootOff": null
          },
          "away": {
           "name": "Westner, Regina",
-          "total": 292,
+          "total": 389,
           "series": [
            96,
            97,
            99,
-           0
+           97
           ],
           "shootOff": null
          },
@@ -6380,12 +6380,12 @@
          },
          "away": {
           "name": "Einwaller, Dominic",
-          "total": 199,
+          "total": 396,
           "series": [
            99,
            100,
-           0,
-           0
+           99,
+           98
           ],
           "shootOff": null
          },
@@ -6407,39 +6407,39 @@
          },
          "away": {
           "name": "Fischer, Florian",
-          "total": 299,
+          "total": 396,
           "series": [
            100,
            100,
            99,
-           0
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 1,
+         "homePoint": 0,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Back, Antonia",
-          "total": 298,
+          "total": 396,
           "series": [
            100,
            98,
            100,
-           0
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Fischer, Felix",
-          "total": 196,
+          "total": 389,
           "series": [
            98,
            98,
-           0,
-           0
+           98,
+           95
           ],
           "shootOff": null
          },
@@ -6450,23 +6450,23 @@
          "position": 5,
          "home": {
           "name": "Koenders, David",
-          "total": 300,
+          "total": 399,
           "series": [
            100,
            100,
            100,
-           0
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Beyer, Jan Alexander",
-          "total": 191,
+          "total": 384,
           "series": [
            96,
            95,
-           0,
-           0
+           96,
+           97
           ],
           "shootOff": null
          },
@@ -11854,7 +11854,7 @@
        0,
        399,
        399,
-       300,
+       400,
        0,
        0,
        0,
@@ -11934,7 +11934,7 @@
        0,
        0,
        0,
-       298,
+       396,
        0,
        0,
        0,
@@ -11974,7 +11974,7 @@
        0,
        0,
        397,
-       200,
+       399,
        0,
        0,
        0,
@@ -12545,7 +12545,7 @@
        394,
        396,
        392,
-       292,
+       389,
        0,
        0,
        0,
@@ -12565,7 +12565,7 @@
        394,
        0,
        397,
-       199,
+       396,
        0,
        0,
        0,
@@ -12605,7 +12605,7 @@
        0,
        394,
        394,
-       299,
+       396,
        0,
        0,
        0,
@@ -12625,7 +12625,7 @@
        391,
        0,
        393,
-       196,
+       389,
        0,
        0,
        0,
@@ -12645,7 +12645,7 @@
        0,
        0,
        383,
-       191,
+       384,
        0,
        0,
        0,

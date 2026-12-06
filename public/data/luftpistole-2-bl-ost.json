@@ -10,7 +10,7 @@
   {
    "rank": 1,
    "team": "SG Frankfurt/Oder",
-   "singlePoints": "21:4",
+   "singlePoints": "22:3",
    "teamPoints": "10:0"
   },
   {
@@ -28,26 +28,26 @@
   {
    "rank": 4,
    "team": "SV Schönholzer Heide",
-   "singlePoints": "14:11",
-   "teamPoints": "6:4"
+   "singlePoints": "11:14",
+   "teamPoints": "4:6"
   },
   {
    "rank": 5,
    "team": "PSV Olympia Berlin II",
-   "singlePoints": "12:13",
+   "singlePoints": "11:14",
    "teamPoints": "4:6"
   },
   {
    "rank": 6,
-   "team": "Priv. SG zu Löbau",
-   "singlePoints": "8:12",
-   "teamPoints": "2:6"
+   "team": "Zehlendorfer SGI",
+   "singlePoints": "10:15",
+   "teamPoints": "4:6"
   },
   {
    "rank": 7,
-   "team": "Zehlendorfer SGI",
-   "singlePoints": "7:18",
-   "teamPoints": "2:8"
+   "team": "Priv. SG zu Löbau",
+   "singlePoints": "8:12",
+   "teamPoints": "2:6"
   },
   {
    "rank": 8,
@@ -2506,87 +2506,87 @@
        "time": "13:00",
        "home": "SV Schönholzer Heide",
        "away": "Zehlendorfer SGI",
-       "homeRings": 903,
-       "awayRings": 795,
-       "homePoints": 5,
-       "awayPoints": 0,
+       "homeRings": 1534,
+       "awayRings": 1584,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Nitschke, Marcus",
-          "total": 187,
+          "total": 276,
           "series": [
            89,
            98,
-           0,
+           89,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hartmann, Viktor",
-          "total": 95,
+          "total": 279,
           "series": [
            95,
-           0,
-           0,
+           89,
+           95,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Grimm, Dominik",
-          "total": 183,
+          "total": 365,
           "series": [
            91,
            92,
-           0,
-           0
+           94,
+           88
           ],
           "shootOff": null
          },
          "away": {
           "name": "Heinrici, Joachim",
-          "total": 182,
+          "total": 366,
           "series": [
            91,
            91,
-           0,
-           0
+           91,
+           93
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Litvinov, Leon",
-          "total": 176,
+          "total": 357,
           "series": [
            86,
            90,
-           0,
-           0
+           88,
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Poppicht, Henry",
-          "total": 168,
+          "total": 341,
           "series": [
            88,
            80,
-           0,
-           0
+           89,
+           84
           ],
           "shootOff": null
          },
@@ -2597,22 +2597,22 @@
          "position": 4,
          "home": {
           "name": "Weilmünster, Katharina",
-          "total": 181,
+          "total": 272,
           "series": [
            87,
            94,
-           0,
+           91,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Heinrici, Albrecht",
-          "total": 175,
+          "total": 261,
           "series": [
            89,
            86,
-           0,
+           86,
            0
           ],
           "shootOff": null
@@ -2624,28 +2624,28 @@
          "position": 5,
          "home": {
           "name": "Jäde, Oliver",
-          "total": 176,
+          "total": 264,
           "series": [
            89,
            87,
-           0,
+           88,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hellmuth, Daniela",
-          "total": 175,
+          "total": 337,
           "series": [
            86,
            89,
-           0,
-           0
+           80,
+           82
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         }
        ]
       },
@@ -2654,33 +2654,33 @@
        "time": "13:00",
        "home": "SG Frankfurt/Oder",
        "away": "PSV Olympia Berlin II",
-       "homeRings": 1096,
-       "awayRings": 1001,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 1831,
+       "awayRings": 1726,
+       "homePoints": 4,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Schulz, Cecilio",
-          "total": 183,
+          "total": 368,
           "series": [
            94,
            89,
-           0,
-           0
+           92,
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Müller, Doreen",
-          "total": 182,
+          "total": 364,
           "series": [
            91,
            91,
-           0,
-           0
+           90,
+           92
           ],
           "shootOff": null
          },
@@ -2702,12 +2702,12 @@
          },
          "away": {
           "name": "Flemming, Alexander",
-          "total": 268,
+          "total": 358,
           "series": [
            89,
            88,
            91,
-           0
+           90
           ],
           "shootOff": null
          },
@@ -2718,23 +2718,23 @@
          "position": 3,
          "home": {
           "name": "Thiel, Andrew",
-          "total": 190,
+          "total": 377,
           "series": [
            95,
            95,
-           0,
-           0
+           93,
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Avramenko, Irina",
-          "total": 186,
+          "total": 366,
           "series": [
            94,
            92,
-           0,
-           0
+           92,
+           88
           ],
           "shootOff": null
          },
@@ -2745,23 +2745,23 @@
          "position": 4,
          "home": {
           "name": "Bömer, Louisa",
-          "total": 171,
+          "total": 354,
           "series": [
            86,
            85,
-           0,
-           0
+           94,
+           89
           ],
           "shootOff": null
          },
          "away": {
           "name": "Avramenko, Alexander",
-          "total": 180,
+          "total": 363,
           "series": [
            87,
            93,
-           0,
-           0
+           93,
+           90
           ],
           "shootOff": null
          },
@@ -2772,28 +2772,28 @@
          "position": 5,
          "home": {
           "name": "Warsow, Maya Elisabeth",
-          "total": 180,
+          "total": 360,
           "series": [
            89,
            91,
-           0,
-           0
+           87,
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Brand, Barbara",
-          "total": 185,
+          "total": 275,
           "series": [
            93,
            92,
-           0,
+           90,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         }
        ]
       },
@@ -4862,7 +4862,7 @@
        359,
        363,
        362,
-       187,
+       276,
        0,
        0
       ]
@@ -4878,7 +4878,7 @@
        362,
        358,
        366,
-       183,
+       365,
        0,
        0
       ]
@@ -4894,7 +4894,7 @@
        0,
        360,
        0,
-       176,
+       357,
        0,
        0
       ]
@@ -4910,7 +4910,7 @@
        355,
        359,
        355,
-       181,
+       272,
        0,
        0
       ]
@@ -5038,7 +5038,7 @@
        0,
        0,
        0,
-       176,
+       264,
        0,
        0
       ]
@@ -5071,7 +5071,7 @@
        0,
        0,
        0,
-       182,
+       364,
        0,
        0
       ]
@@ -5119,7 +5119,7 @@
        368,
        361,
        0,
-       268,
+       358,
        0,
        0
       ]
@@ -5167,7 +5167,7 @@
        0,
        0,
        360,
-       186,
+       366,
        0,
        0
       ]
@@ -5183,7 +5183,7 @@
        361,
        362,
        349,
-       180,
+       363,
        0,
        0
       ]
@@ -5215,7 +5215,7 @@
        354,
        357,
        352,
-       185,
+       275,
        0,
        0
       ]
@@ -5310,6 +5310,167 @@
     "city": "12524 Berlin",
     "website": "https://psv-olympia.de",
     "logo": "logos/0A670FCB-01B2-43C4-AE1E-1DA999028F7B.webp"
+   }
+  },
+  {
+   "name": "Zehlendorfer SGI",
+   "setlist": {
+    "updatedAt": "2026-12-01T11:17",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Hartmann, Viktor",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365.67,
+      "results": [
+       364,
+       365,
+       368,
+       367,
+       279,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Heinrici, Joachim",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357,
+      "results": [
+       349,
+       366,
+       356,
+       354,
+       366,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Poppicht, Henry",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 352.33,
+      "results": [
+       347,
+       352,
+       358,
+       349,
+       341,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Schneider, Valerian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 351.33,
+      "results": [
+       348,
+       356,
+       350,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Heinrici, Albrecht",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 341.67,
+      "results": [
+       338,
+       347,
+       340,
+       355,
+       261,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Heinrici, Sabine",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Hartung, Eliah",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Hartung, Nico",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Hellmuth, Daniela",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       352,
+       337,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A759BCEE-8214-49AA-8A3B-EF032845A495/3040",
+   "club": {
+    "name": "Zehlendorfer Schützengilde von 1893 e.V.",
+    "federation": "Schützenverband Berlin - Brandenburg",
+    "street": "Onkel-Tom-Str. 42",
+    "city": "14169 Berlin",
+    "website": "https://zehlendorfer-schuetzengilde.de",
+    "logo": "logos/DAC0F735-1618-4519-80DC-7F1251CE45E3.webp"
    }
   },
   {
@@ -5471,167 +5632,6 @@
     "city": "02708 Löbau",
     "website": "https://www.psgloebau.de",
     "logo": null
-   }
-  },
-  {
-   "name": "Zehlendorfer SGI",
-   "setlist": {
-    "updatedAt": "2026-12-01T11:17",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Hartmann, Viktor",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365.67,
-      "results": [
-       364,
-       365,
-       368,
-       367,
-       95,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Heinrici, Joachim",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 357,
-      "results": [
-       349,
-       366,
-       356,
-       354,
-       182,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Poppicht, Henry",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 352.33,
-      "results": [
-       347,
-       352,
-       358,
-       349,
-       168,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Schneider, Valerian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 351.33,
-      "results": [
-       348,
-       356,
-       350,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Heinrici, Albrecht",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 341.67,
-      "results": [
-       338,
-       347,
-       340,
-       355,
-       175,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Heinrici, Sabine",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Hartung, Eliah",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Hartung, Nico",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Hellmuth, Daniela",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       352,
-       175,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A759BCEE-8214-49AA-8A3B-EF032845A495/3040",
-   "club": {
-    "name": "Zehlendorfer Schützengilde von 1893 e.V.",
-    "federation": "Schützenverband Berlin - Brandenburg",
-    "street": "Onkel-Tom-Str. 42",
-    "city": "14169 Berlin",
-    "website": "https://zehlendorfer-schuetzengilde.de",
-    "logo": "logos/DAC0F735-1618-4519-80DC-7F1251CE45E3.webp"
    }
   },
   {
