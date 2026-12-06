@@ -10,7 +10,7 @@
   {
    "rank": 1,
    "team": "FSG Der Bund München II",
-   "singlePoints": "25:9",
+   "singlePoints": "26:9",
    "teamPoints": "12:2"
   },
   {
@@ -34,7 +34,7 @@
   {
    "rank": 5,
    "team": "Sportschützen Niederlauterbach",
-   "singlePoints": "19:15",
+   "singlePoints": "19:16",
    "teamPoints": "8:6"
   },
   {
@@ -5790,9 +5790,9 @@
        "time": "16:15",
        "home": "FSG Der Bund München II",
        "away": "Sportschützen Niederlauterbach",
-       "homeRings": 1084,
-       "awayRings": 1176,
-       "homePoints": 3,
+       "homeRings": 1974,
+       "awayRings": 1952,
+       "homePoints": 4,
        "awayPoints": 1,
        "played": true,
        "pairs": [
@@ -5800,23 +5800,23 @@
          "position": 1,
          "home": {
           "name": "Westermann, Fabian",
-          "total": 299,
+          "total": 399,
           "series": [
            99,
            100,
            100,
-           0
+           100
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hofmann, Olivia",
-          "total": 200,
+          "total": 398,
           "series": [
            100,
            100,
-           0,
-           0
+           99,
+           99
           ],
           "shootOff": null
          },
@@ -5827,39 +5827,39 @@
          "position": 2,
          "home": {
           "name": "Bauer, Simon",
-          "total": 99,
+          "total": 398,
           "series": [
            99,
-           0,
-           0,
-           0
+           100,
+           99,
+           100
           ],
           "shootOff": null
          },
          "away": {
           "name": "Plank, Melanie",
-          "total": 99,
+          "total": 389,
           "series": [
            99,
-           0,
-           0,
-           0
+           95,
+           95,
+           100
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Kemptner, Julian",
-          "total": 194,
+          "total": 391,
           "series": [
            96,
            98,
-           0,
-           0
+           99,
+           98
           ],
           "shootOff": null
          },
@@ -5881,23 +5881,23 @@
          "position": 4,
          "home": {
           "name": "Hüttner, Jonas",
-          "total": 295,
+          "total": 395,
           "series": [
            98,
            98,
            99,
-           0
+           100
           ],
           "shootOff": null
          },
          "away": {
           "name": "Wagner, Katharina",
-          "total": 293,
+          "total": 389,
           "series": [
            96,
            97,
            100,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -5908,23 +5908,23 @@
          "position": 5,
          "home": {
           "name": "Wessels, Ulrich",
-          "total": 197,
+          "total": 391,
           "series": [
            100,
            97,
-           0,
-           0
+           97,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bauer, Jessica",
-          "total": 191,
+          "total": 383,
           "series": [
            94,
            97,
-           0,
-           0
+           95,
+           97
           ],
           "shootOff": null
          },
