@@ -21,15 +21,15 @@
   },
   {
    "rank": 3,
-   "team": "Erlbachtaler-Schützen Niedererlbach",
-   "singlePoints": "20:10",
+   "team": "Sportschützen Niederlauterbach",
+   "singlePoints": "18:12",
    "teamPoints": "8:4"
   },
   {
    "rank": 4,
-   "team": "Sportschützen Niederlauterbach",
-   "singlePoints": "18:12",
-   "teamPoints": "8:4"
+   "team": "Erlbachtaler-Schützen Niedererlbach",
+   "singlePoints": "22:13",
+   "teamPoints": "8:6"
   },
   {
    "rank": 5,
@@ -46,8 +46,8 @@
   {
    "rank": 7,
    "team": "SV 1889 Ickelheim",
-   "singlePoints": "15:15",
-   "teamPoints": "6:6"
+   "singlePoints": "18:17",
+   "teamPoints": "8:6"
   },
   {
    "rank": 8,
@@ -6402,20 +6402,20 @@
        "time": "16:15",
        "home": "SV 1889 Ickelheim",
        "away": "Erlbachtaler-Schützen Niedererlbach",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 492,
+       "awayRings": 593,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Stubenrauch, Hanna",
-          "total": 0,
+          "total": 197,
           "series": [
-           0,
-           0,
+           98,
+           99,
            0,
            0
           ],
@@ -6423,25 +6423,25 @@
          },
          "away": {
           "name": "Prinz, Jolanda",
-          "total": 0,
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Engler, Lara",
-          "total": 0,
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
@@ -6450,16 +6450,16 @@
          },
          "away": {
           "name": "Schmied, Manuel",
-          "total": 0,
+          "total": 98,
           "series": [
-           0,
+           98,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
@@ -6477,9 +6477,9 @@
          },
          "away": {
           "name": "Körndl, Nicole",
-          "total": 0,
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
@@ -6487,15 +6487,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Engler, Constantin",
-          "total": 0,
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
@@ -6504,25 +6504,25 @@
          },
          "away": {
           "name": "Hatterer, Stephane",
-          "total": 0,
+          "total": 98,
           "series": [
-           0,
+           98,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Szabo, Eva",
-          "total": 0,
+          "total": 97,
           "series": [
-           0,
+           97,
            0,
            0,
            0
@@ -6531,17 +6531,17 @@
          },
          "away": {
           "name": "Kröner, Linda",
-          "total": 0,
+          "total": 199,
           "series": [
-           0,
-           0,
+           99,
+           100,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       }
@@ -10662,183 +10662,6 @@
    }
   },
   {
-   "name": "Erlbachtaler-Schützen Niedererlbach",
-   "setlist": {
-    "updatedAt": "2026-12-04T10:17",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Prinz, Jolanda",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.4,
-      "results": [
-       396,
-       396,
-       398,
-       394,
-       393,
-       398,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Schmied, Manuel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 394.4,
-      "results": [
-       396,
-       394,
-       392,
-       395,
-       395,
-       395,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Körndl, Nicole",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 394.2,
-      "results": [
-       393,
-       392,
-       394,
-       397,
-       395,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Hatterer, Stephane",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 393.54,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       395,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Kröner, Linda",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 392.6,
-      "results": [
-       389,
-       396,
-       392,
-       396,
-       390,
-       399,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Aumann, Thomas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 388,
-      "results": [
-       385,
-       0,
-       392,
-       387,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Huber, Alexander",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 386.5,
-      "results": [
-       0,
-       388,
-       0,
-       0,
-       385,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Weber, Fabian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 379.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/FDB20C43-C1FB-4B95-83C1-EEBEE9D75758/3008",
-   "club": {
-    "name": "Erlbachtaler-Schützen Niedererlbach",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Moosburger Str. 8A",
-    "city": "84172 Niedererlbach",
-    "website": "https://erlbachtaler-schuetzen.de",
-    "logo": "logos/FE1F415C-9C75-4C14-BB42-088982CFE20A.webp"
-   }
-  },
-  {
    "name": "Sportschützen Niederlauterbach",
    "setlist": {
     "updatedAt": "2026-12-04T10:17",
@@ -11033,6 +10856,183 @@
     "city": "85283 Niederlauterbach",
     "website": "https://www.sportschuetzen-niederlauterbach.de",
     "logo": "logos/B4A33213-DB17-472A-9B7D-CCA4B9061D6A.webp"
+   }
+  },
+  {
+   "name": "Erlbachtaler-Schützen Niedererlbach",
+   "setlist": {
+    "updatedAt": "2026-12-04T10:17",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Prinz, Jolanda",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395.4,
+      "results": [
+       396,
+       396,
+       398,
+       394,
+       393,
+       398,
+       99,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Schmied, Manuel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394.4,
+      "results": [
+       396,
+       394,
+       392,
+       395,
+       395,
+       395,
+       197,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Körndl, Nicole",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394.2,
+      "results": [
+       393,
+       392,
+       394,
+       397,
+       395,
+       396,
+       99,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Hatterer, Stephane",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 393.54,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       395,
+       198,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Kröner, Linda",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 392.6,
+      "results": [
+       389,
+       396,
+       392,
+       396,
+       390,
+       399,
+       199,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Aumann, Thomas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 388,
+      "results": [
+       385,
+       0,
+       392,
+       387,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Huber, Alexander",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 386.5,
+      "results": [
+       0,
+       388,
+       0,
+       0,
+       385,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Weber, Fabian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 379.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/FDB20C43-C1FB-4B95-83C1-EEBEE9D75758/3008",
+   "club": {
+    "name": "Erlbachtaler-Schützen Niedererlbach",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Moosburger Str. 8A",
+    "city": "84172 Niedererlbach",
+    "website": "https://erlbachtaler-schuetzen.de",
+    "logo": "logos/FE1F415C-9C75-4C14-BB42-088982CFE20A.webp"
    }
   },
   {
@@ -11547,7 +11547,7 @@
        396,
        396,
        396,
-       0,
+       197,
        0,
        0,
        0,
@@ -11567,7 +11567,7 @@
        391,
        388,
        389,
-       0,
+       99,
        0,
        0,
        0,
@@ -11607,7 +11607,7 @@
        388,
        0,
        389,
-       0,
+       99,
        0,
        0,
        0,
@@ -11627,7 +11627,7 @@
        389,
        384,
        388,
-       0,
+       97,
        0,
        0,
        0,

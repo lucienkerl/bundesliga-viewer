@@ -27,20 +27,20 @@
   },
   {
    "rank": 4,
-   "team": "SV Jockgrim",
-   "singlePoints": "14:11",
-   "teamPoints": "6:4"
-  },
-  {
-   "rank": 5,
    "team": "SSVg Brigachtal",
    "singlePoints": "14:11",
    "teamPoints": "6:4"
   },
   {
+   "rank": 5,
+   "team": "SV Jockgrim",
+   "singlePoints": "13:12",
+   "teamPoints": "6:4"
+  },
+  {
    "rank": 6,
    "team": "SV Buch",
-   "singlePoints": "9:16",
+   "singlePoints": "10:15",
    "teamPoints": "4:6"
   },
   {
@@ -3000,10 +3000,10 @@
        "time": "15:30",
        "home": "SV Buch",
        "away": "SV Jockgrim",
-       "homeRings": 1559,
-       "awayRings": 1853,
-       "homePoints": 1,
-       "awayPoints": 4,
+       "homeRings": 1949,
+       "awayRings": 1951,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
@@ -3021,12 +3021,12 @@
          },
          "away": {
           "name": "Petanjek, Borna",
-          "total": 297,
+          "total": 395,
           "series": [
            98,
            99,
            100,
-           0
+           98
           ],
           "shootOff": null
          },
@@ -3037,12 +3037,12 @@
          "position": 2,
          "home": {
           "name": "Kleinle, Tamara",
-          "total": 291,
+          "total": 391,
           "series": [
            99,
            95,
            97,
-           0
+           100
           ],
           "shootOff": null
          },
@@ -3064,12 +3064,12 @@
          "position": 3,
          "home": {
           "name": "Festerling, Robin",
-          "total": 294,
+          "total": 391,
           "series": [
            98,
            98,
            98,
-           0
+           97
           ],
           "shootOff": null
          },
@@ -3084,19 +3084,19 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Köppel, Markus",
-          "total": 288,
+          "total": 384,
           "series": [
            99,
            94,
            95,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -3118,12 +3118,12 @@
          "position": 5,
          "home": {
           "name": "Fürst, Louis",
-          "total": 288,
+          "total": 385,
           "series": [
            94,
            95,
            99,
-           0
+           97
           ],
           "shootOff": null
          },
@@ -5085,151 +5085,6 @@
    }
   },
   {
-   "name": "SV Jockgrim",
-   "setlist": {
-    "updatedAt": "2026-11-08T19:41",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Muller, Oceanne",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 400,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Petanjek, Borna",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 397,
-      "results": [
-       398,
-       398,
-       395,
-       399,
-       395,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Keiber, Simone",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 391,
-      "results": [
-       389,
-       392,
-       392,
-       396,
-       392,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Gehrlein, Peter",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 391,
-      "results": [
-       389,
-       392,
-       392,
-       392,
-       389,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Hauck, Michelle",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 390.5,
-      "results": [
-       0,
-       389,
-       392,
-       389,
-       388,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Sigmund, Jonas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 389,
-      "results": [
-       386,
-       389,
-       392,
-       391,
-       387,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Braun, Gregor",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 382,
-      "results": [
-       382,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Benz, Fabienne",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/FC12B91B-0B5A-4AA0-9477-ED5D107F0C73/3007",
-   "club": {
-    "name": "Schützenverein Diana Jockgrim",
-    "federation": "Pfälzischer Sportschützenbund",
-    "street": "Fleckensteinweg 2",
-    "city": "76751 Jockgrim",
-    "website": null,
-    "logo": "logos/C236AB22-B033-49BA-B486-5075537157D4.webp"
-   }
-  },
-  {
    "name": "SSVg Brigachtal",
    "setlist": {
     "updatedAt": "2026-11-08T19:42",
@@ -5484,6 +5339,151 @@
     "city": "78086 Brigachtal",
     "website": "https://sportschuetzen-brigachtal.de/",
     "logo": "logos/43F66D91-329C-4EB0-8D22-B3DDC4A27D4F.webp"
+   }
+  },
+  {
+   "name": "SV Jockgrim",
+   "setlist": {
+    "updatedAt": "2026-11-08T19:41",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Muller, Oceanne",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 400,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Petanjek, Borna",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 397,
+      "results": [
+       398,
+       398,
+       395,
+       399,
+       395,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Keiber, Simone",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 391,
+      "results": [
+       389,
+       392,
+       392,
+       396,
+       392,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Gehrlein, Peter",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 391,
+      "results": [
+       389,
+       392,
+       392,
+       392,
+       389,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Hauck, Michelle",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 390.5,
+      "results": [
+       0,
+       389,
+       392,
+       389,
+       388,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Sigmund, Jonas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 389,
+      "results": [
+       386,
+       389,
+       392,
+       391,
+       387,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Braun, Gregor",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 382,
+      "results": [
+       382,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Benz, Fabienne",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/FC12B91B-0B5A-4AA0-9477-ED5D107F0C73/3007",
+   "club": {
+    "name": "Schützenverein Diana Jockgrim",
+    "federation": "Pfälzischer Sportschützenbund",
+    "street": "Fleckensteinweg 2",
+    "city": "76751 Jockgrim",
+    "website": null,
+    "logo": "logos/C236AB22-B033-49BA-B486-5075537157D4.webp"
    }
   },
   {

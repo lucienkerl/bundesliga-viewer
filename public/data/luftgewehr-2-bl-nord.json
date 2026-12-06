@@ -10,31 +10,31 @@
   {
    "rank": 1,
    "team": "SV Bramstedt",
-   "singlePoints": "23:2",
-   "teamPoints": "10:0"
+   "singlePoints": "28:2",
+   "teamPoints": "12:0"
   },
   {
    "rank": 2,
    "team": "SV Ladekop",
-   "singlePoints": "16:9",
-   "teamPoints": "8:2"
+   "singlePoints": "21:9",
+   "teamPoints": "10:2"
   },
   {
    "rank": 3,
-   "team": "SV Neuenfelde",
-   "singlePoints": "14:11",
-   "teamPoints": "6:4"
-  },
-  {
-   "rank": 4,
    "team": "SV Hademstorf",
    "singlePoints": "15:15",
    "teamPoints": "6:6"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "team": "KKS Nordstemmen",
    "singlePoints": "15:15",
+   "teamPoints": "6:6"
+  },
+  {
+   "rank": 5,
+   "team": "SV Neuenfelde",
+   "singlePoints": "14:16",
    "teamPoints": "6:6"
   },
   {
@@ -46,8 +46,8 @@
   {
    "rank": 7,
    "team": "SB Freiheit II",
-   "singlePoints": "9:16",
-   "teamPoints": "2:8"
+   "singlePoints": "9:21",
+   "teamPoints": "2:10"
   },
   {
    "rank": 8,
@@ -3312,145 +3312,145 @@
        "time": "15:15",
        "home": "SV Bramstedt",
        "away": "SB Freiheit II",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
+       "homeRings": 1983,
+       "awayRings": 1945,
+       "homePoints": 5,
        "awayPoints": 0,
-       "played": false,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Strüwing, Melia",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           100,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Lomowski, Layla Arabella",
+          "total": 386,
           "series": [
-           0,
-           0,
-           0,
-           0
+           94,
+           95,
+           97,
+           100
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Kohlwey, Lilly",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           100,
+           98,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Völker, Jacqueline",
+          "total": 387,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           97,
+           95,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Hartmann, Carmen",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           100,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Petersen, Betina Ljunggren",
+          "total": 391,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           100,
+           95
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Kölling, Finja",
+          "total": 398,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           100,
+           100
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Freese, Jakob",
+          "total": 388,
           "series": [
-           0,
-           0,
-           0,
-           0
+           95,
+           96,
+           100,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Rothe, Vanessa",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           100,
+           99,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Meissner, Sören",
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           99,
+           99,
+           98
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -3618,145 +3618,145 @@
        "time": "15:15",
        "home": "SV Ladekop",
        "away": "SV Neuenfelde",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
+       "homeRings": 1963,
+       "awayRings": 1934,
+       "homePoints": 5,
        "awayPoints": 0,
-       "played": false,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Busch, Hanna",
+          "total": 394,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           98,
+           99,
+           97
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Tamke, Hannah",
+          "total": 389,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           95,
+           96,
+           100
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Meinking, Luise",
+          "total": 392,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           97,
+           97
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Spijkerman, Armin",
+          "total": 386,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           97,
+           93
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Kregel, Jessica",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           99,
+           99,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Schneider, Rebecca",
+          "total": 386,
           "series": [
-           0,
-           0,
-           0,
-           0
+           95,
+           98,
+           97,
+           96
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Meinking, Alexander",
+          "total": 389,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           97,
+           96
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Wolkenhauer, Jule",
+          "total": 385,
           "series": [
-           0,
-           0,
-           0,
-           0
+           93,
+           97,
+           98,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Breuer, Niklas",
+          "total": 392,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           100,
+           95,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Monja, Neder",
+          "total": 388,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           97,
+           99,
+           94
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -4392,7 +4392,7 @@
        399,
        396,
        394,
-       0,
+       396,
        0
       ]
      },
@@ -4408,7 +4408,7 @@
        395,
        398,
        0,
-       0,
+       396,
        0
       ]
      },
@@ -4424,7 +4424,7 @@
        0,
        0,
        389,
-       0,
+       396,
        0
       ]
      },
@@ -4440,7 +4440,7 @@
        395,
        396,
        397,
-       0,
+       398,
        0
       ]
      },
@@ -4456,7 +4456,7 @@
        392,
        395,
        392,
-       0,
+       397,
        0
       ]
      },
@@ -4553,7 +4553,7 @@
        398,
        396,
        395,
-       0,
+       394,
        0
       ]
      },
@@ -4569,7 +4569,7 @@
        396,
        396,
        392,
-       0,
+       392,
        0
       ]
      },
@@ -4585,7 +4585,7 @@
        392,
        0,
        397,
-       0,
+       396,
        0
       ]
      },
@@ -4601,7 +4601,7 @@
        391,
        391,
        384,
-       0,
+       389,
        0
       ]
      },
@@ -4633,7 +4633,7 @@
        389,
        383,
        392,
-       0,
+       392,
        0
       ]
      },
@@ -4679,199 +4679,6 @@
     "city": "21635 Jork",
     "website": "http://www.sv-ladekop.de/",
     "logo": "logos/D9627DCB-BE1B-4D24-8968-B892D2E05F32.webp"
-   }
-  },
-  {
-   "name": "SV Neuenfelde",
-   "setlist": {
-    "updatedAt": "2026-11-11T10:26",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Tamke, Hannah",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 391.67,
-      "results": [
-       0,
-       392,
-       390,
-       393,
-       384,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Gehrs, Lara-Michelle",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 390.75,
-      "results": [
-       390,
-       393,
-       389,
-       391,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Spijkerman, Armin",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 390.67,
-      "results": [
-       389,
-       394,
-       389,
-       0,
-       387,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Schneider, Rebecca",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 390,
-      "results": [
-       0,
-       390,
-       0,
-       0,
-       387,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Neyer, Dennis",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 388,
-      "results": [
-       0,
-       0,
-       0,
-       388,
-       384,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Wolkenhauer, Jule",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 386.75,
-      "results": [
-       387,
-       388,
-       388,
-       384,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Monja, Neder",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 385,
-      "results": [
-       385,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Weber, Sanna",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 381,
-      "results": [
-       0,
-       0,
-       0,
-       381,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Eckert, Kathrin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 378,
-      "results": [
-       386,
-       0,
-       370,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Gindl, Simone",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 377,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       385,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Fischer, Gregor",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 375.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/4EAD65B4-01A0-4614-AC9C-67CDD2B8D65C/3004",
-   "club": {
-    "name": "Schützenverein Neuenfelde von 1912 e.V.",
-    "federation": "Schützenverband Hamburg",
-    "street": "Arp-Schnitger-Stieg 37 b",
-    "city": "21129 Hamburg",
-    "website": null,
-    "logo": "logos/06EB5BCC-57CA-401A-8109-0E882E0AEBCE.webp"
    }
   },
   {
@@ -5229,6 +5036,199 @@
    }
   },
   {
+   "name": "SV Neuenfelde",
+   "setlist": {
+    "updatedAt": "2026-11-11T10:26",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Tamke, Hannah",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 391.67,
+      "results": [
+       0,
+       392,
+       390,
+       393,
+       384,
+       389,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Gehrs, Lara-Michelle",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 390.75,
+      "results": [
+       390,
+       393,
+       389,
+       391,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Spijkerman, Armin",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 390.67,
+      "results": [
+       389,
+       394,
+       389,
+       0,
+       387,
+       386,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Schneider, Rebecca",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 390,
+      "results": [
+       0,
+       390,
+       0,
+       0,
+       387,
+       386,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Neyer, Dennis",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 388,
+      "results": [
+       0,
+       0,
+       0,
+       388,
+       384,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Wolkenhauer, Jule",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 386.75,
+      "results": [
+       387,
+       388,
+       388,
+       384,
+       0,
+       385,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Monja, Neder",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 385,
+      "results": [
+       385,
+       0,
+       0,
+       0,
+       0,
+       388,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Weber, Sanna",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 381,
+      "results": [
+       0,
+       0,
+       0,
+       381,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Eckert, Kathrin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 378,
+      "results": [
+       386,
+       0,
+       370,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Gindl, Simone",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 377,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       385,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Fischer, Gregor",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 375.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/4EAD65B4-01A0-4614-AC9C-67CDD2B8D65C/3004",
+   "club": {
+    "name": "Schützenverein Neuenfelde von 1912 e.V.",
+    "federation": "Schützenverband Hamburg",
+    "street": "Arp-Schnitger-Stieg 37 b",
+    "city": "21129 Hamburg",
+    "website": null,
+    "logo": "logos/06EB5BCC-57CA-401A-8109-0E882E0AEBCE.webp"
+   }
+  },
+  {
    "name": "Tell Wechloy",
    "setlist": {
     "updatedAt": "2026-11-11T10:26",
@@ -5390,7 +5390,7 @@
        395,
        391,
        391,
-       0,
+       386,
        0
       ]
      },
@@ -5422,7 +5422,7 @@
        391,
        388,
        384,
-       0,
+       387,
        0
       ]
      },
@@ -5438,7 +5438,7 @@
        0,
        0,
        390,
-       0,
+       391,
        0
       ]
      },
@@ -5454,7 +5454,7 @@
        384,
        390,
        394,
-       0,
+       388,
        0
       ]
      },
@@ -5550,7 +5550,7 @@
        0,
        0,
        388,
-       0,
+       393,
        0
       ]
      }
