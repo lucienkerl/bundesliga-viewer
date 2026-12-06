@@ -15,15 +15,15 @@
   },
   {
    "rank": 2,
-   "team": "Falkenschützen Mauerberg",
-   "singlePoints": "21:14",
+   "team": "Erlbachtaler-Schützen Niedererlbach",
+   "singlePoints": "23:12",
    "teamPoints": "10:4"
   },
   {
    "rank": 3,
-   "team": "Erlbachtaler-Schützen Niedererlbach",
-   "singlePoints": "22:13",
-   "teamPoints": "8:6"
+   "team": "Falkenschützen Mauerberg",
+   "singlePoints": "21:14",
+   "teamPoints": "10:4"
   },
   {
    "rank": 4,
@@ -45,15 +45,15 @@
   },
   {
    "rank": 7,
-   "team": "SV 1889 Ickelheim",
-   "singlePoints": "18:17",
-   "teamPoints": "8:6"
-  },
-  {
-   "rank": 8,
    "team": "SG Aich",
    "singlePoints": "13:17",
    "teamPoints": "6:6"
+  },
+  {
+   "rank": 8,
+   "team": "SV 1889 Ickelheim",
+   "singlePoints": "17:18",
+   "teamPoints": "6:8"
   },
   {
    "rank": 9,
@@ -6402,10 +6402,10 @@
        "time": "16:15",
        "home": "SV 1889 Ickelheim",
        "away": "Erlbachtaler-Schützen Niedererlbach",
-       "homeRings": 1377,
-       "awayRings": 1284,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 1965,
+       "awayRings": 1971,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
@@ -6423,12 +6423,12 @@
          },
          "away": {
           "name": "Prinz, Jolanda",
-          "total": 199,
+          "total": 392,
           "series": [
            99,
            100,
-           0,
-           0
+           95,
+           98
           ],
           "shootOff": null
          },
@@ -6439,23 +6439,23 @@
          "position": 2,
          "home": {
           "name": "Engler, Lara",
-          "total": 297,
+          "total": 396,
           "series": [
            99,
            98,
            100,
-           0
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schmied, Manuel",
-          "total": 294,
+          "total": 394,
           "series": [
            98,
            99,
            97,
-           0
+           100
           ],
           "shootOff": null
          },
@@ -6466,23 +6466,23 @@
          "position": 3,
          "home": {
           "name": "Ott, Marvin",
-          "total": 196,
+          "total": 391,
           "series": [
            96,
            100,
-           0,
-           0
+           98,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Körndl, Nicole",
-          "total": 198,
+          "total": 396,
           "series": [
            99,
            99,
-           0,
-           0
+           100,
+           98
           ],
           "shootOff": null
          },
@@ -6493,39 +6493,39 @@
          "position": 4,
          "home": {
           "name": "Engler, Constantin",
-          "total": 295,
+          "total": 392,
           "series": [
            99,
            99,
            97,
-           0
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hatterer, Stephane",
-          "total": 198,
+          "total": 394,
           "series": [
            98,
            100,
-           0,
-           0
+           98,
+           98
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Szabo, Eva",
-          "total": 194,
+          "total": 391,
           "series": [
            97,
            97,
-           0,
-           0
+           97,
+           100
           ],
           "shootOff": null
          },
@@ -10505,6 +10505,183 @@
    }
   },
   {
+   "name": "Erlbachtaler-Schützen Niedererlbach",
+   "setlist": {
+    "updatedAt": "2026-12-04T10:17",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Prinz, Jolanda",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395.4,
+      "results": [
+       396,
+       396,
+       398,
+       394,
+       393,
+       398,
+       392,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Schmied, Manuel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394.4,
+      "results": [
+       396,
+       394,
+       392,
+       395,
+       395,
+       395,
+       394,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Körndl, Nicole",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394.2,
+      "results": [
+       393,
+       392,
+       394,
+       397,
+       395,
+       396,
+       396,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Hatterer, Stephane",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 393.54,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       395,
+       394,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Kröner, Linda",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 392.6,
+      "results": [
+       389,
+       396,
+       392,
+       396,
+       390,
+       399,
+       395,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Aumann, Thomas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 388,
+      "results": [
+       385,
+       0,
+       392,
+       387,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Huber, Alexander",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 386.5,
+      "results": [
+       0,
+       388,
+       0,
+       0,
+       385,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Weber, Fabian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 379.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/FDB20C43-C1FB-4B95-83C1-EEBEE9D75758/3008",
+   "club": {
+    "name": "Erlbachtaler-Schützen Niedererlbach",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Moosburger Str. 8A",
+    "city": "84172 Niedererlbach",
+    "website": "https://erlbachtaler-schuetzen.de",
+    "logo": "logos/FE1F415C-9C75-4C14-BB42-088982CFE20A.webp"
+   }
+  },
+  {
    "name": "Falkenschützen Mauerberg",
    "setlist": {
     "updatedAt": "2026-12-04T10:17",
@@ -10659,183 +10836,6 @@
     "city": "84518 Garching a.d. Alz",
     "website": "https://www.falkenschuetzen-mauerberg.de",
     "logo": "logos/BB52F911-4753-4A5A-B429-304D85665C24.webp"
-   }
-  },
-  {
-   "name": "Erlbachtaler-Schützen Niedererlbach",
-   "setlist": {
-    "updatedAt": "2026-12-04T10:17",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Prinz, Jolanda",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.4,
-      "results": [
-       396,
-       396,
-       398,
-       394,
-       393,
-       398,
-       199,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Schmied, Manuel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 394.4,
-      "results": [
-       396,
-       394,
-       392,
-       395,
-       395,
-       395,
-       294,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Körndl, Nicole",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 394.2,
-      "results": [
-       393,
-       392,
-       394,
-       397,
-       395,
-       396,
-       298,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Hatterer, Stephane",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 393.54,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       395,
-       198,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Kröner, Linda",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 392.6,
-      "results": [
-       389,
-       396,
-       392,
-       396,
-       390,
-       399,
-       395,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Aumann, Thomas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 388,
-      "results": [
-       385,
-       0,
-       392,
-       387,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Huber, Alexander",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 386.5,
-      "results": [
-       0,
-       388,
-       0,
-       0,
-       385,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Weber, Fabian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 379.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/FDB20C43-C1FB-4B95-83C1-EEBEE9D75758/3008",
-   "club": {
-    "name": "Erlbachtaler-Schützen Niedererlbach",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Moosburger Str. 8A",
-    "city": "84172 Niedererlbach",
-    "website": "https://erlbachtaler-schuetzen.de",
-    "logo": "logos/FE1F415C-9C75-4C14-BB42-088982CFE20A.webp"
    }
   },
   {
@@ -11133,7 +11133,7 @@
        0,
        399,
        395,
-       200,
+       398,
        0,
        0,
        0,
@@ -11193,7 +11193,7 @@
        391,
        395,
        397,
-       99,
+       389,
        0,
        0,
        0,
@@ -11253,7 +11253,7 @@
        0,
        0,
        386,
-       293,
+       389,
        0,
        0,
        0,
@@ -11273,7 +11273,7 @@
        385,
        385,
        383,
-       191,
+       383,
        0,
        0,
        0,
@@ -11530,223 +11530,6 @@
    }
   },
   {
-   "name": "SV 1889 Ickelheim",
-   "setlist": {
-    "updatedAt": "2026-12-04T10:17",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Stubenrauch, Hanna",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.8,
-      "results": [
-       396,
-       395,
-       396,
-       396,
-       396,
-       396,
-       395,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Engler, Lara",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 392.6,
-      "results": [
-       392,
-       396,
-       396,
-       391,
-       388,
-       389,
-       297,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Ott, Marvin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 391,
-      "results": [
-       388,
-       391,
-       396,
-       389,
-       391,
-       387,
-       294,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Engler, Constantin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 390,
-      "results": [
-       392,
-       394,
-       386,
-       388,
-       0,
-       389,
-       295,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Szabo, Eva",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 387.2,
-      "results": [
-       390,
-       388,
-       385,
-       389,
-       384,
-       388,
-       194,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Ultsch, Katharina",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 386.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Szabo, Jonas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 380,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       380,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Müller, Franziska",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Pfänder, Marie",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Brehm, Renate",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/F7A3FC7C-247C-4CE1-B018-486DDC2C3E37/3008",
-   "club": {
-    "name": "SV 1889 Ickelheim e.V.",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Sontheimer Straße 7",
-    "city": "91438 Bad Windsheim",
-    "website": "https://www.sv1889.de",
-    "logo": "logos/E1DC7768-5C9B-4F45-BEBB-6B4D971650F5.webp"
-   }
-  },
-  {
    "name": "SG Aich",
    "setlist": {
     "updatedAt": "2026-12-04T10:17",
@@ -11941,6 +11724,223 @@
     "city": "85368 Moosburg a.d. Isar/Aich",
     "website": "https://sgaich.de",
     "logo": null
+   }
+  },
+  {
+   "name": "SV 1889 Ickelheim",
+   "setlist": {
+    "updatedAt": "2026-12-04T10:17",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Stubenrauch, Hanna",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395.8,
+      "results": [
+       396,
+       395,
+       396,
+       396,
+       396,
+       396,
+       395,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Engler, Lara",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 392.6,
+      "results": [
+       392,
+       396,
+       396,
+       391,
+       388,
+       389,
+       396,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Ott, Marvin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 391,
+      "results": [
+       388,
+       391,
+       396,
+       389,
+       391,
+       387,
+       391,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Engler, Constantin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 390,
+      "results": [
+       392,
+       394,
+       386,
+       388,
+       0,
+       389,
+       392,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Szabo, Eva",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 387.2,
+      "results": [
+       390,
+       388,
+       385,
+       389,
+       384,
+       388,
+       391,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Ultsch, Katharina",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 386.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Szabo, Jonas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 380,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       380,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Müller, Franziska",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Pfänder, Marie",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Brehm, Renate",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/F7A3FC7C-247C-4CE1-B018-486DDC2C3E37/3008",
+   "club": {
+    "name": "SV 1889 Ickelheim e.V.",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Sontheimer Straße 7",
+    "city": "91438 Bad Windsheim",
+    "website": "https://www.sv1889.de",
+    "logo": "logos/E1DC7768-5C9B-4F45-BEBB-6B4D971650F5.webp"
    }
   },
   {

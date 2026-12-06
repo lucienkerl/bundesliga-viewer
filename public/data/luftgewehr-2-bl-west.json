@@ -10,31 +10,31 @@
   {
    "rank": 1,
    "team": "SV Stärklos",
-   "singlePoints": "15:5",
-   "teamPoints": "6:2"
+   "singlePoints": "19:6",
+   "teamPoints": "8:2"
   },
   {
    "rank": 2,
-   "team": "SSGem Kevelaer 2005 e.V.",
-   "singlePoints": "10:10",
-   "teamPoints": "6:2"
-  },
-  {
-   "rank": 3,
    "team": "SV Petersberg",
    "singlePoints": "16:9",
    "teamPoints": "6:4"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "team": "SV Steinbach",
    "singlePoints": "16:9",
    "teamPoints": "6:4"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "team": "SSV St. Hubertus Elsen II",
    "singlePoints": "14:11",
+   "teamPoints": "6:4"
+  },
+  {
+   "rank": 5,
+   "team": "SSGem Kevelaer 2005 e.V.",
+   "singlePoints": "11:14",
    "teamPoints": "6:4"
   },
   {
@@ -2694,146 +2694,146 @@
        "time": "15:45",
        "home": "SSGem Kevelaer 2005 e.V.",
        "away": "SV Stärklos",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1950,
+       "awayRings": 1969,
+       "homePoints": 1,
+       "awayPoints": 4,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Schepens, Nicolas",
-          "total": 0,
+          "total": 394,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           99,
+           99,
+           96
           ],
           "shootOff": null
          },
          "away": {
           "name": "Faust, Leah",
-          "total": 0,
+          "total": 392,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           97,
+           100,
+           99
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Dhein, Michael",
-          "total": 0,
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           100,
+           99,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Beul, Lena Bianca",
-          "total": 0,
+          "total": 395,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           99,
+           99,
+           99
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Schiltauer, Maja",
-          "total": 0,
+          "total": 383,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           96,
+           95,
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Götz, Leonie",
-          "total": 0,
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           98,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Denk, Wiktoria",
-          "total": 0,
+          "total": 392,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           97,
+           99,
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Klee, Anna",
-          "total": 0,
+          "total": 394,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           100,
+           99,
+           97
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Rühl, Jana",
-          "total": 0,
+          "total": 388,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           97,
+           98,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Becker, Jaqueline",
-          "total": 0,
+          "total": 392,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           98,
+           98
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       }
@@ -4531,223 +4531,6 @@
    }
   },
   {
-   "name": "SSGem Kevelaer 2005 e.V.",
-   "setlist": {
-    "updatedAt": "2026-11-10T15:59",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Thomas, Alexander",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 400,
-      "results": [
-       0,
-       0,
-       400,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Schepens, Nicolas",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 395,
-      "results": [
-       392,
-       393,
-       400,
-       392,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Billion, Marie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 394.5,
-      "results": [
-       395,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Dhein, Michael",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 394.33,
-      "results": [
-       393,
-       394,
-       396,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Schiltauer, Maja",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 390.67,
-      "results": [
-       390,
-       389,
-       393,
-       390,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Denk, Wiktoria",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 390,
-      "results": [
-       386,
-       395,
-       389,
-       395,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Przybilla, Julian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 387.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Thomas, Denise",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 385.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Rühl, Jana",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 382,
-      "results": [
-       0,
-       0,
-       0,
-       394,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Bauer, Markus",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/64834CE5-4A8F-4B66-82A3-6ABA580D74B6/3006",
-   "club": {
-    "name": "SSGem Kevelaer 2005 e.V.",
-    "federation": "Rheinischer Schützenbund",
-    "street": "Hüls 11",
-    "city": "47623 Kevelaer",
-    "website": "https://www.ssg-kevelaer.de/",
-    "logo": null
-   }
-  },
-  {
    "name": "SV Petersberg",
    "setlist": {
     "updatedAt": "2026-11-10T15:59",
@@ -5244,6 +5027,223 @@
     "city": "33106 Paderborn",
     "website": "https://www.ssv-elsen.de",
     "logo": "logos/92E37536-D505-4F28-825D-9DB509844670.webp"
+   }
+  },
+  {
+   "name": "SSGem Kevelaer 2005 e.V.",
+   "setlist": {
+    "updatedAt": "2026-11-10T15:59",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Thomas, Alexander",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 400,
+      "results": [
+       0,
+       0,
+       400,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Schepens, Nicolas",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 395,
+      "results": [
+       392,
+       393,
+       400,
+       392,
+       394,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Billion, Marie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394.5,
+      "results": [
+       395,
+       394,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Dhein, Michael",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394.33,
+      "results": [
+       393,
+       394,
+       396,
+       394,
+       393,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Schiltauer, Maja",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 390.67,
+      "results": [
+       390,
+       389,
+       393,
+       390,
+       383,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Denk, Wiktoria",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 390,
+      "results": [
+       386,
+       395,
+       389,
+       395,
+       392,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Przybilla, Julian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 387.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Thomas, Denise",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 385.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Rühl, Jana",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 382,
+      "results": [
+       0,
+       0,
+       0,
+       394,
+       388,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Bauer, Markus",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/64834CE5-4A8F-4B66-82A3-6ABA580D74B6/3006",
+   "club": {
+    "name": "SSGem Kevelaer 2005 e.V.",
+    "federation": "Rheinischer Schützenbund",
+    "street": "Hüls 11",
+    "city": "47623 Kevelaer",
+    "website": "https://www.ssg-kevelaer.de/",
+    "logo": null
    }
   },
   {
