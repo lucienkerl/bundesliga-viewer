@@ -22,13 +22,13 @@
   {
    "rank": 3,
    "team": "Erlbachtaler-Schützen Niedererlbach",
-   "singlePoints": "19:10",
+   "singlePoints": "18:12",
    "teamPoints": "8:4"
   },
   {
    "rank": 4,
    "team": "Falkenschützen Mauerberg",
-   "singlePoints": "16:13",
+   "singlePoints": "18:12",
    "teamPoints": "8:4"
   },
   {
@@ -5478,32 +5478,32 @@
        "time": "12:30",
        "home": "Erlbachtaler-Schützen Niedererlbach",
        "away": "Falkenschützen Mauerberg",
-       "homeRings": 693,
-       "awayRings": 585,
-       "homePoints": 4,
-       "awayPoints": 0,
+       "homeRings": 1488,
+       "awayRings": 1368,
+       "homePoints": 3,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Prinz, Jolanda",
-          "total": 99,
+          "total": 298,
           "series": [
            99,
-           0,
-           0,
+           99,
+           100,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Stelzl, Elias",
-          "total": 97,
+          "total": 295,
           "series": [
            97,
-           0,
-           0,
+           100,
+           98,
            0
           ],
           "shootOff": null
@@ -5515,10 +5515,10 @@
          "position": 2,
          "home": {
           "name": "Schmied, Manuel",
-          "total": 99,
+          "total": 197,
           "series": [
            99,
-           0,
+           98,
            0,
            0
           ],
@@ -5526,38 +5526,38 @@
          },
          "away": {
           "name": "Schmidtner, Agnes",
-          "total": 99,
+          "total": 198,
           "series": [
            99,
-           0,
+           99,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Körndl, Nicole",
-          "total": 100,
+          "total": 298,
           "series": [
            100,
-           0,
-           0,
+           98,
+           100,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schmidtner, Marie",
-          "total": 99,
+          "total": 295,
           "series": [
            99,
-           0,
-           0,
+           96,
+           100,
            0
           ],
           "shootOff": null
@@ -5569,48 +5569,48 @@
          "position": 4,
          "home": {
           "name": "Hatterer, Stephane",
-          "total": 196,
+          "total": 296,
           "series": [
            98,
            98,
-           0,
+           100,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Baur, Fabian",
-          "total": 193,
+          "total": 388,
           "series": [
            97,
            96,
-           0,
-           0
+           100,
+           95
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Kröner, Linda",
-          "total": 199,
+          "total": 399,
           "series": [
            99,
            100,
-           0,
-           0
+           100,
+           100
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bauer, Antonia",
-          "total": 97,
+          "total": 192,
           "series": [
            97,
-           0,
+           95,
            0,
            0
           ],
@@ -10718,7 +10718,7 @@
        398,
        394,
        393,
-       99,
+       298,
        0,
        0,
        0,
@@ -10738,7 +10738,7 @@
        392,
        395,
        395,
-       99,
+       297,
        0,
        0,
        0,
@@ -10758,7 +10758,7 @@
        394,
        397,
        395,
-       100,
+       298,
        0,
        0,
        0,
@@ -10778,7 +10778,7 @@
        0,
        0,
        0,
-       98,
+       395,
        0,
        0,
        0,
@@ -10798,7 +10798,7 @@
        392,
        396,
        390,
-       99,
+       399,
        0,
        0,
        0,
@@ -10895,7 +10895,7 @@
        394,
        398,
        399,
-       97,
+       295,
        0,
        0,
        0,
@@ -10915,7 +10915,7 @@
        396,
        397,
        393,
-       99,
+       198,
        0,
        0,
        0,
@@ -10935,7 +10935,7 @@
        391,
        390,
        391,
-       195,
+       295,
        0,
        0,
        0,
@@ -10955,7 +10955,7 @@
        389,
        387,
        389,
-       293,
+       388,
        0,
        0,
        0,
@@ -10975,7 +10975,7 @@
        387,
        390,
        381,
-       97,
+       192,
        0,
        0,
        0,
