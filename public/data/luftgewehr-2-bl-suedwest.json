@@ -2852,8 +2852,8 @@
        "time": "14:00",
        "home": "SV Appenhofen 1960 e.V.",
        "away": "KKSV Heitersheim",
-       "homeRings": 872,
-       "awayRings": 1279,
+       "homeRings": 1744,
+       "awayRings": 1772,
        "homePoints": 1,
        "awayPoints": 4,
        "played": true,
@@ -2862,22 +2862,22 @@
          "position": 1,
          "home": {
           "name": "Dörrzapf, Alessa",
-          "total": 97,
+          "total": 290,
           "series": [
            97,
-           0,
-           0,
+           95,
+           98,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schmid, Alina",
-          "total": 198,
+          "total": 297,
           "series": [
            100,
            98,
-           0,
+           99,
            0
           ],
           "shootOff": null
@@ -2889,11 +2889,11 @@
          "position": 2,
          "home": {
           "name": "Linn, Debora",
-          "total": 98,
+          "total": 296,
           "series": [
            98,
-           0,
-           0,
+           99,
+           99,
            0
           ],
           "shootOff": null
@@ -2916,50 +2916,50 @@
          "position": 3,
          "home": {
           "name": "Schiff, Carsten",
-          "total": 195,
+          "total": 391,
           "series": [
            95,
            100,
-           0,
-           0
+           97,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kürner, Korvin",
-          "total": 196,
+          "total": 295,
           "series": [
            98,
            98,
-           0,
+           99,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Hüttner, Tamara",
-          "total": 192,
+          "total": 387,
           "series": [
            94,
            98,
-           0,
-           0
+           97,
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Stach, Lilly Melody",
-          "total": 296,
+          "total": 394,
           "series": [
            99,
            99,
            98,
-           0
+           98
           ],
           "shootOff": null
          },
@@ -2970,28 +2970,28 @@
          "position": 5,
          "home": {
           "name": "Wiedemann, Christian",
-          "total": 290,
+          "total": 380,
           "series": [
            97,
            97,
            96,
-           0
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bibbo, Laura",
-          "total": 195,
+          "total": 392,
           "series": [
            98,
            97,
-           0,
-           0
+           99,
+           98
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         }
        ]
       },
@@ -4401,7 +4401,7 @@
        0,
        398,
        399,
-       198,
+       297,
        0,
        0
       ]
@@ -4449,7 +4449,7 @@
        396,
        392,
        395,
-       196,
+       295,
        0,
        0
       ]
@@ -4465,7 +4465,7 @@
        0,
        392,
        392,
-       296,
+       394,
        0,
        0
       ]
@@ -4481,7 +4481,7 @@
        391,
        0,
        389,
-       195,
+       392,
        0,
        0
       ]
@@ -4626,7 +4626,7 @@
        397,
        393,
        392,
-       97,
+       290,
        0,
        0
       ]
@@ -4642,7 +4642,7 @@
        393,
        389,
        393,
-       98,
+       296,
        0,
        0
       ]
@@ -4674,7 +4674,7 @@
        389,
        387,
        389,
-       195,
+       391,
        0,
        0
       ]
@@ -4690,7 +4690,7 @@
        0,
        390,
        387,
-       192,
+       387,
        0,
        0
       ]
@@ -4754,7 +4754,7 @@
        0,
        0,
        386,
-       290,
+       380,
        0,
        0
       ]
