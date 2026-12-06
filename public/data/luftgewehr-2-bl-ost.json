@@ -22,13 +22,13 @@
   {
    "rank": 3,
    "team": "FV SSZ Suhl",
-   "singlePoints": "13:11",
+   "singlePoints": "14:11",
    "teamPoints": "6:4"
   },
   {
    "rank": 4,
    "team": "Giebichensteiner SGi Halle",
-   "singlePoints": "13:11",
+   "singlePoints": "13:12",
    "teamPoints": "4:6"
   },
   {
@@ -2506,9 +2506,9 @@
        "time": "13:00",
        "home": "FV SSZ Suhl",
        "away": "Giebichensteiner SGi Halle",
-       "homeRings": 869,
-       "awayRings": 1072,
-       "homePoints": 1,
+       "homeRings": 1931,
+       "awayRings": 1947,
+       "homePoints": 2,
        "awayPoints": 3,
        "played": true,
        "pairs": [
@@ -2516,23 +2516,23 @@
          "position": 1,
          "home": {
           "name": "Jäger, Leni Colleen",
-          "total": 195,
+          "total": 391,
           "series": [
            98,
            97,
-           0,
-           0
+           97,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Müller, Lia",
-          "total": 192,
+          "total": 385,
           "series": [
            96,
            96,
-           0,
-           0
+           99,
+           94
           ],
           "shootOff": null
          },
@@ -2543,50 +2543,50 @@
          "position": 2,
          "home": {
           "name": "Flossmann, Maja",
-          "total": 196,
+          "total": 391,
           "series": [
            98,
            98,
-           0,
-           0
+           96,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Heindorf, Leni",
-          "total": 196,
+          "total": 390,
           "series": [
            97,
            99,
-           0,
-           0
+           99,
+           95
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Henninger, Lena",
-          "total": 97,
+          "total": 380,
           "series": [
            97,
-           0,
-           0,
-           0
+           93,
+           93,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Beck, Matthias",
-          "total": 295,
+          "total": 393,
           "series": [
            99,
            97,
            99,
-           0
+           98
           ],
           "shootOff": null
          },
@@ -2597,23 +2597,23 @@
          "position": 4,
          "home": {
           "name": "Denysiuk, Hanna",
-          "total": 187,
+          "total": 383,
           "series": [
            91,
            96,
-           0,
-           0
+           96,
+           100
           ],
           "shootOff": null
          },
          "away": {
           "name": "Wilfert, Florian",
-          "total": 192,
+          "total": 387,
           "series": [
            94,
            98,
-           0,
-           0
+           97,
+           98
           ],
           "shootOff": null
          },
@@ -2624,23 +2624,23 @@
          "position": 5,
          "home": {
           "name": "Fischer, Dennis",
-          "total": 194,
+          "total": 386,
           "series": [
            96,
            98,
-           0,
-           0
+           97,
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schweimler, Lilli",
-          "total": 197,
+          "total": 392,
           "series": [
            98,
            99,
-           0,
-           0
+           96,
+           99
           ],
           "shootOff": null
          },
@@ -4837,7 +4837,7 @@
        390,
        391,
        393,
-       195,
+       391,
        0,
        0
       ]
@@ -4853,7 +4853,7 @@
        0,
        0,
        392,
-       196,
+       391,
        0,
        0
       ]
@@ -4869,7 +4869,7 @@
        389,
        392,
        0,
-       97,
+       380,
        0,
        0
       ]
@@ -4885,7 +4885,7 @@
        382,
        390,
        0,
-       187,
+       383,
        0,
        0
       ]
@@ -4901,7 +4901,7 @@
        388,
        390,
        384,
-       194,
+       386,
        0,
        0
       ]
@@ -5030,7 +5030,7 @@
        391,
        388,
        390,
-       192,
+       385,
        0,
        0
       ]
@@ -5046,7 +5046,7 @@
        392,
        390,
        384,
-       196,
+       390,
        0,
        0
       ]
@@ -5062,7 +5062,7 @@
        0,
        0,
        0,
-       295,
+       393,
        0,
        0
       ]
@@ -5094,7 +5094,7 @@
        389,
        387,
        0,
-       192,
+       387,
        0,
        0
       ]
@@ -5110,7 +5110,7 @@
        384,
        386,
        0,
-       197,
+       392,
        0,
        0
       ]
