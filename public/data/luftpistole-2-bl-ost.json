@@ -10,7 +10,7 @@
   {
    "rank": 1,
    "team": "SG Frankfurt/Oder",
-   "singlePoints": "22:3",
+   "singlePoints": "21:4",
    "teamPoints": "10:0"
   },
   {
@@ -28,26 +28,26 @@
   {
    "rank": 4,
    "team": "SV Schönholzer Heide",
-   "singlePoints": "11:14",
-   "teamPoints": "4:6"
+   "singlePoints": "13:12",
+   "teamPoints": "6:4"
   },
   {
    "rank": 5,
    "team": "PSV Olympia Berlin II",
-   "singlePoints": "11:14",
+   "singlePoints": "12:13",
    "teamPoints": "4:6"
   },
   {
    "rank": 6,
-   "team": "Zehlendorfer SGI",
-   "singlePoints": "10:15",
-   "teamPoints": "4:6"
-  },
-  {
-   "rank": 7,
    "team": "Priv. SG zu Löbau",
    "singlePoints": "8:12",
    "teamPoints": "2:6"
+  },
+  {
+   "rank": 7,
+   "team": "Zehlendorfer SGI",
+   "singlePoints": "8:17",
+   "teamPoints": "2:8"
   },
   {
    "rank": 8,
@@ -2506,38 +2506,38 @@
        "time": "13:00",
        "home": "SV Schönholzer Heide",
        "away": "Zehlendorfer SGI",
-       "homeRings": 1534,
-       "awayRings": 1584,
-       "homePoints": 2,
-       "awayPoints": 3,
+       "homeRings": 1798,
+       "awayRings": 1756,
+       "homePoints": 4,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Nitschke, Marcus",
-          "total": 276,
+          "total": 367,
           "series": [
            89,
            98,
            89,
-           0
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hartmann, Viktor",
-          "total": 279,
+          "total": 365,
           "series": [
            95,
            89,
            95,
-           0
+           86
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 2,
@@ -2597,23 +2597,23 @@
          "position": 4,
          "home": {
           "name": "Weilmünster, Katharina",
-          "total": 272,
+          "total": 363,
           "series": [
            87,
            94,
            91,
-           0
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Heinrici, Albrecht",
-          "total": 261,
+          "total": 347,
           "series": [
            89,
            86,
            86,
-           0
+           86
           ],
           "shootOff": null
          },
@@ -2624,12 +2624,12 @@
          "position": 5,
          "home": {
           "name": "Jäde, Oliver",
-          "total": 264,
+          "total": 346,
           "series": [
            89,
            87,
            88,
-           0
+           82
           ],
           "shootOff": null
          },
@@ -2644,8 +2644,8 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         }
        ]
       },
@@ -2655,9 +2655,9 @@
        "home": "SG Frankfurt/Oder",
        "away": "PSV Olympia Berlin II",
        "homeRings": 1831,
-       "awayRings": 1726,
-       "homePoints": 4,
-       "awayPoints": 1,
+       "awayRings": 1811,
+       "homePoints": 3,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
@@ -2779,21 +2779,21 @@
            87,
            93
           ],
-          "shootOff": null
+          "shootOff": 8
          },
          "away": {
           "name": "Brand, Barbara",
-          "total": 275,
+          "total": 360,
           "series": [
            93,
            92,
            90,
-           0
+           85
           ],
-          "shootOff": null
+          "shootOff": 10
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         }
        ]
       },
@@ -2970,7 +2970,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Zaharanski, Luca",
           "total": 0,
           "series": [
            0,
@@ -2997,7 +2997,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Schäfer, Madlen",
           "total": 0,
           "series": [
            0,
@@ -3024,7 +3024,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Schieweg, Finja",
           "total": 0,
           "series": [
            0,
@@ -3051,7 +3051,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Hoell, Florian",
           "total": 0,
           "series": [
            0,
@@ -3078,7 +3078,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Heidrich, Marc-Philipp",
           "total": 0,
           "series": [
            0,
@@ -4331,7 +4331,7 @@
        376,
        376,
        368,
-       183,
+       368,
        0,
        0
       ]
@@ -4411,7 +4411,7 @@
        0,
        0,
        378,
-       190,
+       377,
        0,
        0
       ]
@@ -4475,7 +4475,7 @@
        0,
        0,
        355,
-       171,
+       354,
        0,
        0
       ]
@@ -4491,7 +4491,7 @@
        0,
        0,
        354,
-       180,
+       360,
        0,
        0
       ]
@@ -4862,7 +4862,7 @@
        359,
        363,
        362,
-       276,
+       367,
        0,
        0
       ]
@@ -4910,7 +4910,7 @@
        355,
        359,
        355,
-       272,
+       363,
        0,
        0
       ]
@@ -5038,7 +5038,7 @@
        0,
        0,
        0,
-       264,
+       346,
        0,
        0
       ]
@@ -5215,7 +5215,7 @@
        354,
        357,
        352,
-       275,
+       360,
        0,
        0
       ]
@@ -5313,167 +5313,6 @@
    }
   },
   {
-   "name": "Zehlendorfer SGI",
-   "setlist": {
-    "updatedAt": "2026-12-01T11:17",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Hartmann, Viktor",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365.67,
-      "results": [
-       364,
-       365,
-       368,
-       367,
-       279,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Heinrici, Joachim",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 357,
-      "results": [
-       349,
-       366,
-       356,
-       354,
-       366,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Poppicht, Henry",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 352.33,
-      "results": [
-       347,
-       352,
-       358,
-       349,
-       341,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Schneider, Valerian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 351.33,
-      "results": [
-       348,
-       356,
-       350,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Heinrici, Albrecht",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 341.67,
-      "results": [
-       338,
-       347,
-       340,
-       355,
-       261,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Heinrici, Sabine",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Hartung, Eliah",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Hartung, Nico",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Hellmuth, Daniela",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       352,
-       337,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A759BCEE-8214-49AA-8A3B-EF032845A495/3040",
-   "club": {
-    "name": "Zehlendorfer Schützengilde von 1893 e.V.",
-    "federation": "Schützenverband Berlin - Brandenburg",
-    "street": "Onkel-Tom-Str. 42",
-    "city": "14169 Berlin",
-    "website": "https://zehlendorfer-schuetzengilde.de",
-    "logo": "logos/DAC0F735-1618-4519-80DC-7F1251CE45E3.webp"
-   }
-  },
-  {
    "name": "Priv. SG zu Löbau",
    "setlist": {
     "updatedAt": "2026-11-15T19:28",
@@ -5498,7 +5337,7 @@
       "rank": 2,
       "name": "Schäfer, Madlen",
       "foreign": null,
-      "status": "E",
+      "status": "F",
       "startAverage": 365,
       "results": [
        365,
@@ -5632,6 +5471,167 @@
     "city": "02708 Löbau",
     "website": "https://www.psgloebau.de",
     "logo": null
+   }
+  },
+  {
+   "name": "Zehlendorfer SGI",
+   "setlist": {
+    "updatedAt": "2026-12-01T11:17",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Hartmann, Viktor",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365.67,
+      "results": [
+       364,
+       365,
+       368,
+       367,
+       365,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Heinrici, Joachim",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357,
+      "results": [
+       349,
+       366,
+       356,
+       354,
+       366,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Poppicht, Henry",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 352.33,
+      "results": [
+       347,
+       352,
+       358,
+       349,
+       341,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Schneider, Valerian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 351.33,
+      "results": [
+       348,
+       356,
+       350,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Heinrici, Albrecht",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 341.67,
+      "results": [
+       338,
+       347,
+       340,
+       355,
+       347,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Heinrici, Sabine",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Hartung, Eliah",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Hartung, Nico",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Hellmuth, Daniela",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       352,
+       337,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A759BCEE-8214-49AA-8A3B-EF032845A495/3040",
+   "club": {
+    "name": "Zehlendorfer Schützengilde von 1893 e.V.",
+    "federation": "Schützenverband Berlin - Brandenburg",
+    "street": "Onkel-Tom-Str. 42",
+    "city": "14169 Berlin",
+    "website": "https://zehlendorfer-schuetzengilde.de",
+    "logo": "logos/DAC0F735-1618-4519-80DC-7F1251CE45E3.webp"
    }
   },
   {

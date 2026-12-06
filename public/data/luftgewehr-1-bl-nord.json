@@ -22,8 +22,8 @@
   {
    "rank": 3,
    "team": "SV Wieckenberg",
-   "singlePoints": "21:9",
-   "teamPoints": "10:2"
+   "singlePoints": "23:12",
+   "teamPoints": "10:4"
   },
   {
    "rank": 4,
@@ -40,8 +40,8 @@
   {
    "rank": 6,
    "team": "SB Freiheit",
-   "singlePoints": "14:16",
-   "teamPoints": "6:6"
+   "singlePoints": "17:18",
+   "teamPoints": "8:6"
   },
   {
    "rank": 7,
@@ -6332,146 +6332,146 @@
        "time": "13:00",
        "home": "SB Freiheit",
        "away": "SV Wieckenberg",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1978,
+       "awayRings": 1971,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Pietruk, Aleksandra",
+          "total": 400,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           100,
+           100
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Welsch, Dennis",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           98,
+           99,
+           100
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Rühling, Luisa",
+          "total": 398,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           99,
+           99,
+           100
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Grabowski, Katrin",
+          "total": 390,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           97,
+           96,
+           99
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Uljee, Dean",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           98,
+           100,
+           100
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Larsen, Henrik",
+          "total": 399,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           100,
+           99
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Faltinat, Moritz",
+          "total": 395,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Zissel, Robin",
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           99,
+           98
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Meinheit, Jana",
+          "total": 388,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           96,
+           97,
+           97
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Mildeberger, Annalena",
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           97,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       }
@@ -10589,7 +10589,7 @@
        398,
        397,
        397,
-       0,
+       396,
        0,
        0,
        0,
@@ -10629,7 +10629,7 @@
        399,
        396,
        397,
-       0,
+       390,
        0,
        0,
        0,
@@ -10649,7 +10649,7 @@
        0,
        0,
        399,
-       0,
+       399,
        0,
        0,
        0,
@@ -10709,7 +10709,7 @@
        394,
        398,
        395,
-       0,
+       393,
        0,
        0,
        0,
@@ -10729,7 +10729,7 @@
        392,
        393,
        0,
-       0,
+       393,
        0,
        0,
        0,
@@ -11323,7 +11323,7 @@
       "rank": 3,
       "name": "Pietruk, Aleksandra",
       "foreign": "A",
-      "status": "E",
+      "status": "F",
       "startAverage": 399,
       "results": [
        0,
@@ -11332,7 +11332,7 @@
        0,
        399,
        400,
-       0,
+       400,
        0,
        0,
        0,
@@ -11392,7 +11392,7 @@
        397,
        395,
        398,
-       0,
+       398,
        0,
        0,
        0,
@@ -11432,7 +11432,7 @@
        397,
        393,
        389,
-       0,
+       397,
        0,
        0,
        0,
@@ -11452,7 +11452,7 @@
        393,
        393,
        393,
-       0,
+       395,
        0,
        0,
        0,
@@ -11492,7 +11492,7 @@
        0,
        0,
        0,
-       0,
+       388,
        0,
        0,
        0,
