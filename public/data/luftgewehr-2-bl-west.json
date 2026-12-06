@@ -3000,8 +3000,8 @@
        "time": "15:45",
        "home": "SGes Heepen",
        "away": "BSV Buer-Bülse II",
-       "homeRings": 1347,
-       "awayRings": 1560,
+       "homeRings": 1925,
+       "awayRings": 1947,
        "homePoints": 3,
        "awayPoints": 2,
        "played": true,
@@ -3010,12 +3010,12 @@
          "position": 1,
          "home": {
           "name": "Voßfänger, Eva-Catharina",
-          "total": 169,
+          "total": 354,
           "series": [
            88,
            81,
-           0,
-           0
+           89,
+           96
           ],
           "shootOff": null
          },
@@ -3037,12 +3037,12 @@
          "position": 2,
          "home": {
           "name": "Jockel, Maximilian",
-          "total": 196,
+          "total": 393,
           "series": [
            99,
            97,
-           0,
-           0
+           100,
+           97
           ],
           "shootOff": null
          },
@@ -3064,23 +3064,23 @@
          "position": 3,
          "home": {
           "name": "Klaiber, Jonas",
-          "total": 297,
+          "total": 395,
           "series": [
            100,
            98,
            99,
-           0
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Röhr, Jennifer",
-          "total": 199,
+          "total": 392,
           "series": [
            99,
            100,
-           0,
-           0
+           98,
+           95
           ],
           "shootOff": null
          },
@@ -3118,23 +3118,23 @@
          "position": 5,
          "home": {
           "name": "Schmidt, Tim",
-          "total": 296,
+          "total": 394,
           "series": [
            100,
            99,
            97,
-           0
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Volkart, Nadine",
-          "total": 197,
+          "total": 391,
           "series": [
            100,
-           0,
+           96,
            97,
-           0
+           98
           ],
           "shootOff": null
          },
@@ -4401,7 +4401,7 @@
        396,
        396,
        394,
-       0,
+       392,
        0,
        0
       ]
@@ -4417,7 +4417,7 @@
        397,
        392,
        395,
-       0,
+       395,
        0,
        0
       ]
@@ -4433,7 +4433,7 @@
        393,
        394,
        395,
-       0,
+       396,
        0,
        0
       ]
@@ -4449,7 +4449,7 @@
        394,
        398,
        395,
-       0,
+       394,
        0,
        0
       ]
@@ -4465,7 +4465,7 @@
        391,
        393,
        393,
-       0,
+       392,
        0,
        0
       ]
@@ -5358,7 +5358,7 @@
        0,
        391,
        394,
-       199,
+       392,
        0,
        0
       ]
@@ -5415,14 +5415,14 @@
       "rank": 11,
       "name": "Volkart, Nadine",
       "foreign": null,
-      "status": "E",
+      "status": "F",
       "startAverage": 380,
       "results": [
        0,
        382,
        378,
        0,
-       197,
+       391,
        0,
        0
       ]
@@ -5664,7 +5664,7 @@
        0,
        391,
        387,
-       169,
+       354,
        0,
        0
       ]
@@ -5680,7 +5680,7 @@
        390,
        390,
        388,
-       196,
+       393,
        0,
        0
       ]
@@ -5696,7 +5696,7 @@
        0,
        391,
        389,
-       297,
+       395,
        0,
        0
       ]
@@ -5712,7 +5712,7 @@
        394,
        383,
        391,
-       296,
+       394,
        0,
        0
       ]
