@@ -10,8 +10,8 @@
   {
    "rank": 1,
    "team": "SV Bramstedt",
-   "singlePoints": "18:2",
-   "teamPoints": "8:0"
+   "singlePoints": "23:2",
+   "teamPoints": "10:0"
   },
   {
    "rank": 2,
@@ -46,8 +46,8 @@
   {
    "rank": 7,
    "team": "Tell Wechloy",
-   "singlePoints": "7:13",
-   "teamPoints": "2:6"
+   "singlePoints": "7:18",
+   "teamPoints": "2:8"
   },
   {
    "rank": 8,
@@ -2546,145 +2546,145 @@
        "time": "10:00",
        "home": "SV Bramstedt",
        "away": "Tell Wechloy",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
+       "homeRings": 1964,
+       "awayRings": 1926,
+       "homePoints": 5,
        "awayPoints": 0,
-       "played": false,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Strüwing, Melia",
+          "total": 394,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           99,
+           98,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Näther, Ann-Katrin",
+          "total": 391,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           99,
+           97,
+           98
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Hartmann, Carmen",
+          "total": 389,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           97,
+           95,
+           97
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Andersen, Jonas",
+          "total": 386,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           96,
+           96,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Kölling, Finja",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           98,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Sperveslage, Anneke",
+          "total": 387,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           97,
+           96,
+           96
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Rothe, Vanessa",
+          "total": 392,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           99,
+           98,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Heuft, Ayleen",
+          "total": 386,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           96,
+           95,
+           98
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Cramer, Lena",
+          "total": 392,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           98,
+           98,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Riedemann, Nadine",
+          "total": 376,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           92,
+           94,
+           94
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -4391,7 +4391,7 @@
        398,
        399,
        396,
-       0,
+       394,
        0,
        0
       ]
@@ -4423,7 +4423,7 @@
        397,
        0,
        0,
-       0,
+       389,
        0,
        0
       ]
@@ -4439,7 +4439,7 @@
        0,
        395,
        396,
-       0,
+       397,
        0,
        0
       ]
@@ -4455,7 +4455,7 @@
        392,
        392,
        395,
-       0,
+       392,
        0,
        0
       ]
@@ -4471,7 +4471,7 @@
        0,
        0,
        0,
-       0,
+       392,
        0,
        0
       ]
@@ -5437,7 +5437,7 @@
        391,
        385,
        386,
-       0,
+       391,
        0,
        0
       ]
@@ -5453,7 +5453,7 @@
        387,
        387,
        385,
-       0,
+       386,
        0,
        0
       ]
@@ -5469,7 +5469,7 @@
        385,
        386,
        0,
-       0,
+       387,
        0,
        0
       ]
@@ -5485,7 +5485,7 @@
        387,
        386,
        382,
-       0,
+       386,
        0,
        0
       ]
@@ -5501,7 +5501,7 @@
        0,
        0,
        0,
-       0,
+       376,
        0,
        0
       ]
