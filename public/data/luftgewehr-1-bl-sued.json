@@ -6332,8 +6332,8 @@
        "time": "13:00",
        "home": "SV Pfeil Vöhringen",
        "away": "SG Endorf",
-       "homeRings": 698,
-       "awayRings": 295,
+       "homeRings": 1692,
+       "awayRings": 1177,
        "homePoints": 5,
        "awayPoints": 0,
        "played": true,
@@ -6342,22 +6342,22 @@
          "position": 1,
          "home": {
           "name": "Dallinger, Maximilian",
-          "total": 100,
+          "total": 300,
           "series": [
            100,
-           0,
-           0,
+           100,
+           100,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Westner, Regina",
-          "total": 96,
+          "total": 292,
           "series": [
            96,
-           0,
-           0,
+           97,
+           99,
            0
           ],
           "shootOff": null
@@ -6369,21 +6369,21 @@
          "position": 2,
          "home": {
           "name": "Denes, Eszter",
-          "total": 199,
+          "total": 398,
           "series": [
            99,
            100,
-           0,
-           0
+           99,
+           100
           ],
           "shootOff": null
          },
          "away": {
           "name": "Einwaller, Dominic",
-          "total": 99,
+          "total": 199,
           "series": [
            99,
-           0,
+           100,
            0,
            0
           ],
@@ -6396,22 +6396,22 @@
          "position": 3,
          "home": {
           "name": "Kraus, Amelie",
-          "total": 199,
+          "total": 396,
           "series": [
            99,
            100,
-           0,
-           0
+           98,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Fischer, Florian",
-          "total": 100,
+          "total": 299,
           "series": [
            100,
-           0,
-           0,
+           100,
+           99,
            0
           ],
           "shootOff": null
@@ -6423,21 +6423,21 @@
          "position": 4,
          "home": {
           "name": "Back, Antonia",
-          "total": 100,
+          "total": 298,
           "series": [
            100,
-           0,
-           0,
+           98,
+           100,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Fischer, Felix",
-          "total": 0,
+          "total": 196,
           "series": [
-           0,
-           0,
+           98,
+           98,
            0,
            0
           ],
@@ -6450,21 +6450,21 @@
          "position": 5,
          "home": {
           "name": "Koenders, David",
-          "total": 100,
+          "total": 300,
           "series": [
            100,
-           0,
-           0,
+           100,
+           100,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Beyer, Jan Alexander",
-          "total": 0,
+          "total": 191,
           "series": [
-           0,
-           0,
+           96,
+           95,
            0,
            0
           ],
@@ -11854,7 +11854,7 @@
        0,
        399,
        399,
-       100,
+       300,
        0,
        0,
        0,
@@ -11894,7 +11894,7 @@
        0,
        0,
        397,
-       99,
+       398,
        0,
        0,
        0,
@@ -11914,7 +11914,7 @@
        0,
        0,
        399,
-       99,
+       396,
        0,
        0,
        0,
@@ -11934,7 +11934,7 @@
        0,
        0,
        0,
-       100,
+       298,
        0,
        0,
        0,
@@ -11974,7 +11974,7 @@
        0,
        0,
        397,
-       100,
+       200,
        0,
        0,
        0,
@@ -12545,7 +12545,7 @@
        394,
        396,
        392,
-       96,
+       292,
        0,
        0,
        0,
@@ -12565,7 +12565,7 @@
        394,
        0,
        397,
-       99,
+       199,
        0,
        0,
        0,
@@ -12605,7 +12605,7 @@
        0,
        394,
        394,
-       100,
+       299,
        0,
        0,
        0,
@@ -12625,7 +12625,7 @@
        391,
        0,
        393,
-       0,
+       196,
        0,
        0,
        0,
@@ -12645,7 +12645,7 @@
        0,
        0,
        383,
-       0,
+       191,
        0,
        0,
        0,

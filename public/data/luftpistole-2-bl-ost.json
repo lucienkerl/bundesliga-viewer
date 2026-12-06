@@ -10,8 +10,8 @@
   {
    "rank": 1,
    "team": "SG Frankfurt/Oder",
-   "singlePoints": "18:2",
-   "teamPoints": "8:0"
+   "singlePoints": "21:4",
+   "teamPoints": "10:0"
   },
   {
    "rank": 2,
@@ -27,15 +27,15 @@
   },
   {
    "rank": 4,
-   "team": "PSV Olympia Berlin II",
-   "singlePoints": "10:10",
-   "teamPoints": "4:4"
+   "team": "SV Schönholzer Heide",
+   "singlePoints": "14:11",
+   "teamPoints": "6:4"
   },
   {
    "rank": 5,
-   "team": "SV Schönholzer Heide",
-   "singlePoints": "9:11",
-   "teamPoints": "4:4"
+   "team": "PSV Olympia Berlin II",
+   "singlePoints": "12:13",
+   "teamPoints": "4:6"
   },
   {
    "rank": 6,
@@ -46,8 +46,8 @@
   {
    "rank": 7,
    "team": "Zehlendorfer SGI",
-   "singlePoints": "7:13",
-   "teamPoints": "2:6"
+   "singlePoints": "7:18",
+   "teamPoints": "2:8"
   },
   {
    "rank": 8,
@@ -2506,20 +2506,20 @@
        "time": "13:00",
        "home": "SV Schönholzer Heide",
        "away": "Zehlendorfer SGI",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
+       "homeRings": 903,
+       "awayRings": 795,
+       "homePoints": 5,
        "awayPoints": 0,
-       "played": false,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Nitschke, Marcus",
-          "total": 0,
+          "total": 187,
           "series": [
-           0,
-           0,
+           89,
+           98,
            0,
            0
           ],
@@ -2527,26 +2527,26 @@
          },
          "away": {
           "name": "Hartmann, Viktor",
-          "total": 0,
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Grimm, Dominik",
-          "total": 0,
+          "total": 183,
           "series": [
-           0,
-           0,
+           91,
+           92,
            0,
            0
           ],
@@ -2554,26 +2554,26 @@
          },
          "away": {
           "name": "Heinrici, Joachim",
-          "total": 0,
+          "total": 182,
           "series": [
-           0,
-           0,
+           91,
+           91,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Litvinov, Leon",
-          "total": 0,
+          "total": 176,
           "series": [
-           0,
-           0,
+           86,
+           90,
            0,
            0
           ],
@@ -2581,26 +2581,26 @@
          },
          "away": {
           "name": "Poppicht, Henry",
-          "total": 0,
+          "total": 168,
           "series": [
-           0,
-           0,
+           88,
+           80,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Weilmünster, Katharina",
-          "total": 0,
+          "total": 181,
           "series": [
-           0,
-           0,
+           87,
+           94,
            0,
            0
           ],
@@ -2608,26 +2608,26 @@
          },
          "away": {
           "name": "Heinrici, Albrecht",
-          "total": 0,
+          "total": 175,
           "series": [
-           0,
-           0,
+           89,
+           86,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Jäde, Oliver",
-          "total": 0,
+          "total": 176,
           "series": [
-           0,
-           0,
+           89,
+           87,
            0,
            0
           ],
@@ -2635,16 +2635,16 @@
          },
          "away": {
           "name": "Hellmuth, Daniela",
-          "total": 0,
+          "total": 175,
           "series": [
-           0,
-           0,
+           86,
+           89,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -2654,20 +2654,20 @@
        "time": "13:00",
        "home": "SG Frankfurt/Oder",
        "away": "PSV Olympia Berlin II",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1096,
+       "awayRings": 1001,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Schulz, Cecilio",
+          "total": 183,
           "series": [
-           0,
-           0,
+           94,
+           89,
            0,
            0
           ],
@@ -2675,53 +2675,53 @@
          },
          "away": {
           "name": "Müller, Doreen",
-          "total": 0,
+          "total": 182,
           "series": [
-           0,
-           0,
+           91,
+           91,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Putzke, Lenny",
+          "total": 372,
           "series": [
-           0,
-           0,
-           0,
-           0
+           91,
+           95,
+           95,
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Flemming, Alexander",
-          "total": 0,
+          "total": 268,
           "series": [
-           0,
-           0,
-           0,
+           89,
+           88,
+           91,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Thiel, Andrew",
+          "total": 190,
           "series": [
-           0,
-           0,
+           95,
+           95,
            0,
            0
           ],
@@ -2729,26 +2729,26 @@
          },
          "away": {
           "name": "Avramenko, Irina",
-          "total": 0,
+          "total": 186,
           "series": [
-           0,
-           0,
+           94,
+           92,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Bömer, Louisa",
+          "total": 171,
           "series": [
-           0,
-           0,
+           86,
+           85,
            0,
            0
           ],
@@ -2756,26 +2756,26 @@
          },
          "away": {
           "name": "Avramenko, Alexander",
-          "total": 0,
+          "total": 180,
           "series": [
-           0,
-           0,
+           87,
+           93,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Warsow, Maya Elisabeth",
+          "total": 180,
           "series": [
-           0,
-           0,
+           89,
+           91,
            0,
            0
           ],
@@ -2783,17 +2783,17 @@
          },
          "away": {
           "name": "Brand, Barbara",
-          "total": 0,
+          "total": 185,
           "series": [
-           0,
-           0,
+           93,
+           92,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -2811,7 +2811,7 @@
         {
          "position": 1,
          "home": {
-          "name": null,
+          "name": "Birr, Stefan",
           "total": 0,
           "series": [
            0,
@@ -2838,7 +2838,7 @@
         {
          "position": 2,
          "home": {
-          "name": null,
+          "name": "Geppert, Wolfgang",
           "total": 0,
           "series": [
            0,
@@ -2865,7 +2865,7 @@
         {
          "position": 3,
          "home": {
-          "name": null,
+          "name": "Böhm, Robert",
           "total": 0,
           "series": [
            0,
@@ -2892,7 +2892,7 @@
         {
          "position": 4,
          "home": {
-          "name": null,
+          "name": "Baier, Peggy",
           "total": 0,
           "series": [
            0,
@@ -2919,7 +2919,7 @@
         {
          "position": 5,
          "home": {
-          "name": null,
+          "name": "Stillfried, Michael",
           "total": 0,
           "series": [
            0,
@@ -2959,7 +2959,7 @@
         {
          "position": 1,
          "home": {
-          "name": null,
+          "name": "Herbst, Marvin",
           "total": 0,
           "series": [
            0,
@@ -2986,7 +2986,7 @@
         {
          "position": 2,
          "home": {
-          "name": null,
+          "name": "Schmidt, Christian",
           "total": 0,
           "series": [
            0,
@@ -3013,7 +3013,7 @@
         {
          "position": 3,
          "home": {
-          "name": null,
+          "name": "Bohndorf, Torsten",
           "total": 0,
           "series": [
            0,
@@ -3040,7 +3040,7 @@
         {
          "position": 4,
          "home": {
-          "name": null,
+          "name": "Sturm, Christian",
           "total": 0,
           "series": [
            0,
@@ -3067,7 +3067,7 @@
         {
          "position": 5,
          "home": {
-          "name": null,
+          "name": "Bohndorf, Lea",
           "total": 0,
           "series": [
            0,
@@ -4331,7 +4331,7 @@
        376,
        376,
        368,
-       0,
+       183,
        0,
        0
       ]
@@ -4363,7 +4363,7 @@
        377,
        379,
        376,
-       0,
+       372,
        0,
        0
       ]
@@ -4411,7 +4411,7 @@
        0,
        0,
        378,
-       0,
+       190,
        0,
        0
       ]
@@ -4475,7 +4475,7 @@
        0,
        0,
        355,
-       0,
+       171,
        0,
        0
       ]
@@ -4491,7 +4491,7 @@
        0,
        0,
        354,
-       0,
+       180,
        0,
        0
       ]
@@ -4847,263 +4847,6 @@
    }
   },
   {
-   "name": "PSV Olympia Berlin II",
-   "setlist": {
-    "updatedAt": "2026-11-15T19:28",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Müller, Doreen",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 370.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Dworzak, Torsten",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 369.67,
-      "results": [
-       379,
-       370,
-       360,
-       367,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Wagner, Adrian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 366.86,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Flemming, Alexander",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 364.5,
-      "results": [
-       0,
-       368,
-       361,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Fijalkowski, Marc Leon",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 363.86,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Soldatova, Evgenia",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 363.67,
-      "results": [
-       364,
-       362,
-       365,
-       356,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Avramenko, Irina",
-      "foreign": "AS",
-      "status": "S",
-      "startAverage": 360,
-      "results": [
-       360,
-       0,
-       0,
-       360,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Avramenko, Alexander",
-      "foreign": "AS",
-      "status": "S",
-      "startAverage": 358.33,
-      "results": [
-       352,
-       361,
-       362,
-       349,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Ketzlin, Mario",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 357,
-      "results": [
-       357,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Brand, Barbara",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 355.5,
-      "results": [
-       0,
-       354,
-       357,
-       352,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Wischnewsky, Michael",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 316,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Mohamed, Raef",
-      "foreign": "AS",
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 13,
-      "name": "Pflug, Eric",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 14,
-      "name": "Soldatova, Evgenia",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 15,
-      "name": "Potteck, Uwe",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/67BFC240-14CB-4184-8ADC-BA900379AF1A/3040",
-   "club": {
-    "name": "Polizeisportverein Olympia Berlin e.V.",
-    "federation": "Schützenverband Berlin - Brandenburg",
-    "street": "Kirschweg 23",
-    "city": "12524 Berlin",
-    "website": "https://psv-olympia.de",
-    "logo": "logos/0A670FCB-01B2-43C4-AE1E-1DA999028F7B.webp"
-   }
-  },
-  {
    "name": "SV Schönholzer Heide",
    "setlist": {
     "updatedAt": "2026-11-15T19:28",
@@ -5119,7 +4862,7 @@
        359,
        363,
        362,
-       0,
+       187,
        0,
        0
       ]
@@ -5135,7 +4878,7 @@
        362,
        358,
        366,
-       0,
+       183,
        0,
        0
       ]
@@ -5151,7 +4894,7 @@
        0,
        360,
        0,
-       0,
+       176,
        0,
        0
       ]
@@ -5167,7 +4910,7 @@
        355,
        359,
        355,
-       0,
+       181,
        0,
        0
       ]
@@ -5295,7 +5038,7 @@
        0,
        0,
        0,
-       0,
+       176,
        0,
        0
       ]
@@ -5310,6 +5053,263 @@
     "city": "13156 Berlin",
     "website": "https://www.svsh.org",
     "logo": "logos/D2B68C4C-A1F9-47BB-BAAB-D9902F2A8855.webp"
+   }
+  },
+  {
+   "name": "PSV Olympia Berlin II",
+   "setlist": {
+    "updatedAt": "2026-11-15T19:28",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Müller, Doreen",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 370.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       182,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Dworzak, Torsten",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 369.67,
+      "results": [
+       379,
+       370,
+       360,
+       367,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Wagner, Adrian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 366.86,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Flemming, Alexander",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 364.5,
+      "results": [
+       0,
+       368,
+       361,
+       0,
+       268,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Fijalkowski, Marc Leon",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 363.86,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Soldatova, Evgenia",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 363.67,
+      "results": [
+       364,
+       362,
+       365,
+       356,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Avramenko, Irina",
+      "foreign": "AS",
+      "status": "S",
+      "startAverage": 360,
+      "results": [
+       360,
+       0,
+       0,
+       360,
+       186,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Avramenko, Alexander",
+      "foreign": "AS",
+      "status": "S",
+      "startAverage": 358.33,
+      "results": [
+       352,
+       361,
+       362,
+       349,
+       180,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Ketzlin, Mario",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357,
+      "results": [
+       357,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Brand, Barbara",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 355.5,
+      "results": [
+       0,
+       354,
+       357,
+       352,
+       185,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Wischnewsky, Michael",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 316,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Mohamed, Raef",
+      "foreign": "AS",
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 13,
+      "name": "Pflug, Eric",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 14,
+      "name": "Soldatova, Evgenia",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 15,
+      "name": "Potteck, Uwe",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/67BFC240-14CB-4184-8ADC-BA900379AF1A/3040",
+   "club": {
+    "name": "Polizeisportverein Olympia Berlin e.V.",
+    "federation": "Schützenverband Berlin - Brandenburg",
+    "street": "Kirschweg 23",
+    "city": "12524 Berlin",
+    "website": "https://psv-olympia.de",
+    "logo": "logos/0A670FCB-01B2-43C4-AE1E-1DA999028F7B.webp"
    }
   },
   {
@@ -5489,7 +5489,7 @@
        365,
        368,
        367,
-       0,
+       95,
        0,
        0
       ]
@@ -5505,7 +5505,7 @@
        366,
        356,
        354,
-       0,
+       182,
        0,
        0
       ]
@@ -5521,7 +5521,7 @@
        352,
        358,
        349,
-       0,
+       168,
        0,
        0
       ]
@@ -5553,7 +5553,7 @@
        347,
        340,
        355,
-       0,
+       175,
        0,
        0
       ]
@@ -5617,7 +5617,7 @@
        0,
        0,
        352,
-       0,
+       175,
        0,
        0
       ]
