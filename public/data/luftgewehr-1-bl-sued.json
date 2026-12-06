@@ -10,7 +10,7 @@
   {
    "rank": 1,
    "team": "SSV Kronau",
-   "singlePoints": "28:5",
+   "singlePoints": "29:6",
    "teamPoints": "14:0"
   },
   {
@@ -40,7 +40,7 @@
   {
    "rank": 6,
    "team": "SV Fenken",
-   "singlePoints": "19:14",
+   "singlePoints": "20:15",
    "teamPoints": "6:8"
   },
   {
@@ -6036,20 +6036,20 @@
        "time": "10:00",
        "home": "SV Fenken",
        "away": "SSV Kronau",
-       "homeRings": 396,
-       "awayRings": 499,
-       "homePoints": 1,
-       "awayPoints": 2,
+       "homeRings": 1486,
+       "awayRings": 1495,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Friedmann, Nils",
-          "total": 0,
+          "total": 198,
           "series": [
-           0,
-           0,
+           98,
+           100,
            0,
            0
           ],
@@ -6057,11 +6057,11 @@
          },
          "away": {
           "name": "Weindorf, Larissa",
-          "total": 100,
+          "total": 300,
           "series": [
            100,
-           0,
-           0,
+           100,
+           100,
            0
           ],
           "shootOff": null
@@ -6073,76 +6073,76 @@
          "position": 2,
          "home": {
           "name": "Leppa, Aleksi",
-          "total": 100,
+          "total": 299,
           "series": [
            100,
-           0,
-           0,
+           100,
+           99,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Lotter, Annabelle",
-          "total": 100,
+          "total": 399,
           "series": [
            100,
-           0,
-           0,
-           0
+           99,
+           100,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Sauter, Sophie",
-          "total": 100,
+          "total": 297,
           "series": [
            100,
-           0,
-           0,
+           97,
+           100,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Stark, Nele",
-          "total": 100,
+          "total": 200,
           "series": [
            100,
-           0,
+           100,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Abt, Markus",
-          "total": 100,
+          "total": 397,
           "series": [
            100,
-           0,
-           0,
-           0
+           99,
+           99,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Braun, Max",
-          "total": 99,
+          "total": 296,
           "series": [
            99,
-           0,
-           0,
+           98,
+           99,
            0
           ],
           "shootOff": null
@@ -6154,22 +6154,22 @@
          "position": 5,
          "home": {
           "name": "Wehren, Hannah",
-          "total": 96,
+          "total": 295,
           "series": [
            96,
-           0,
-           0,
+           100,
+           99,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Fix, Colin",
-          "total": 100,
+          "total": 300,
           "series": [
            100,
-           0,
-           0,
+           100,
+           100,
            0
           ],
           "shootOff": null
@@ -10175,7 +10175,7 @@
        0,
        397,
        399,
-       100,
+       300,
        0,
        0,
        0,
@@ -10195,7 +10195,7 @@
        398,
        399,
        397,
-       100,
+       399,
        0,
        0,
        0,
@@ -10215,7 +10215,7 @@
        397,
        398,
        400,
-       100,
+       200,
        0,
        0,
        0,
@@ -10255,7 +10255,7 @@
        397,
        396,
        0,
-       99,
+       296,
        0,
        0,
        0,
@@ -10295,7 +10295,7 @@
        396,
        395,
        399,
-       100,
+       300,
        0,
        0,
        0,
@@ -11320,7 +11320,7 @@
        0,
        398,
        399,
-       0,
+       198,
        0,
        0,
        0,
@@ -11340,7 +11340,7 @@
        0,
        0,
        396,
-       100,
+       299,
        0,
        0,
        0,
@@ -11360,7 +11360,7 @@
        395,
        396,
        397,
-       100,
+       297,
        0,
        0,
        0,
@@ -11400,7 +11400,7 @@
        392,
        392,
        396,
-       100,
+       397,
        0,
        0,
        0,
@@ -11420,7 +11420,7 @@
        391,
        391,
        0,
-       96,
+       295,
        0,
        0,
        0,
