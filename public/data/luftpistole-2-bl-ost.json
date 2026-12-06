@@ -39,21 +39,21 @@
   },
   {
    "rank": 6,
-   "team": "Gröninger Schützenverein",
-   "singlePoints": "10:15",
-   "teamPoints": "2:8"
+   "team": "Priv. SG zu Löbau",
+   "singlePoints": "11:14",
+   "teamPoints": "4:6"
   },
   {
    "rank": 7,
-   "team": "Priv. SG zu Löbau",
-   "singlePoints": "9:16",
+   "team": "Zehlendorfer SGI",
+   "singlePoints": "8:17",
    "teamPoints": "2:8"
   },
   {
    "rank": 8,
-   "team": "Zehlendorfer SGI",
+   "team": "Gröninger Schützenverein",
    "singlePoints": "8:17",
-   "teamPoints": "2:8"
+   "teamPoints": "0:10"
   }
  ],
  "matchDays": [
@@ -2802,8 +2802,8 @@
        "time": "14:30",
        "home": "Schützengilde zu Potsdam 1465",
        "away": "Schützenverein \"Greif\" Blumenthal",
-       "homeRings": 904,
-       "awayRings": 902,
+       "homeRings": 1540,
+       "awayRings": 1621,
        "homePoints": 3,
        "awayPoints": 2,
        "played": true,
@@ -2812,23 +2812,23 @@
          "position": 1,
          "home": {
           "name": "Birr, Stefan",
-          "total": 184,
+          "total": 369,
           "series": [
            90,
            94,
-           0,
-           0
+           92,
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kutzeck, Katja",
-          "total": 183,
+          "total": 360,
           "series": [
            92,
            91,
-           0,
-           0
+           87,
+           90
           ],
           "shootOff": null
          },
@@ -2839,22 +2839,22 @@
          "position": 2,
          "home": {
           "name": "Geppert, Wolfgang",
-          "total": 187,
+          "total": 279,
           "series": [
            94,
            93,
-           0,
+           92,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Grabe, Jördis",
-          "total": 176,
+          "total": 265,
           "series": [
            86,
            90,
-           0,
+           89,
            0
           ],
           "shootOff": null
@@ -2866,23 +2866,23 @@
          "position": 3,
          "home": {
           "name": "Böhm, Robert",
-          "total": 178,
+          "total": 360,
           "series": [
            89,
            89,
-           0,
-           0
+           91,
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schlünz, Finja",
-          "total": 183,
+          "total": 371,
           "series": [
            89,
            94,
-           0,
-           0
+           93,
+           95
           ],
           "shootOff": null
          },
@@ -2893,22 +2893,22 @@
          "position": 4,
          "home": {
           "name": "Baier, Peggy",
-          "total": 181,
+          "total": 271,
           "series": [
            89,
            92,
-           0,
+           90,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Grams, Thomas",
-          "total": 180,
+          "total": 266,
           "series": [
            90,
            90,
-           0,
+           86,
            0
           ],
           "shootOff": null
@@ -2920,23 +2920,23 @@
          "position": 5,
          "home": {
           "name": "Stillfried, Michael",
-          "total": 174,
+          "total": 261,
           "series": [
            84,
            90,
-           0,
-           0
+           86,
+           1
           ],
           "shootOff": null
          },
          "away": {
           "name": "Wiese, Mathias",
-          "total": 180,
+          "total": 359,
           "series": [
            88,
            92,
-           0,
-           0
+           93,
+           86
           ],
           "shootOff": null
          },
@@ -2950,32 +2950,32 @@
        "time": "14:30",
        "home": "Gröninger Schützenverein",
        "away": "Priv. SG zu Löbau",
-       "homeRings": 914,
-       "awayRings": 904,
-       "homePoints": 4,
-       "awayPoints": 1,
+       "homeRings": 1628,
+       "awayRings": 1706,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Herbst, Marvin",
-          "total": 186,
+          "total": 281,
           "series": [
            93,
            93,
-           0,
+           95,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Zaharanski, Luca",
-          "total": 181,
+          "total": 274,
           "series": [
            91,
            90,
-           0,
+           93,
            0
           ],
           "shootOff": null
@@ -2987,23 +2987,23 @@
          "position": 2,
          "home": {
           "name": "Schmidt, Christian",
-          "total": 178,
+          "total": 360,
           "series": [
            93,
            85,
-           0,
-           0
+           90,
+           92
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schäfer, Madlen",
-          "total": 185,
+          "total": 367,
           "series": [
            94,
            91,
-           0,
-           0
+           95,
+           87
           ],
           "shootOff": null
          },
@@ -3014,77 +3014,77 @@
          "position": 3,
          "home": {
           "name": "Bohndorf, Torsten",
-          "total": 183,
+          "total": 269,
           "series": [
            93,
            90,
-           0,
+           86,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schieweg, Finja",
-          "total": 182,
+          "total": 361,
           "series": [
            92,
            90,
-           0,
-           0
+           89,
+           90
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Sturm, Christian",
-          "total": 184,
+          "total": 355,
           "series": [
            90,
            94,
-           0,
-           0
+           88,
+           83
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hoell, Florian",
-          "total": 181,
+          "total": 359,
           "series": [
            88,
            93,
-           0,
-           0
+           91,
+           87
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Bohndorf, Lea",
-          "total": 183,
+          "total": 363,
           "series": [
            94,
            89,
-           0,
-           0
+           90,
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Heidrich, Marc-Philipp",
-          "total": 175,
+          "total": 345,
           "series": [
            87,
            88,
-           0,
-           0
+           82,
+           88
           ],
           "shootOff": null
          },
@@ -4540,7 +4540,7 @@
        376,
        372,
        375,
-       184,
+       369,
        0,
        0
       ]
@@ -4556,7 +4556,7 @@
        369,
        367,
        366,
-       187,
+       279,
        0,
        0
       ]
@@ -4572,7 +4572,7 @@
        359,
        363,
        351,
-       178,
+       360,
        0,
        0
       ]
@@ -4604,7 +4604,7 @@
        0,
        0,
        367,
-       181,
+       271,
        0,
        0
       ]
@@ -4620,7 +4620,7 @@
        0,
        0,
        0,
-       174,
+       261,
        0,
        0
       ]
@@ -4733,7 +4733,7 @@
        0,
        0,
        351,
-       183,
+       360,
        0,
        0
       ]
@@ -4749,7 +4749,7 @@
        360,
        367,
        360,
-       176,
+       265,
        0,
        0
       ]
@@ -4765,7 +4765,7 @@
        364,
        362,
        368,
-       183,
+       371,
        0,
        0
       ]
@@ -4797,7 +4797,7 @@
        367,
        355,
        357,
-       180,
+       266,
        0,
        0
       ]
@@ -4813,7 +4813,7 @@
        349,
        349,
        0,
-       180,
+       359,
        0,
        0
       ]
@@ -5313,167 +5313,6 @@
    }
   },
   {
-   "name": "Gröninger Schützenverein",
-   "setlist": {
-    "updatedAt": "2026-11-15T19:28",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Herbst, Marvin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 367.67,
-      "results": [
-       363,
-       366,
-       374,
-       371,
-       186,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Schmidt, Christian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 357.67,
-      "results": [
-       364,
-       353,
-       356,
-       368,
-       178,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Bohndorf, Torsten",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 349,
-      "results": [
-       354,
-       0,
-       344,
-       0,
-       183,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Sturm, Christian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 347.33,
-      "results": [
-       341,
-       353,
-       348,
-       348,
-       184,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Bohndorf, Lea",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 345.5,
-      "results": [
-       336,
-       355,
-       0,
-       350,
-       183,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Kinzel, Peter",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 333,
-      "results": [
-       0,
-       341,
-       325,
-       339,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Stienen, Jeanette",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Heine, Tobias",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Osterburg, Jenny",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/461D5609-7DF5-48DF-9904-E317BC30725A/3040",
-   "club": {
-    "name": "Gröninger Schützenverein e.V.",
-    "federation": "Landesschützenverband Sachsen-Anhalt",
-    "street": "Halberstädter Str.",
-    "city": "39397 Gröningen/Bode",
-    "website": "https://g-sv.de/",
-    "logo": "logos/08F0C6A8-1CD7-4C6D-A0BF-B5E19FA0C6DA.webp"
-   }
-  },
-  {
    "name": "Priv. SG zu Löbau",
    "setlist": {
     "updatedAt": "2026-11-15T19:28",
@@ -5489,7 +5328,7 @@
        369,
        373,
        362,
-       181,
+       274,
        0,
        0
       ]
@@ -5505,7 +5344,7 @@
        0,
        0,
        359,
-       185,
+       367,
        0,
        0
       ]
@@ -5537,7 +5376,7 @@
        357,
        358,
        357,
-       182,
+       361,
        0,
        0
       ]
@@ -5585,7 +5424,7 @@
        0,
        351,
        0,
-       181,
+       359,
        0,
        0
       ]
@@ -5601,7 +5440,7 @@
        350,
        0,
        344,
-       175,
+       345,
        0,
        0
       ]
@@ -5793,6 +5632,167 @@
     "city": "14169 Berlin",
     "website": "https://zehlendorfer-schuetzengilde.de",
     "logo": "logos/DAC0F735-1618-4519-80DC-7F1251CE45E3.webp"
+   }
+  },
+  {
+   "name": "Gröninger Schützenverein",
+   "setlist": {
+    "updatedAt": "2026-11-15T19:28",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Herbst, Marvin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 367.67,
+      "results": [
+       363,
+       366,
+       374,
+       371,
+       281,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Schmidt, Christian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357.67,
+      "results": [
+       364,
+       353,
+       356,
+       368,
+       360,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Bohndorf, Torsten",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 349,
+      "results": [
+       354,
+       0,
+       344,
+       0,
+       269,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Sturm, Christian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 347.33,
+      "results": [
+       341,
+       353,
+       348,
+       348,
+       355,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Bohndorf, Lea",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 345.5,
+      "results": [
+       336,
+       355,
+       0,
+       350,
+       363,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Kinzel, Peter",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 333,
+      "results": [
+       0,
+       341,
+       325,
+       339,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Stienen, Jeanette",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Heine, Tobias",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Osterburg, Jenny",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/461D5609-7DF5-48DF-9904-E317BC30725A/3040",
+   "club": {
+    "name": "Gröninger Schützenverein e.V.",
+    "federation": "Landesschützenverband Sachsen-Anhalt",
+    "street": "Halberstädter Str.",
+    "city": "39397 Gröningen/Bode",
+    "website": "https://g-sv.de/",
+    "logo": "logos/08F0C6A8-1CD7-4C6D-A0BF-B5E19FA0C6DA.webp"
    }
   }
  ]
