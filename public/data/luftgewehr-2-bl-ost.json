@@ -110,7 +110,7 @@
         {
          "position": 2,
          "home": {
-          "name": "Kurmann, Johanna",
+          "name": "Kanzler, Elea Johanna",
           "total": 392,
           "series": [
            98,
@@ -4318,7 +4318,7 @@
   {
    "name": "PSV Olympia Berlin III",
    "setlist": {
-    "updatedAt": "2026-12-06T19:23",
+    "updatedAt": "2026-12-12T18:06",
     "entries": [
      {
       "rank": 1,
@@ -4527,7 +4527,7 @@
   {
    "name": "SV Gölzau II",
    "setlist": {
-    "updatedAt": "2026-12-06T19:23",
+    "updatedAt": "2026-12-12T18:06",
     "entries": [
      {
       "rank": 1,
@@ -4824,7 +4824,7 @@
   {
    "name": "FV SSZ Suhl",
    "setlist": {
-    "updatedAt": "2026-12-06T19:23",
+    "updatedAt": "2026-12-12T18:06",
     "entries": [
      {
       "rank": 1,
@@ -5017,7 +5017,7 @@
   {
    "name": "Giebichensteiner SGi Halle",
    "setlist": {
-    "updatedAt": "2026-12-06T19:23",
+    "updatedAt": "2026-12-12T18:06",
     "entries": [
      {
       "rank": 1,
@@ -5194,7 +5194,7 @@
   {
    "name": "SGi Lübben",
    "setlist": {
-    "updatedAt": "2026-12-06T19:23",
+    "updatedAt": "2026-12-12T18:06",
     "entries": [
      {
       "rank": 1,
@@ -5403,36 +5403,36 @@
   {
    "name": "SGI zu Werder (Havel)",
    "setlist": {
-    "updatedAt": "2026-12-06T19:23",
+    "updatedAt": "2026-12-12T18:06",
     "entries": [
      {
       "rank": 1,
-      "name": "Kurmann, Johanna",
+      "name": "Kanzler, Elea Johanna",
       "foreign": null,
-      "status": "F",
-      "startAverage": 390.33,
+      "status": "S",
+      "startAverage": 390.4,
       "results": [
        392,
        390,
-       389,
-       0,
-       0,
+       394,
+       388,
+       388,
        0,
        0
       ]
      },
      {
       "rank": 2,
-      "name": "Kanzler, Elea Johanna",
+      "name": "Kurmann, Johanna",
       "foreign": null,
-      "status": "S",
-      "startAverage": 390,
+      "status": "F",
+      "startAverage": 389.5,
       "results": [
        0,
        390,
-       394,
-       388,
-       388,
+       389,
+       0,
+       0,
        0,
        0
       ]
@@ -5487,6 +5487,22 @@
      },
      {
       "rank": 6,
+      "name": "Unger, Lois",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 384,
+      "results": [
+       377,
+       392,
+       383,
+       384,
+       98,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
       "name": "Kienast, Sebastian",
       "foreign": null,
       "status": "S",
@@ -5502,7 +5518,7 @@
       ]
      },
      {
-      "rank": 7,
+      "rank": 8,
       "name": "Geitner, Sofia",
       "foreign": null,
       "status": "E",
@@ -5518,7 +5534,7 @@
       ]
      },
      {
-      "rank": 8,
+      "rank": 9,
       "name": "Kanzler, Mandy",
       "foreign": null,
       "status": "E",
@@ -5534,7 +5550,7 @@
       ]
      },
      {
-      "rank": 9,
+      "rank": 10,
       "name": "Marx, Christoph",
       "foreign": null,
       "status": "E",
@@ -5550,7 +5566,7 @@
       ]
      },
      {
-      "rank": 10,
+      "rank": 11,
       "name": "Kanzler, Frank",
       "foreign": null,
       "status": "E",
@@ -5561,22 +5577,6 @@
        0,
        0,
        0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Unger, Lois",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 326.8,
-      "results": [
-       377,
-       392,
-       383,
-       384,
-       98,
        0,
        0
       ]
@@ -5612,7 +5612,7 @@
   {
    "name": "SGi Berlin & Charlottenburg",
    "setlist": {
-    "updatedAt": "2026-12-06T19:23",
+    "updatedAt": "2026-12-12T18:06",
     "entries": [
      {
       "rank": 1,
@@ -5789,7 +5789,7 @@
   {
    "name": "PSSG zu Dresden",
    "setlist": {
-    "updatedAt": "2026-12-06T19:23",
+    "updatedAt": "2026-12-12T18:06",
     "entries": [
      {
       "rank": 1,

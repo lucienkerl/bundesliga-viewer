@@ -51,32 +51,32 @@
   },
   {
    "rank": 8,
+   "team": "Spsch Raesfeld",
+   "singlePoints": "16:23",
+   "teamPoints": "6:10"
+  },
+  {
+   "rank": 9,
    "team": "SV Niedererbach",
    "singlePoints": "15:25",
    "teamPoints": "6:10"
   },
   {
-   "rank": 9,
-   "team": "Spsch Raesfeld",
-   "singlePoints": "13:22",
-   "teamPoints": "4:10"
-  },
-  {
    "rank": 10,
-   "team": "SSV Fahrdorf",
-   "singlePoints": "13:22",
-   "teamPoints": "4:10"
-  },
-  {
-   "rank": 11,
    "team": "SV Bassum von 1848",
    "singlePoints": "13:22",
    "teamPoints": "4:10"
   },
   {
-   "rank": 12,
+   "rank": 11,
    "team": "SV Lindwedel",
    "singlePoints": "16:24",
+   "teamPoints": "4:12"
+  },
+  {
+   "rank": 12,
+   "team": "SSV Fahrdorf",
+   "singlePoints": "14:25",
    "teamPoints": "4:12"
   }
  ],
@@ -7246,19 +7246,19 @@
        "time": "18:00",
        "home": "Spsch Raesfeld",
        "away": "SSV Fahrdorf",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 287,
+       "awayRings": 91,
+       "homePoints": 3,
+       "awayPoints": 1,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Alimoglu, Abdullah Ömer",
-          "total": 0,
+          "total": 97,
           "series": [
-           0,
+           97,
            0,
            0,
            0
@@ -7276,16 +7276,16 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Brückner, Jan",
-          "total": 0,
+          "total": 97,
           "series": [
-           0,
+           97,
            0,
            0,
            0
@@ -7303,7 +7303,7 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
@@ -7348,9 +7348,9 @@
          },
          "away": {
           "name": "Vollertsen, Stefan",
-          "total": 0,
+          "total": 91,
           "series": [
-           0,
+           91,
            0,
            0,
            0
@@ -7358,15 +7358,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Terboven, Jona",
-          "total": 0,
+          "total": 93,
           "series": [
-           0,
+           93,
            0,
            0,
            0
@@ -7384,7 +7384,7 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -11797,6 +11797,283 @@
    }
   },
   {
+   "name": "Spsch Raesfeld",
+   "setlist": {
+    "updatedAt": "2026-11-29T14:43",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Alimoglu, Abdullah Ömer",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 377.5,
+      "results": [
+       383,
+       375,
+       0,
+       0,
+       0,
+       373,
+       379,
+       97,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Brückner, Jan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 377.5,
+      "results": [
+       381,
+       374,
+       0,
+       0,
+       0,
+       0,
+       0,
+       97,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Koch, Leon Philipp",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 373,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       370,
+       0,
+       376,
+       92,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Reichelt, Nadine",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 368,
+      "results": [
+       374,
+       360,
+       368,
+       366,
+       361,
+       373,
+       374,
+       92,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Krampe, Lena",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 367.43,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Terboven, Jona",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365.25,
+      "results": [
+       365,
+       0,
+       372,
+       357,
+       0,
+       367,
+       0,
+       93,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Ley, Manfred",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 364.75,
+      "results": [
+       0,
+       0,
+       374,
+       356,
+       0,
+       371,
+       358,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Halke, Matthias",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 362.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Litterscheid, Heiko",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 359.33,
+      "results": [
+       0,
+       362,
+       358,
+       0,
+       358,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Trömer, Manuel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357.5,
+      "results": [
+       358,
+       0,
+       0,
+       0,
+       357,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Ermes, Andrè",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 357.2,
+      "results": [
+       0,
+       350,
+       0,
+       354,
+       362,
+       366,
+       354,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Fiedler, Hanna",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 350.5,
+      "results": [
+       0,
+       0,
+       353,
+       348,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 13,
+      "name": "Höller, Margit",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/EF175F7A-730C-4F25-9193-E9567D3030A9/3036",
+   "club": {
+    "name": "SpSch Raesfeld/Westf",
+    "federation": "Westfälischer Schützenbund",
+    "street": "Hüberskamp 7",
+    "city": "46348 Raesfeld",
+    "website": "https://spsch-raesfeld.eu/",
+    "logo": "logos/3C7049D1-5E11-42DF-A3D6-D6D29A46E53F.webp"
+   }
+  },
+  {
    "name": "SV Niedererbach",
    "setlist": {
     "updatedAt": "2026-11-29T14:43",
@@ -12051,500 +12328,6 @@
     "city": "56412 Niedererbach",
     "website": "https://www.schuetzenvereinniedererbach.de",
     "logo": "logos/0D497BEF-7428-47F4-A549-8FB319284CA3.webp"
-   }
-  },
-  {
-   "name": "Spsch Raesfeld",
-   "setlist": {
-    "updatedAt": "2026-11-29T14:43",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Alimoglu, Abdullah Ömer",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 377.5,
-      "results": [
-       383,
-       375,
-       0,
-       0,
-       0,
-       373,
-       379,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Brückner, Jan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 377.5,
-      "results": [
-       381,
-       374,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Koch, Leon Philipp",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 373,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       370,
-       0,
-       376,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Reichelt, Nadine",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 368,
-      "results": [
-       374,
-       360,
-       368,
-       366,
-       361,
-       373,
-       374,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Krampe, Lena",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 367.43,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Terboven, Jona",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365.25,
-      "results": [
-       365,
-       0,
-       372,
-       357,
-       0,
-       367,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Ley, Manfred",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 364.75,
-      "results": [
-       0,
-       0,
-       374,
-       356,
-       0,
-       371,
-       358,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Halke, Matthias",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 362.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Litterscheid, Heiko",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 359.33,
-      "results": [
-       0,
-       362,
-       358,
-       0,
-       358,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Trömer, Manuel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 357.5,
-      "results": [
-       358,
-       0,
-       0,
-       0,
-       357,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Ermes, Andrè",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 357.2,
-      "results": [
-       0,
-       350,
-       0,
-       354,
-       362,
-       366,
-       354,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Fiedler, Hanna",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 350.5,
-      "results": [
-       0,
-       0,
-       353,
-       348,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 13,
-      "name": "Höller, Margit",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/EF175F7A-730C-4F25-9193-E9567D3030A9/3036",
-   "club": {
-    "name": "SpSch Raesfeld/Westf",
-    "federation": "Westfälischer Schützenbund",
-    "street": "Hüberskamp 7",
-    "city": "46348 Raesfeld",
-    "website": "https://spsch-raesfeld.eu/",
-    "logo": "logos/3C7049D1-5E11-42DF-A3D6-D6D29A46E53F.webp"
-   }
-  },
-  {
-   "name": "SSV Fahrdorf",
-   "setlist": {
-    "updatedAt": "2026-11-29T14:43",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Hansen, Jonas Kofoed",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 372.57,
-      "results": [
-       373,
-       376,
-       380,
-       379,
-       370,
-       371,
-       359,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Wehage Strandgaard, Emil Mark",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 371.5,
-      "results": [
-       0,
-       0,
-       372,
-       0,
-       370,
-       368,
-       376,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Buchwald, Tjark Wolfgang",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 370.86,
-      "results": [
-       374,
-       379,
-       378,
-       366,
-       362,
-       369,
-       368,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Wehage Strandgaard, Michelle",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 365,
-      "results": [
-       362,
-       365,
-       0,
-       368,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Sahakian, Gagik",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 364.33,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       364,
-       368,
-       361,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Vollertsen, Stefan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 362.29,
-      "results": [
-       362,
-       363,
-       364,
-       354,
-       364,
-       366,
-       363,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Lütt, Jana",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 359.25,
-      "results": [
-       353,
-       366,
-       358,
-       360,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Bäcker, Michael",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 344,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Schaarschmidt, Maximilian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Bonander, Anders Alf Mikael",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/C907B9E7-B644-4C48-B0C2-8035D7526569/3036",
-   "club": {
-    "name": "Sportschützen Fahrdorf und Umgebung e.V.",
-    "federation": "Norddeutscher Schützenbund",
-    "street": "Schützenstraße 1",
-    "city": "24857 Fahrdorf",
-    "website": "https://sportschuetzenverein-fahrdorf.de",
-    "logo": "logos/5CB1087D-4164-4720-817E-ACFA012B086F.webp"
    }
   },
   {
@@ -12999,6 +12782,223 @@
     "city": "29690 Lindwedel",
     "website": null,
     "logo": "logos/75A6AD3C-F23A-4DB0-84B1-A244C2F7F398.webp"
+   }
+  },
+  {
+   "name": "SSV Fahrdorf",
+   "setlist": {
+    "updatedAt": "2026-11-29T14:43",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Hansen, Jonas Kofoed",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 372.57,
+      "results": [
+       373,
+       376,
+       380,
+       379,
+       370,
+       371,
+       359,
+       93,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Wehage Strandgaard, Emil Mark",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 371.5,
+      "results": [
+       0,
+       0,
+       372,
+       0,
+       370,
+       368,
+       376,
+       94,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Buchwald, Tjark Wolfgang",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 370.86,
+      "results": [
+       374,
+       379,
+       378,
+       366,
+       362,
+       369,
+       368,
+       93,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Wehage Strandgaard, Michelle",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 365,
+      "results": [
+       362,
+       365,
+       0,
+       368,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Sahakian, Gagik",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 364.33,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       364,
+       368,
+       361,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Vollertsen, Stefan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 362.29,
+      "results": [
+       362,
+       363,
+       364,
+       354,
+       364,
+       366,
+       363,
+       91,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Lütt, Jana",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 359.25,
+      "results": [
+       353,
+       366,
+       358,
+       360,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Bäcker, Michael",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 344,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Schaarschmidt, Maximilian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Bonander, Anders Alf Mikael",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/C907B9E7-B644-4C48-B0C2-8035D7526569/3036",
+   "club": {
+    "name": "Sportschützen Fahrdorf und Umgebung e.V.",
+    "federation": "Norddeutscher Schützenbund",
+    "street": "Schützenstraße 1",
+    "city": "24857 Fahrdorf",
+    "website": "https://sportschuetzenverein-fahrdorf.de",
+    "logo": "logos/5CB1087D-4164-4720-817E-ACFA012B086F.webp"
    }
   }
  ]
