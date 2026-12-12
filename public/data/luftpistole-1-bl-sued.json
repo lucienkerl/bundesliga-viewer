@@ -10,7 +10,7 @@
   {
    "rank": 1,
    "team": "ESV Weil am Rhein",
-   "singlePoints": "33:7",
+   "singlePoints": "35:5",
    "teamPoints": "16:0"
   },
   {
@@ -22,7 +22,7 @@
   {
    "rank": 3,
    "team": "Sgi Waldenburg",
-   "singlePoints": "28:12",
+   "singlePoints": "29:11",
    "teamPoints": "14:2"
   },
   {
@@ -70,13 +70,13 @@
   {
    "rank": 11,
    "team": "SG 1928 Glattbach",
-   "singlePoints": "12:28",
+   "singlePoints": "11:29",
    "teamPoints": "2:14"
   },
   {
    "rank": 12,
    "team": "SV Willmandingen",
-   "singlePoints": "6:34",
+   "singlePoints": "4:36",
    "teamPoints": "0:16"
   }
  ],
@@ -6792,60 +6792,60 @@
        "time": "18:00",
        "home": "Sgi Waldenburg",
        "away": "SG 1928 Glattbach",
-       "homeRings": 1585,
-       "awayRings": 1473,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 1872,
+       "awayRings": 1839,
+       "homePoints": 4,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Tarhan, Sevval Ilayda",
-          "total": 278,
+          "total": 374,
           "series": [
            92,
            94,
            92,
-           0
+           96
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kunkel, Leon",
-          "total": 280,
+          "total": 372,
           "series": [
            96,
            95,
            89,
-           0
+           92
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Köppl, Andreas",
-          "total": 281,
+          "total": 377,
           "series": [
            92,
            95,
            94,
-           0
+           96
           ],
           "shootOff": null
          },
          "away": {
           "name": "Ruckerbauer, Mathias",
-          "total": 286,
+          "total": 382,
           "series": [
            94,
            96,
            96,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -6883,23 +6883,23 @@
          "position": 4,
          "home": {
           "name": "Backes, Tobias",
-          "total": 281,
+          "total": 376,
           "series": [
            91,
            95,
            95,
-           0
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Meister, Martin",
-          "total": 280,
+          "total": 373,
           "series": [
            92,
            96,
            92,
-           0
+           93
           ],
           "shootOff": null
          },
@@ -6921,12 +6921,12 @@
          },
          "away": {
           "name": "Hartig, Sebastian",
-          "total": 261,
+          "total": 346,
           "series": [
            91,
            87,
            83,
-           0
+           85
           ],
           "shootOff": null
          },
@@ -7246,87 +7246,87 @@
        "time": "18:00",
        "home": "SV Willmandingen",
        "away": "ESV Weil am Rhein",
-       "homeRings": 1353,
-       "awayRings": 1221,
-       "homePoints": 2,
-       "awayPoints": 3,
+       "homeRings": 1810,
+       "awayRings": 1872,
+       "homePoints": 0,
+       "awayPoints": 5,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Nicolussi, Peter",
-          "total": 267,
+          "total": 360,
           "series": [
            91,
            87,
            89,
-           0
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schwald, Michael",
-          "total": 186,
+          "total": 378,
           "series": [
            92,
            94,
-           0,
-           0
+           95,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Singvogel, Thomas",
-          "total": 274,
+          "total": 368,
           "series": [
            89,
            94,
            91,
-           0
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Svetlik, Pavel",
-          "total": 187,
+          "total": 376,
           "series": [
            93,
            94,
-           0,
-           0
+           92,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Lakner, Thomas",
-          "total": 275,
+          "total": 366,
           "series": [
            91,
            94,
            90,
-           0
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Meyer, Patrick",
-          "total": 281,
+          "total": 376,
           "series": [
            91,
            96,
            94,
-           0
+           95
           ],
           "shootOff": null
          },
@@ -7364,23 +7364,23 @@
          "position": 5,
          "home": {
           "name": "Haas, Gabriele",
-          "total": 179,
+          "total": 358,
           "series": [
            89,
            90,
-           0,
-           0
+           88,
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schelken, Nathalie",
-          "total": 186,
+          "total": 361,
           "series": [
            92,
            94,
-           0,
-           0
+           87,
+           88
           ],
           "shootOff": null
          },
@@ -10196,7 +10196,7 @@
        380,
        385,
        385,
-       281,
+       378,
        0,
        0,
        0
@@ -10336,7 +10336,7 @@
        0,
        0,
        0,
-       273,
+       361,
        0,
        0,
        0
@@ -10650,7 +10650,7 @@
        0,
        385,
        380,
-       278,
+       374,
        0,
        0,
        0
@@ -10750,7 +10750,7 @@
        0,
        381,
        386,
-       281,
+       377,
        0,
        0,
        0
@@ -10790,7 +10790,7 @@
        384,
        377,
        377,
-       281,
+       376,
        0,
        0,
        0
@@ -12626,7 +12626,7 @@
        376,
        377,
        375,
-       280,
+       372,
        0,
        0,
        0
@@ -12646,7 +12646,7 @@
        371,
        380,
        371,
-       286,
+       382,
        0,
        0,
        0
@@ -12706,7 +12706,7 @@
        362,
        365,
        0,
-       280,
+       373,
        0,
        0,
        0
@@ -12766,7 +12766,7 @@
        0,
        0,
        0,
-       261,
+       346,
        0,
        0,
        0
