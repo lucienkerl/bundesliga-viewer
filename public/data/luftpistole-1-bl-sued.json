@@ -10,7 +10,7 @@
   {
    "rank": 1,
    "team": "SV Kelheim-Gmünd",
-   "singlePoints": "28:11",
+   "singlePoints": "29:11",
    "teamPoints": "16:0"
   },
   {
@@ -39,26 +39,26 @@
   },
   {
    "rank": 6,
-   "team": "KKS Hambrücken",
-   "singlePoints": "19:18",
+   "team": "SSG RWS Fürth",
+   "singlePoints": "18:22",
    "teamPoints": "8:8"
   },
   {
    "rank": 7,
+   "team": "KKS Hambrücken",
+   "singlePoints": "19:21",
+   "teamPoints": "6:10"
+  },
+  {
+   "rank": 8,
    "team": "Edelweiß Scheuring",
    "singlePoints": "17:23",
    "teamPoints": "6:10"
   },
   {
-   "rank": 8,
-   "team": "SSG RWS Fürth",
-   "singlePoints": "15:22",
-   "teamPoints": "6:10"
-  },
-  {
    "rank": 9,
    "team": "HSG München",
-   "singlePoints": "15:24",
+   "singlePoints": "15:25",
    "teamPoints": "4:12"
   },
   {
@@ -6644,9 +6644,9 @@
        "time": "16:30",
        "home": "SSG RWS Fürth",
        "away": "KKS Hambrücken",
-       "homeRings": 0,
-       "awayRings": 193,
-       "homePoints": 0,
+       "homeRings": 932,
+       "awayRings": 847,
+       "homePoints": 3,
        "awayPoints": 2,
        "played": true,
        "pairs": [
@@ -6654,10 +6654,10 @@
          "position": 1,
          "home": {
           "name": "Korn, Sören",
-          "total": 0,
+          "total": 193,
           "series": [
-           0,
-           0,
+           96,
+           97,
            0,
            0
           ],
@@ -6665,10 +6665,10 @@
          },
          "away": {
           "name": "Walter, Robin",
-          "total": 98,
+          "total": 194,
           "series": [
            98,
-           0,
+           96,
            0,
            0
           ],
@@ -6681,10 +6681,10 @@
          "position": 2,
          "home": {
           "name": "Demierre, Steve",
-          "total": 0,
+          "total": 189,
           "series": [
-           0,
-           0,
+           92,
+           97,
            0,
            0
           ],
@@ -6692,26 +6692,26 @@
          },
          "away": {
           "name": "Baumeister, Eduard",
-          "total": 95,
+          "total": 188,
           "series": [
            95,
-           0,
+           93,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Heyer, Philip",
-          "total": 0,
+          "total": 180,
           "series": [
-           0,
-           0,
+           89,
+           91,
            0,
            0
           ],
@@ -6719,26 +6719,26 @@
          },
          "away": {
           "name": "Fries, Hugo",
-          "total": 0,
+          "total": 94,
           "series": [
-           0,
+           94,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Reitz, Sandra",
-          "total": 0,
+          "total": 187,
           "series": [
-           0,
-           0,
+           93,
+           94,
            0,
            0
           ],
@@ -6746,26 +6746,26 @@
          },
          "away": {
           "name": "Kudrya, Serhiy",
-          "total": 0,
+          "total": 184,
           "series": [
-           0,
-           0,
+           91,
+           93,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Raabe, Martin",
-          "total": 0,
+          "total": 183,
           "series": [
-           0,
-           0,
+           92,
+           91,
            0,
            0
           ],
@@ -6773,17 +6773,17 @@
          },
          "away": {
           "name": "Wußler, Marco",
-          "total": 0,
+          "total": 187,
           "series": [
-           0,
-           0,
+           93,
+           94,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -7098,20 +7098,20 @@
        "time": "16:30",
        "home": "HSG München",
        "away": "SV Kelheim-Gmünd",
-       "homeRings": 186,
-       "awayRings": 277,
+       "homeRings": 1019,
+       "awayRings": 937,
        "homePoints": 2,
-       "awayPoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Martin, Andreas",
-          "total": 0,
+          "total": 186,
           "series": [
-           0,
-           0,
+           95,
+           91,
            0,
            0
           ],
@@ -7119,10 +7119,10 @@
          },
          "away": {
           "name": "Dubovy, Jindrich",
-          "total": 95,
+          "total": 189,
           "series": [
            95,
-           0,
+           94,
            0,
            0
           ],
@@ -7135,10 +7135,10 @@
          "position": 2,
          "home": {
           "name": "Duneva, Adiel",
-          "total": 94,
+          "total": 189,
           "series": [
            94,
-           0,
+           95,
            0,
            0
           ],
@@ -7146,37 +7146,37 @@
          },
          "away": {
           "name": "Karsch, Monika",
-          "total": 0,
+          "total": 192,
           "series": [
-           0,
-           0,
+           97,
+           95,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Adels, Nina",
-          "total": 92,
+          "total": 275,
           "series": [
            92,
-           0,
-           0,
+           90,
+           93,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Weiß, Simon",
-          "total": 88,
+          "total": 184,
           "series": [
            88,
-           0,
+           96,
            0,
            0
           ],
@@ -7189,10 +7189,10 @@
          "position": 4,
          "home": {
           "name": "Polischuk, Maria",
-          "total": 0,
+          "total": 192,
           "series": [
-           0,
-           0,
+           96,
+           96,
            0,
            0
           ],
@@ -7200,26 +7200,26 @@
          },
          "away": {
           "name": "Schultheiß, Christoph",
-          "total": 94,
+          "total": 187,
           "series": [
            94,
-           0,
+           93,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Schütt, Carsten",
-          "total": 0,
+          "total": 177,
           "series": [
-           0,
-           0,
+           87,
+           90,
            0,
            0
           ],
@@ -7227,17 +7227,17 @@
          },
          "away": {
           "name": "Neisinger, Susanne",
-          "total": 0,
+          "total": 185,
           "series": [
-           0,
-           0,
+           90,
+           95,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -10176,7 +10176,7 @@
        0,
        0,
        0,
-       95,
+       284,
        0,
        0,
        0
@@ -10236,7 +10236,7 @@
        382,
        379,
        378,
-       97,
+       192,
        0,
        0,
        0
@@ -10276,7 +10276,7 @@
        375,
        375,
        375,
-       88,
+       184,
        0,
        0,
        0
@@ -10296,7 +10296,7 @@
        375,
        378,
        378,
-       94,
+       187,
        0,
        0,
        0
@@ -10376,7 +10376,7 @@
        0,
        0,
        0,
-       90,
+       185,
        0,
        0,
        0
@@ -11423,6 +11423,263 @@
    }
   },
   {
+   "name": "SSG RWS Fürth",
+   "setlist": {
+    "updatedAt": "2026-11-29T14:43",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Aas, Ole-Harald",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 379.75,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Korn, Sören",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 376.86,
+      "results": [
+       375,
+       381,
+       378,
+       369,
+       374,
+       385,
+       376,
+       193,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Torgersen, Ane Biorkas",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 376,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       368,
+       384,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Demierre, Steve",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 376,
+      "results": [
+       0,
+       0,
+       381,
+       371,
+       0,
+       0,
+       0,
+       189,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Heyer, Philip",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 374.57,
+      "results": [
+       374,
+       374,
+       374,
+       379,
+       372,
+       371,
+       378,
+       180,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Reitz, Sandra",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 373.5,
+      "results": [
+       0,
+       0,
+       372,
+       370,
+       0,
+       375,
+       377,
+       187,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Raabe, Martin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 368.25,
+      "results": [
+       372,
+       370,
+       366,
+       0,
+       365,
+       0,
+       0,
+       183,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Walser, Johann",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 366.33,
+      "results": [
+       372,
+       370,
+       0,
+       0,
+       0,
+       357,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Lohse, Corinna",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 365,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Dörr, Cora",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 362,
+      "results": [
+       365,
+       365,
+       0,
+       0,
+       356,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Meixner, Andreas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 362,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Gmeinder, Ronja",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 360.67,
+      "results": [
+       0,
+       0,
+       0,
+       356,
+       365,
+       0,
+       361,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/65168CD6-1090-45E2-AE6B-EF3CC63031C4/3038",
+   "club": {
+    "name": "SSG RWS Fürth",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Kronacher Str. 63",
+    "city": "90765 Fürth",
+    "website": "https://SSG-RWS.de",
+    "logo": "logos/9589D065-C286-4EA5-AB9C-8BE877909902.webp"
+   }
+  },
+  {
    "name": "KKS Hambrücken",
    "setlist": {
     "updatedAt": "2026-11-29T14:43",
@@ -11441,7 +11698,7 @@
        383,
        384,
        385,
-       98,
+       194,
        0,
        0,
        0
@@ -11461,7 +11718,7 @@
        381,
        382,
        378,
-       95,
+       188,
        0,
        0,
        0
@@ -11521,7 +11778,7 @@
        373,
        0,
        0,
-       91,
+       184,
        0,
        0,
        0
@@ -11601,7 +11858,7 @@
        0,
        376,
        367,
-       93,
+       187,
        0,
        0,
        0
@@ -11837,263 +12094,6 @@
    }
   },
   {
-   "name": "SSG RWS Fürth",
-   "setlist": {
-    "updatedAt": "2026-11-29T14:43",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Aas, Ole-Harald",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 379.75,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Korn, Sören",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 376.86,
-      "results": [
-       375,
-       381,
-       378,
-       369,
-       374,
-       385,
-       376,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Torgersen, Ane Biorkas",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 376,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       368,
-       384,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Demierre, Steve",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 376,
-      "results": [
-       0,
-       0,
-       381,
-       371,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Heyer, Philip",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 374.57,
-      "results": [
-       374,
-       374,
-       374,
-       379,
-       372,
-       371,
-       378,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Reitz, Sandra",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 373.5,
-      "results": [
-       0,
-       0,
-       372,
-       370,
-       0,
-       375,
-       377,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Raabe, Martin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 368.25,
-      "results": [
-       372,
-       370,
-       366,
-       0,
-       365,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Walser, Johann",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 366.33,
-      "results": [
-       372,
-       370,
-       0,
-       0,
-       0,
-       357,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Lohse, Corinna",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 365,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Dörr, Cora",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 362,
-      "results": [
-       365,
-       365,
-       0,
-       0,
-       356,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Meixner, Andreas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 362,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Gmeinder, Ronja",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 360.67,
-      "results": [
-       0,
-       0,
-       0,
-       356,
-       365,
-       0,
-       361,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/65168CD6-1090-45E2-AE6B-EF3CC63031C4/3038",
-   "club": {
-    "name": "SSG RWS Fürth",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Kronacher Str. 63",
-    "city": "90765 Fürth",
-    "website": "https://SSG-RWS.de",
-    "logo": "logos/9589D065-C286-4EA5-AB9C-8BE877909902.webp"
-   }
-  },
-  {
    "name": "HSG München",
    "setlist": {
     "updatedAt": "2026-11-29T14:43",
@@ -12192,7 +12192,7 @@
        375,
        376,
        380,
-       95,
+       186,
        0,
        0,
        0
@@ -12212,7 +12212,7 @@
        0,
        368,
        378,
-       94,
+       189,
        0,
        0,
        0
@@ -12232,7 +12232,7 @@
        365,
        372,
        376,
-       92,
+       275,
        0,
        0,
        0
@@ -12252,7 +12252,7 @@
        380,
        370,
        361,
-       96,
+       192,
        0,
        0,
        0
@@ -12332,7 +12332,7 @@
        364,
        358,
        363,
-       0,
+       177,
        0,
        0,
        0
