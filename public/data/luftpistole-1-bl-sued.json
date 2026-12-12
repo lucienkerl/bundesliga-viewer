@@ -9,14 +9,14 @@
  "table": [
   {
    "rank": 1,
-   "team": "ESV Weil am Rhein",
-   "singlePoints": "30:5",
-   "teamPoints": "14:0"
+   "team": "SV Kelheim-Gmünd",
+   "singlePoints": "28:11",
+   "teamPoints": "16:0"
   },
   {
    "rank": 2,
-   "team": "SV Kelheim-Gmünd",
-   "singlePoints": "26:9",
+   "team": "ESV Weil am Rhein",
+   "singlePoints": "30:5",
    "teamPoints": "14:0"
   },
   {
@@ -40,26 +40,26 @@
   {
    "rank": 6,
    "team": "KKS Hambrücken",
-   "singlePoints": "17:18",
-   "teamPoints": "6:8"
+   "singlePoints": "19:18",
+   "teamPoints": "8:8"
   },
   {
    "rank": 7,
-   "team": "SSG RWS Fürth",
-   "singlePoints": "15:20",
-   "teamPoints": "6:8"
-  },
-  {
-   "rank": 8,
    "team": "Edelweiß Scheuring",
    "singlePoints": "17:23",
    "teamPoints": "6:10"
   },
   {
+   "rank": 8,
+   "team": "SSG RWS Fürth",
+   "singlePoints": "15:22",
+   "teamPoints": "6:10"
+  },
+  {
    "rank": 9,
    "team": "HSG München",
-   "singlePoints": "13:22",
-   "teamPoints": "4:10"
+   "singlePoints": "15:24",
+   "teamPoints": "4:12"
   },
   {
    "rank": 10,
@@ -6645,10 +6645,10 @@
        "home": "SSG RWS Fürth",
        "away": "KKS Hambrücken",
        "homeRings": 0,
-       "awayRings": 0,
+       "awayRings": 193,
        "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
@@ -6665,9 +6665,9 @@
          },
          "away": {
           "name": "Walter, Robin",
-          "total": 0,
+          "total": 98,
           "series": [
-           0,
+           98,
            0,
            0,
            0
@@ -6675,7 +6675,7 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
@@ -6692,9 +6692,9 @@
          },
          "away": {
           "name": "Baumeister, Eduard",
-          "total": 0,
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
@@ -6702,7 +6702,7 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
@@ -7098,11 +7098,11 @@
        "time": "16:30",
        "home": "HSG München",
        "away": "SV Kelheim-Gmünd",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 186,
+       "awayRings": 277,
+       "homePoints": 2,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
@@ -7119,9 +7119,9 @@
          },
          "away": {
           "name": "Dubovy, Jindrich",
-          "total": 0,
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
@@ -7129,15 +7129,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Duneva, Adiel",
-          "total": 0,
+          "total": 94,
           "series": [
-           0,
+           94,
            0,
            0,
            0
@@ -7155,16 +7155,16 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Adels, Nina",
-          "total": 0,
+          "total": 92,
           "series": [
-           0,
+           92,
            0,
            0,
            0
@@ -7173,16 +7173,16 @@
          },
          "away": {
           "name": "Weiß, Simon",
-          "total": 0,
+          "total": 88,
           "series": [
-           0,
+           88,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
@@ -7200,9 +7200,9 @@
          },
          "away": {
           "name": "Schultheiß, Christoph",
-          "total": 0,
+          "total": 94,
           "series": [
-           0,
+           94,
            0,
            0,
            0
@@ -7210,7 +7210,7 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
@@ -10138,6 +10138,263 @@
  ],
  "teams": [
   {
+   "name": "SV Kelheim-Gmünd",
+   "setlist": {
+    "updatedAt": "2026-11-29T14:43",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Solari, Jason",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 387,
+      "results": [
+       0,
+       0,
+       385,
+       389,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Dubovy, Jindrich",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 381.33,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       95,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Carrera, Pablo",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 381,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       381,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Grimm, Philipp",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 380.33,
+      "results": [
+       383,
+       392,
+       373,
+       0,
+       375,
+       374,
+       385,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Karsch, Monika",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 379.17,
+      "results": [
+       384,
+       0,
+       373,
+       379,
+       382,
+       379,
+       378,
+       97,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Pioch, Annabelle",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 378.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Weiß, Simon",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 376.43,
+      "results": [
+       375,
+       381,
+       381,
+       373,
+       375,
+       375,
+       375,
+       88,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Schultheiß, Christoph",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 375.4,
+      "results": [
+       375,
+       371,
+       0,
+       0,
+       375,
+       378,
+       378,
+       94,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Wimmer, Carina",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 374.75,
+      "results": [
+       0,
+       373,
+       0,
+       373,
+       0,
+       377,
+       376,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Koder, Patrick",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 372.5,
+      "results": [
+       373,
+       378,
+       368,
+       371,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Piechaczek, Miriam",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 369.14,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Neisinger, Susanne",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       90,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/483BC8C2-D26C-4D8A-9F36-D633E5DC1052/3038",
+   "club": {
+    "name": "Kelheim-Gmünd e. V.",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Rennweg 66",
+    "city": "93309 Kelheim",
+    "website": "http://www.kelheim-gmuend.de/",
+    "logo": "logos/ECA67E93-E27B-4AF8-8CC2-F7BEF493CA57.webp"
+   }
+  },
+  {
    "name": "ESV Weil am Rhein",
    "setlist": {
     "updatedAt": "2026-11-29T14:43",
@@ -10352,263 +10609,6 @@
     "city": "79576 Weil am Rhein",
     "website": "https://www.esv-sportschuetzen.de",
     "logo": "logos/5BFDEADE-ECEB-4C9F-906B-E34D65DD0174.webp"
-   }
-  },
-  {
-   "name": "SV Kelheim-Gmünd",
-   "setlist": {
-    "updatedAt": "2026-11-29T14:43",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Solari, Jason",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 387,
-      "results": [
-       0,
-       0,
-       385,
-       389,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Dubovy, Jindrich",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 381.33,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Carrera, Pablo",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 381,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       381,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Grimm, Philipp",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 380.33,
-      "results": [
-       383,
-       392,
-       373,
-       0,
-       375,
-       374,
-       385,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Karsch, Monika",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 379.17,
-      "results": [
-       384,
-       0,
-       373,
-       379,
-       382,
-       379,
-       378,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Pioch, Annabelle",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 378.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Weiß, Simon",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 376.43,
-      "results": [
-       375,
-       381,
-       381,
-       373,
-       375,
-       375,
-       375,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Schultheiß, Christoph",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 375.4,
-      "results": [
-       375,
-       371,
-       0,
-       0,
-       375,
-       378,
-       378,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Wimmer, Carina",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 374.75,
-      "results": [
-       0,
-       373,
-       0,
-       373,
-       0,
-       377,
-       376,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Koder, Patrick",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 372.5,
-      "results": [
-       373,
-       378,
-       368,
-       371,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Piechaczek, Miriam",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 369.14,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Neisinger, Susanne",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/483BC8C2-D26C-4D8A-9F36-D633E5DC1052/3038",
-   "club": {
-    "name": "Kelheim-Gmünd e. V.",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Rennweg 66",
-    "city": "93309 Kelheim",
-    "website": "http://www.kelheim-gmuend.de/",
-    "logo": "logos/ECA67E93-E27B-4AF8-8CC2-F7BEF493CA57.webp"
    }
   },
   {
@@ -11441,7 +11441,7 @@
        383,
        384,
        385,
-       0,
+       98,
        0,
        0,
        0
@@ -11461,7 +11461,7 @@
        381,
        382,
        378,
-       0,
+       95,
        0,
        0,
        0
@@ -11481,7 +11481,7 @@
        371,
        377,
        377,
-       0,
+       94,
        0,
        0,
        0
@@ -11521,7 +11521,7 @@
        373,
        0,
        0,
-       0,
+       91,
        0,
        0,
        0
@@ -11601,7 +11601,7 @@
        0,
        376,
        367,
-       0,
+       93,
        0,
        0,
        0
@@ -11637,6 +11637,203 @@
     "city": "76707 Hambrücken",
     "website": "https://www.kks-hambruecken.de",
     "logo": "logos/E725D3A4-66BE-4803-95E8-9D745AF3215C.webp"
+   }
+  },
+  {
+   "name": "Edelweiß Scheuring",
+   "setlist": {
+    "updatedAt": "2026-11-29T14:43",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Probst, David",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 375.25,
+      "results": [
+       0,
+       379,
+       375,
+       377,
+       370,
+       0,
+       0,
+       380,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Petrov, Dusko",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 375,
+      "results": [
+       0,
+       0,
+       375,
+       378,
+       0,
+       372,
+       375,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Ranzinger, Philipp",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 374.83,
+      "results": [
+       375,
+       378,
+       377,
+       374,
+       375,
+       370,
+       0,
+       376,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Baamann, Theresia",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 373.14,
+      "results": [
+       371,
+       369,
+       378,
+       373,
+       369,
+       373,
+       379,
+       369,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Balg, Oliver",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 373,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Offer, Adrian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 372.67,
+      "results": [
+       372,
+       375,
+       376,
+       364,
+       0,
+       376,
+       373,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Johansson, Morgan",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 371.5,
+      "results": [
+       373,
+       370,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Deroni, Sascha",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 371.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       366,
+       0,
+       377,
+       375,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Hirmer, Stefan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365.75,
+      "results": [
+       364,
+       0,
+       0,
+       0,
+       366,
+       367,
+       366,
+       372,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/44120221-655F-4674-9AF8-108FC3944BBE/3038",
+   "club": {
+    "name": "Edelweiß Scheuring",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Buchenweg 9",
+    "city": "86937 Scheuring",
+    "website": "https://www.edelweiss-scheuring.de",
+    "logo": "logos/344D365C-83B0-41B0-8451-20AC8A6488F9.webp"
    }
   },
   {
@@ -11897,203 +12094,6 @@
    }
   },
   {
-   "name": "Edelweiß Scheuring",
-   "setlist": {
-    "updatedAt": "2026-11-29T14:43",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Probst, David",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 375.25,
-      "results": [
-       0,
-       379,
-       375,
-       377,
-       370,
-       0,
-       0,
-       380,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Petrov, Dusko",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 375,
-      "results": [
-       0,
-       0,
-       375,
-       378,
-       0,
-       372,
-       375,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Ranzinger, Philipp",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 374.83,
-      "results": [
-       375,
-       378,
-       377,
-       374,
-       375,
-       370,
-       0,
-       376,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Baamann, Theresia",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 373.14,
-      "results": [
-       371,
-       369,
-       378,
-       373,
-       369,
-       373,
-       379,
-       369,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Balg, Oliver",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 373,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Offer, Adrian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 372.67,
-      "results": [
-       372,
-       375,
-       376,
-       364,
-       0,
-       376,
-       373,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Johansson, Morgan",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 371.5,
-      "results": [
-       373,
-       370,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Deroni, Sascha",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 371.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       366,
-       0,
-       377,
-       375,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Hirmer, Stefan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365.75,
-      "results": [
-       364,
-       0,
-       0,
-       0,
-       366,
-       367,
-       366,
-       372,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/44120221-655F-4674-9AF8-108FC3944BBE/3038",
-   "club": {
-    "name": "Edelweiß Scheuring",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Buchenweg 9",
-    "city": "86937 Scheuring",
-    "website": "https://www.edelweiss-scheuring.de",
-    "logo": "logos/344D365C-83B0-41B0-8451-20AC8A6488F9.webp"
-   }
-  },
-  {
    "name": "HSG München",
    "setlist": {
     "updatedAt": "2026-11-29T14:43",
@@ -12192,7 +12192,7 @@
        375,
        376,
        380,
-       0,
+       95,
        0,
        0,
        0
@@ -12212,7 +12212,7 @@
        0,
        368,
        378,
-       0,
+       94,
        0,
        0,
        0
@@ -12232,7 +12232,7 @@
        365,
        372,
        376,
-       0,
+       92,
        0,
        0,
        0
@@ -12252,7 +12252,7 @@
        380,
        370,
        361,
-       0,
+       96,
        0,
        0,
        0
