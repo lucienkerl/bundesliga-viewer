@@ -1,5 +1,6 @@
 import type { LeagueData } from '../../shared/types';
 import type { Route } from '../lib/route';
+import type { ShooterSort } from '../lib/shooters';
 
 export type SetlistView = 'cmp' | 'off' | 'calc';
 export type LineupMode = 'auto' | 'pick';
@@ -14,6 +15,8 @@ export interface UiState {
   lineupSort: LineupSort;
   /** Chosen lineup per "<league>|<team>". */
   picks: Map<string, string[]>;
+  /** Sort order of the shooter overview. */
+  shooterSort: ShooterSort;
 }
 
 export interface ViewContext {

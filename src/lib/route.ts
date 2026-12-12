@@ -1,18 +1,18 @@
 import type { Discipline } from '../../shared/types';
 
-export type View = 'tage' | 'tabelle' | 'teams';
+export type View = 'tage' | 'tabelle' | 'teams' | 'schuetzen';
 
 export interface Route {
   discipline: Discipline;
   slug: string;
   view: View;
-  /** Match day number for "tage", team name for "teams". */
+  /** Match day number for "tage", team name for "teams" and as filter for "schuetzen". */
   param: string | null;
 }
 
 export const DEFAULT_ROUTE: Route = { discipline: 'luftpistole', slug: '1-bl-sued', view: 'tage', param: null };
 
-const VIEWS: View[] = ['tage', 'tabelle', 'teams'];
+const VIEWS: View[] = ['tage', 'tabelle', 'teams', 'schuetzen'];
 
 export function parseHash(hash: string, fallback: Route = DEFAULT_ROUTE): Route {
   const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean);

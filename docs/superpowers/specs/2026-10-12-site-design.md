@@ -32,3 +32,10 @@ Finals seeding (average without worst result), table re-computation, anything th
 
 GitHub Pages. `pages.yml` is a reusable workflow, called by `crawl.yml` when the crawl changed data (pushes made with
 `GITHUB_TOKEN` do not trigger other workflows) and on pushes to `main` that change code.
+
+## Shooter overview (added 2026-12-12)
+
+A fourth tab **Schützen** lists every shooter of the league with starts, single points won (shoot-off wins marked),
+win rate and average ring total. Tapping a name expands all its decided duels (match day, position, opponent and team, ring totals, series, shoot-off, point). Sortable by points, rate or average; a team picker filters it (hash param, like the
+team page). Only decided pairs count, so a running match adds nothing until it is finished. Shooters are keyed by name
+and team. The average only uses starts with all four series. Logic in `src/lib/shooters.ts`.

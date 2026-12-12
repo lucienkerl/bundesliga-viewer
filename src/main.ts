@@ -11,10 +11,11 @@ import { teamLogo } from './lib/logo';
 import { renderDays } from './views/days';
 import { matchKey, type UiState } from './views/state';
 import { renderTable } from './views/table';
+import { renderShooters } from './views/shooters';
 import { renderTeams } from './views/teams';
 
 const app = document.getElementById('app')!;
-const ui: UiState = { open: new Set(), setlistView: 'cmp', lineupMode: 'auto', lineupSort: 'official', picks: new Map() };
+const ui: UiState = { open: new Set(), setlistView: 'cmp', lineupMode: 'auto', lineupSort: 'official', picks: new Map(), shooterSort: 'points' };
 let index: DataIndex;
 let route: Route = DEFAULT_ROUTE;
 let data: LeagueData | null = null;
@@ -80,7 +81,7 @@ function header(): string {
     <div class="brand"><img class="mark" src="${import.meta.env.BASE_URL}favicon.svg" alt="" width="26" height="26"><span class="name">${de.appName}</span><span class="dim">${de.season}</span></div>
     <label class="league-pick"><span class="sr-only">Liga</span><select data-action="league">${groups}</select></label>
   </header>
-  <nav class="tabs">${tab('tage')}${tab('tabelle')}${tab('teams')}</nav>`;
+  <nav class="tabs">${tab('tage')}${tab('tabelle')}${tab('teams')}${tab('schuetzen')}</nav>`;
 }
 
 function body(): string {
@@ -89,6 +90,7 @@ function body(): string {
   const ctx = { data, route, ui, today: todayIso() };
   if (route.view === 'tabelle') return renderTable(ctx);
   if (route.view === 'teams') return renderTeams(ctx);
+  if (route.view === 'schuetzen') return renderShooters(ctx);
   return renderDays(ctx);
 }
 
@@ -125,6 +127,8 @@ app.addEventListener('click', (ev) => {
     ui.setlistView = value as UiState['setlistView'];
   } else if (action === 'ls') {
     ui.lineupSort = value as UiState['lineupSort'];
+  } else if (action === 'ss') {
+    ui.shooterSort = value as UiState['shooterSort'];
   } else if (action === 'lu') {
     ui.lineupMode = value as UiState['lineupMode'];
   } else if (action === 'pick' && key && name && data) {
@@ -140,6 +144,8 @@ app.addEventListener('change', (ev) => {
   if (el.dataset.action === 'league') {
     const [discipline, slug] = el.value.split('/');
     location.hash = buildHash({ discipline: discipline as Route['discipline'], slug: slug ?? '', view: route.view === 'teams' ? 'tabelle' : route.view, param: null });
+  } else if (el.dataset.action === 'shooter-team') {
+    location.hash = buildHash({ ...route, view: 'schuetzen', param: el.value || null });
   } else if (el.dataset.action === 'team') {
     location.hash = buildHash({ ...route, view: 'teams', param: el.value });
   }
