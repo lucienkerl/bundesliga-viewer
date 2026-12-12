@@ -144,3 +144,5 @@ tr.duel-row td { padding: 0 8px 8px; background: var(--soft); }
   .shooters .so-short { display: block; font-size: 11px; }
   tr.duel-row td { padding: 0 6px 8px; }
 }
+tr.shooter.focus td { box-shadow: inset 0 2px 0 var(--accent); }
+tr.shooter.focus td:first-child { box-shadow: inset 3px 2px 0 var(--accent); }

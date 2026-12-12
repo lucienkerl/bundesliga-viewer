@@ -39,3 +39,6 @@ A fourth tab **Schützen** lists every shooter of the league with starts, single
 win rate and average ring total. Tapping a name expands all its decided duels (match day, position, opponent and team, ring totals, series, shoot-off, point). Sortable by points, rate or average; a team picker filters it (hash param, like the
 team page). Only decided pairs count, so a running match adds nothing until it is finished. Shooters are keyed by name
 and team. The average only uses starts with all four series. Logic in `src/lib/shooters.ts`.
+Names in the team page's seeding list link to `#/<discipline>/<league>/schuetzen/<team>/<shooter>`, which opens the
+overview filtered to that team with the shooter's duels expanded and scrolled into view. Only shooters with at least one
+decided duel get a link.

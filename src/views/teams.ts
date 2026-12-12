@@ -5,7 +5,8 @@ import { de } from '../i18n/de';
 import { lastLineup, remainingMatchDays, runningMatchIndexes } from '../lib/days';
 import { avg, dateTime, esc, fullDate } from '../lib/format';
 import { logoHref, logoImg } from '../lib/logo';
-import { leagueId } from '../lib/route';
+import { buildHash, leagueId } from '../lib/route';
+import { shooterStats } from '../lib/shooters';
 import type { ViewContext } from './state';
 
 export function renderTeams(ctx: ViewContext): string {
@@ -45,6 +46,12 @@ function renderSetlistSection(team: Team, ctx: ViewContext): string {
   const rows = calculateSeeding(team.setlist, running);
   const remaining = remainingMatchDays(ctx.data, team.name);
   const view = ctx.ui.setlistView;
+  // Names with at least one decided duel link to their entry in the shooter overview.
+  const shot = new Set(shooterStats(ctx.data).filter((s) => s.team === team.name).map((s) => s.name));
+  const who = (name: string) =>
+    shot.has(name)
+      ? `<a href="${buildHash({ ...ctx.route, view: 'schuetzen', param: team.name, shooter: name })}" title="${esc(de.shooters.openDuels)}">${esc(name)}</a>`
+      : esc(name);
   const seg = (['cmp', 'off', 'calc'] as const)
     .map((v) => `<button class="seg ${view === v ? 'on' : ''}" data-action="sv" data-value="${v}">${de.setlistViews[v]}</button>`)
     .join('');
@@ -66,7 +73,7 @@ function renderSetlistSection(team: Team, ctx: ViewContext): string {
       .map((r) => {
         const e = entry(r.name);
         const mv = r.movement > 0 ? `<span class="up">▲${r.movement}</span>` : r.movement < 0 ? `<span class="dn">▼${-r.movement}</span>` : '<span class="dim">–</span>';
-        return `<tr><td class="num dim">${r.officialRank}</td><td>${esc(r.name)}${foreignTag(r.foreign)}</td>${dayCells(e.results)}
+        return `<tr><td class="num dim">${r.officialRank}</td><td>${who(r.name)}${foreignTag(r.foreign)}</td>${dayCells(e.results)}
           <td class="num dim">${r.startAverage ? avg(r.startAverage) : '–'}</td><td class="num strong">${r.noBasis ? de.noBasis : avg(r.average)}</td>
           <td class="num strong">${r.calculatedRank}</td><td class="num">${mv}</td></tr>`;
       })
@@ -74,7 +81,7 @@ function renderSetlistSection(team: Team, ctx: ViewContext): string {
     table = `<thead><tr><th class="num">${de.cols.official}</th><th>${de.cols.shooter}</th>${dayHeads}<th class="num">${de.cols.startAvg}</th><th class="num">${de.cols.newAvg}</th><th class="num">${de.cols.newRank}</th><th></th></tr></thead><tbody>${body}</tbody>`;
   } else if (view === 'off') {
     const body = team.setlist.entries
-      .map((e) => `<tr><td class="num">${e.rank}</td><td>${esc(e.name)}${foreignTag(e.foreign)}</td><td>${esc(e.status)}</td><td class="num">${e.startAverage ? avg(e.startAverage) : '–'}</td>${dayCells(e.results)}</tr>`)
+      .map((e) => `<tr><td class="num">${e.rank}</td><td>${who(e.name)}${foreignTag(e.foreign)}</td><td>${esc(e.status)}</td><td class="num">${e.startAverage ? avg(e.startAverage) : '–'}</td>${dayCells(e.results)}</tr>`)
       .join('');
     table = `<thead><tr><th class="num">#</th><th>${de.cols.shooter}</th><th>${de.cols.status}</th><th class="num">${de.cols.startAvg}</th>${dayHeads}</tr></thead><tbody>${body}</tbody>`;
   } else {
@@ -82,7 +89,7 @@ function renderSetlistSection(team: Team, ctx: ViewContext): string {
       .map((r) => {
         const s = statusLabel(r, remaining);
         const shown = r.noBasis ? de.noBasis : avg(r.average);
-        return `<tr><td class="num">${r.calculatedRank}</td><td>${esc(r.name)}${foreignTag(r.foreign)}</td><td><span class="tag ${s.tone}">${esc(s.text)}</span></td><td class="num">${r.starts}</td><td class="num strong">${shown}${r.usesStartAverage && !r.noBasis ? ` <span class="dim">${de.startAvgShort}</span>` : ''}</td></tr>`;
+        return `<tr><td class="num">${r.calculatedRank}</td><td>${who(r.name)}${foreignTag(r.foreign)}</td><td><span class="tag ${s.tone}">${esc(s.text)}</span></td><td class="num">${r.starts}</td><td class="num strong">${shown}${r.usesStartAverage && !r.noBasis ? ` <span class="dim">${de.startAvgShort}</span>` : ''}</td></tr>`;
       })
       .join('');
     table = `<thead><tr><th class="num">#</th><th>${de.cols.shooter}</th><th>${de.cols.status}</th><th class="num">${de.cols.starts}</th><th class="num">${de.cols.avgSeason}</th></tr></thead><tbody>${body}</tbody>`;

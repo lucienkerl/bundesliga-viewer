@@ -26,6 +26,12 @@ describe('route', () => {
     expect(r).toEqual({ discipline: 'luftpistole', slug: '1-bl-sued', view: 'teams', param: 'SGi Ludwigsburg' });
     expect(buildHash(r)).toBe('#/luftpistole/1-bl-sued/teams/SGi%20Ludwigsburg');
   });
+  it('carries a shooter in the shooter view only', () => {
+    const r = parseHash('#/luftpistole/1-bl-sued/schuetzen/Sgi%20Waldenburg/Backes%2C%20Tobias');
+    expect(r).toEqual({ discipline: 'luftpistole', slug: '1-bl-sued', view: 'schuetzen', param: 'Sgi Waldenburg', shooter: 'Backes, Tobias' });
+    expect(buildHash(r)).toBe('#/luftpistole/1-bl-sued/schuetzen/Sgi%20Waldenburg/Backes%2C%20Tobias');
+    expect(parseHash('#/luftpistole/1-bl-sued/teams/X/Y').shooter).toBeUndefined();
+  });
   it('falls back for unknown hashes and views', () => {
     expect(parseHash('#/foo/bar').slug).toBe('1-bl-sued');
     expect(parseHash('#/luftgewehr/1-bl-nord/xyz').view).toBe('tage');

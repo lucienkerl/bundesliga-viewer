@@ -82,6 +82,7 @@ export const de = {
     none: 'Noch keine Ergebnisse.',
     hint: 'Einen Namen antippen zeigt alle Duelle mit Gegner und Ringen.',
     notSet: 'nicht gesetzt',
+    openDuels: 'Alle Duelle dieses Schützen anzeigen',
     won: 'Punkt geholt',
     lost: 'Punkt abgegeben',
     note: 'Punkte = gewonnene Einzelduelle. Einsätze zählen nur entschiedene Duelle, ein laufender Wettkampf kommt erst nach dem letzten Schuss dazu. Ø Ringe nur aus Einsätzen mit allen vier Serien. Schützen werden je Team gezählt.',

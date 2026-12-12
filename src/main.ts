@@ -11,7 +11,7 @@ import { teamLogo } from './lib/logo';
 import { renderDays } from './views/days';
 import { matchKey, type UiState } from './views/state';
 import { renderTable } from './views/table';
-import { renderShooters } from './views/shooters';
+import { renderShooters, shooterKey } from './views/shooters';
 import { renderTeams } from './views/teams';
 
 const app = document.getElementById('app')!;
@@ -52,6 +52,8 @@ async function navigate(): Promise<void> {
     route = { ...DEFAULT_ROUTE, discipline: ref.discipline, slug: ref.slug };
   }
   remember(ref.id);
+  const focus = route.view === 'schuetzen' && route.param && route.shooter ? shooterKey({ team: route.param, name: route.shooter }) : null;
+  if (focus) ui.open.add(focus);
   error = null;
   if (data?.league.id !== ref.id) {
     data = null;
@@ -63,6 +65,7 @@ async function navigate(): Promise<void> {
     }
   }
   render();
+  if (focus) document.querySelector(`[data-shooter="${CSS.escape(focus)}"]`)?.scrollIntoView({ block: 'center' });
 }
 
 function header(): string {
@@ -145,7 +148,7 @@ app.addEventListener('change', (ev) => {
     const [discipline, slug] = el.value.split('/');
     location.hash = buildHash({ discipline: discipline as Route['discipline'], slug: slug ?? '', view: route.view === 'teams' ? 'tabelle' : route.view, param: null });
   } else if (el.dataset.action === 'shooter-team') {
-    location.hash = buildHash({ ...route, view: 'schuetzen', param: el.value || null });
+    location.hash = buildHash({ ...route, view: 'schuetzen', param: el.value || null, shooter: null });
   } else if (el.dataset.action === 'team') {
     location.hash = buildHash({ ...route, view: 'teams', param: el.value });
   }

@@ -11,7 +11,8 @@ const primary: Record<ShooterSort, (s: ShooterStats) => number> = {
   average: (s) => s.average ?? -1,
 };
 
-const shooterKey = (s: ShooterStats): string => `sh|${s.team}|${s.name}`;
+/** Key of a shooter's expanded duel list in `UiState.open`, also the row's `data-key`. */
+export const shooterKey = (s: Pick<ShooterStats, 'team' | 'name'>): string => `sh|${s.team}|${s.name}`;
 
 function renderDuels(s: ShooterStats): string {
   const line = (d: Duel) => {
@@ -57,7 +58,8 @@ export function renderShooters(ctx: ViewContext): string {
       const key2 = shooterKey(s);
       const open = ui.open.has(key2);
       const detail = open ? `<tr class="duel-row"><td colspan="6">${renderDuels(s)}</td></tr>` : '';
-      return `<tr class="shooter ${open ? 'open' : ''}"><td class="num dim">${rank}</td><td><button class="who" data-action="toggle" data-key="${esc(key2)}" aria-expanded="${open}"><span class="caret">${open ? '▾' : '▸'}</span><span class="strong">${esc(s.name)}</span></button>${teamCell}</td>
+      const focus = route.shooter === s.name && route.param === s.team;
+      return `<tr class="shooter ${open ? 'open' : ''} ${focus ? 'focus' : ''}" data-shooter="${esc(key2)}"><td class="num dim">${rank}</td><td><button class="who" data-action="toggle" data-key="${esc(key2)}" aria-expanded="${open}"><span class="caret">${open ? '▾' : '▸'}</span><span class="strong">${esc(s.name)}</span></button>${teamCell}</td>
         <td class="num">${s.starts}</td><td class="num strong">${s.points}${so}</td><td class="num">${percent(winRate(s))}</td>
         <td class="num">${s.average === null ? '–' : avg(s.average)}</td></tr>${detail}`;
     })
