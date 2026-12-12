@@ -10,8 +10,8 @@
   {
    "rank": 1,
    "team": "Sp.Sch.St.Seb.Pier2000",
-   "singlePoints": "31:4",
-   "teamPoints": "14:0"
+   "singlePoints": "34:6",
+   "teamPoints": "16:0"
   },
   {
    "rank": 2,
@@ -28,8 +28,8 @@
   {
    "rank": 4,
    "team": "1. BSGi zu Oelsnitz/Vogtland",
-   "singlePoints": "19:16",
-   "teamPoints": "10:4"
+   "singlePoints": "21:19",
+   "teamPoints": "10:6"
   },
   {
    "rank": 5,
@@ -52,7 +52,7 @@
   {
    "rank": 8,
    "team": "SV Falke Dasbach",
-   "singlePoints": "17:23",
+   "singlePoints": "16:24",
    "teamPoints": "6:10"
   },
   {
@@ -76,7 +76,7 @@
   {
    "rank": 12,
    "team": "SV Lindwedel",
-   "singlePoints": "15:25",
+   "singlePoints": "16:24",
    "teamPoints": "4:12"
   }
  ],
@@ -6496,146 +6496,146 @@
        "time": "15:00",
        "home": "Sp.Sch.St.Seb.Pier2000",
        "away": "1. BSGi zu Oelsnitz/Vogtland",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1308,
+       "awayRings": 1308,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Rostamiyan, Haniyeh",
+          "total": 286,
           "series": [
-           0,
-           0,
-           0,
+           93,
+           95,
+           98,
            0
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Grießbach, Yannic",
+          "total": 381,
           "series": [
-           0,
-           0,
-           0,
-           0
+           95,
+           96,
+           96,
+           94
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Kremser, Markus",
+          "total": 284,
           "series": [
-           0,
-           0,
-           0,
+           95,
+           95,
+           94,
            0
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Eichel, Enrico",
+          "total": 189,
           "series": [
-           0,
-           0,
+           94,
+           95,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Januszek, Robin",
+          "total": 280,
           "series": [
-           0,
-           0,
-           0,
+           94,
+           91,
+           95,
            0
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Hirte, Henry",
+          "total": 277,
           "series": [
-           0,
-           0,
-           0,
+           91,
+           95,
+           91,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Kaulen, Tobias",
+          "total": 278,
           "series": [
-           0,
-           0,
-           0,
+           92,
+           93,
+           93,
            0
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Krieger, Norman",
+          "total": 188,
           "series": [
-           0,
-           0,
+           94,
+           94,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Verbist, Shane",
+          "total": 180,
           "series": [
-           0,
-           0,
+           91,
+           89,
            0,
            0
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Stephan, Ronny",
+          "total": 273,
           "series": [
-           0,
-           0,
-           0,
+           88,
+           94,
+           91,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -6950,32 +6950,32 @@
        "time": "15:00",
        "home": "SV Falke Dasbach",
        "away": "SV Lindwedel",
-       "homeRings": 821,
-       "awayRings": 842,
-       "homePoints": 1,
-       "awayPoints": 4,
+       "homeRings": 1282,
+       "awayRings": 1487,
+       "homePoints": 0,
+       "awayPoints": 5,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": null,
-          "total": 181,
+          "total": 276,
           "series": [
            93,
            88,
-           0,
+           95,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": null,
-          "total": 185,
+          "total": 279,
           "series": [
            90,
            95,
-           0,
+           94,
            0
           ],
           "shootOff": null
@@ -6987,22 +6987,22 @@
          "position": 2,
          "home": {
           "name": null,
-          "total": 186,
+          "total": 275,
           "series": [
            96,
            90,
-           0,
+           89,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": null,
-          "total": 188,
+          "total": 279,
           "series": [
            93,
            95,
-           0,
+           91,
            0
           ],
           "shootOff": null
@@ -7014,10 +7014,10 @@
          "position": 3,
          "home": {
           "name": null,
-          "total": 91,
+          "total": 185,
           "series": [
            91,
-           0,
+           94,
            0,
            0
           ],
@@ -7025,11 +7025,11 @@
          },
          "away": {
           "name": null,
-          "total": 189,
+          "total": 279,
           "series": [
            94,
            95,
-           0,
+           90,
            0
           ],
           "shootOff": null
@@ -7041,50 +7041,50 @@
          "position": 4,
          "home": {
           "name": null,
-          "total": 183,
+          "total": 274,
           "series": [
            93,
            90,
-           0,
+           91,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": null,
-          "total": 93,
+          "total": 278,
           "series": [
            93,
-           0,
-           0,
+           95,
+           90,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": null,
-          "total": 180,
+          "total": 272,
           "series": [
            92,
            88,
-           0,
+           92,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": null,
-          "total": 187,
+          "total": 372,
           "series": [
            93,
            94,
-           0,
-           0
+           92,
+           93
           ],
           "shootOff": null
          },
@@ -10156,7 +10156,7 @@
        0,
        0,
        0,
-       0,
+       286,
        0,
        0,
        0
@@ -10216,7 +10216,7 @@
        376,
        379,
        380,
-       0,
+       284,
        0,
        0,
        0
@@ -10236,7 +10236,7 @@
        377,
        383,
        376,
-       0,
+       280,
        0,
        0,
        0
@@ -10256,7 +10256,7 @@
        0,
        376,
        369,
-       0,
+       278,
        0,
        0,
        0
@@ -10296,7 +10296,7 @@
        370,
        369,
        0,
-       0,
+       180,
        0,
        0,
        0
@@ -10827,7 +10827,7 @@
        380,
        376,
        385,
-       0,
+       381,
        0,
        0,
        0
@@ -10847,7 +10847,7 @@
        373,
        369,
        372,
-       0,
+       189,
        0,
        0,
        0
@@ -10887,7 +10887,7 @@
        366,
        365,
        372,
-       0,
+       277,
        0,
        0,
        0
@@ -10907,7 +10907,7 @@
        359,
        0,
        0,
-       0,
+       188,
        0,
        0,
        0
@@ -10977,7 +10977,7 @@
       "rank": 9,
       "name": "Stephan, Ronny",
       "foreign": null,
-      "status": "E",
+      "status": "F",
       "startAverage": 357.5,
       "results": [
        0,
@@ -10987,7 +10987,7 @@
        0,
        0,
        0,
-       0,
+       273,
        0,
        0,
        0
