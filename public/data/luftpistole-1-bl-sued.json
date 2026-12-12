@@ -57,15 +57,15 @@
   },
   {
    "rank": 9,
-   "team": "Edelweiß Scheuring",
-   "singlePoints": "13:22",
-   "teamPoints": "4:10"
+   "team": "SV Hubertus Hitzhofen-Oberzell",
+   "singlePoints": "17:22",
+   "teamPoints": "4:12"
   },
   {
    "rank": 10,
-   "team": "SV Hubertus Hitzhofen-Oberzell",
-   "singlePoints": "14:21",
-   "teamPoints": "2:12"
+   "team": "Edelweiß Scheuring",
+   "singlePoints": "14:25",
+   "teamPoints": "4:12"
   },
   {
    "rank": 11,
@@ -6950,19 +6950,19 @@
        "time": "15:00",
        "home": "SV Hubertus Hitzhofen-Oberzell",
        "away": "Edelweiß Scheuring",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 376,
+       "awayRings": 281,
+       "homePoints": 3,
+       "awayPoints": 1,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Bres, Klaudia",
-          "total": 0,
+          "total": 96,
           "series": [
-           0,
+           96,
            0,
            0,
            0
@@ -6971,9 +6971,9 @@
          },
          "away": {
           "name": "Probst, David",
-          "total": 0,
+          "total": 96,
           "series": [
-           0,
+           96,
            0,
            0,
            0
@@ -6987,9 +6987,9 @@
          "position": 2,
          "home": {
           "name": "Fröhlich, Paul",
-          "total": 0,
+          "total": 93,
           "series": [
-           0,
+           93,
            0,
            0,
            0
@@ -7007,16 +7007,16 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Strubel, Nils",
-          "total": 0,
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
@@ -7034,7 +7034,7 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
@@ -7052,9 +7052,9 @@
          },
          "away": {
           "name": "Deroni, Sascha",
-          "total": 0,
+          "total": 94,
           "series": [
-           0,
+           94,
            0,
            0,
            0
@@ -7062,15 +7062,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Negler, Stefan",
-          "total": 0,
+          "total": 92,
           "series": [
-           0,
+           92,
            0,
            0,
            0
@@ -7079,16 +7079,16 @@
          },
          "away": {
           "name": "Hirmer, Stefan",
-          "total": 0,
+          "total": 91,
           "series": [
-           0,
+           91,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -10947,7 +10947,7 @@
        383,
        0,
        0,
-       0,
+       93,
        0,
        0,
        0
@@ -10967,7 +10967,7 @@
        383,
        377,
        383,
-       0,
+       95,
        0,
        0,
        0
@@ -11007,7 +11007,7 @@
        371,
        373,
        381,
-       0,
+       95,
        0,
        0,
        0
@@ -11107,7 +11107,7 @@
        0,
        0,
        0,
-       0,
+       89,
        0,
        0,
        0
@@ -11224,7 +11224,7 @@
        0,
        378,
        379,
-       0,
+       90,
        0,
        0,
        0
@@ -11264,7 +11264,7 @@
        0,
        381,
        378,
-       0,
+       97,
        0,
        0,
        0
@@ -11284,7 +11284,7 @@
        368,
        0,
        0,
-       0,
+       95,
        0,
        0,
        0
@@ -11304,7 +11304,7 @@
        377,
        370,
        371,
-       0,
+       94,
        0,
        0,
        0
@@ -11324,7 +11324,7 @@
        0,
        372,
        374,
-       0,
+       92,
        0,
        0,
        0
@@ -12174,6 +12174,243 @@
    }
   },
   {
+   "name": "SV Hubertus Hitzhofen-Oberzell",
+   "setlist": {
+    "updatedAt": "2026-11-29T14:43",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Bres, Klaudia",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 383,
+      "results": [
+       380,
+       386,
+       0,
+       0,
+       0,
+       0,
+       0,
+       96,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Mastrovalerio, Matteo",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 380,
+      "results": [
+       0,
+       0,
+       385,
+       381,
+       379,
+       379,
+       376,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Fröhlich, Paul",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 377.2,
+      "results": [
+       0,
+       0,
+       377,
+       378,
+       375,
+       380,
+       376,
+       93,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Kral, Daniel",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 373.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Strubel, Nils",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 371.43,
+      "results": [
+       374,
+       371,
+       366,
+       367,
+       379,
+       370,
+       373,
+       186,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Gruber, Kilian",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 368.75,
+      "results": [
+       0,
+       374,
+       0,
+       367,
+       0,
+       370,
+       364,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Negler, Stefan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 366,
+      "results": [
+       366,
+       369,
+       361,
+       370,
+       366,
+       361,
+       369,
+       92,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Ocker, Tabea",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 366,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Klingler, Stephan",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 364,
+      "results": [
+       365,
+       363,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Pirkl, Johannes",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 362,
+      "results": [
+       366,
+       0,
+       0,
+       0,
+       358,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Paul, Sarah",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 355,
+      "results": [
+       0,
+       0,
+       355,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/8A0D4865-E2D0-4908-A29C-C2DDF86F1E82/3038",
+   "club": {
+    "name": "SV Hubertus Hitzhofen/Oberzell",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Florianweg 1",
+    "city": "85122 Hitzhofen",
+    "website": "https://hubertus-hitzhofen-oberzell.de",
+    "logo": "logos/324A6FE2-A275-4C76-9142-078703E1AA3F.webp"
+   }
+  },
+  {
    "name": "Edelweiß Scheuring",
    "setlist": {
     "updatedAt": "2026-11-29T14:43",
@@ -12192,7 +12429,7 @@
        370,
        0,
        0,
-       0,
+       96,
        0,
        0,
        0
@@ -12232,7 +12469,7 @@
        375,
        370,
        0,
-       0,
+       95,
        0,
        0,
        0
@@ -12332,7 +12569,7 @@
        366,
        0,
        377,
-       0,
+       94,
        0,
        0,
        0
@@ -12352,7 +12589,7 @@
        366,
        367,
        366,
-       0,
+       91,
        0,
        0,
        0
@@ -12368,243 +12605,6 @@
     "city": "86937 Scheuring",
     "website": "https://www.edelweiss-scheuring.de",
     "logo": "logos/344D365C-83B0-41B0-8451-20AC8A6488F9.webp"
-   }
-  },
-  {
-   "name": "SV Hubertus Hitzhofen-Oberzell",
-   "setlist": {
-    "updatedAt": "2026-11-29T14:43",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Bres, Klaudia",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 383,
-      "results": [
-       380,
-       386,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Mastrovalerio, Matteo",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 380,
-      "results": [
-       0,
-       0,
-       385,
-       381,
-       379,
-       379,
-       376,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Fröhlich, Paul",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 377.2,
-      "results": [
-       0,
-       0,
-       377,
-       378,
-       375,
-       380,
-       376,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Kral, Daniel",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 373.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Strubel, Nils",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 371.43,
-      "results": [
-       374,
-       371,
-       366,
-       367,
-       379,
-       370,
-       373,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Gruber, Kilian",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 368.75,
-      "results": [
-       0,
-       374,
-       0,
-       367,
-       0,
-       370,
-       364,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Negler, Stefan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 366,
-      "results": [
-       366,
-       369,
-       361,
-       370,
-       366,
-       361,
-       369,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Ocker, Tabea",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 366,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Klingler, Stephan",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 364,
-      "results": [
-       365,
-       363,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Pirkl, Johannes",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 362,
-      "results": [
-       366,
-       0,
-       0,
-       0,
-       358,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Paul, Sarah",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 355,
-      "results": [
-       0,
-       0,
-       355,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/8A0D4865-E2D0-4908-A29C-C2DDF86F1E82/3038",
-   "club": {
-    "name": "SV Hubertus Hitzhofen/Oberzell",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Florianweg 1",
-    "city": "85122 Hitzhofen",
-    "website": "https://hubertus-hitzhofen-oberzell.de",
-    "logo": "logos/324A6FE2-A275-4C76-9142-078703E1AA3F.webp"
    }
   },
   {
