@@ -21,21 +21,21 @@
   },
   {
    "rank": 3,
+   "team": "FSG Kempten 1",
+   "singlePoints": "27:13",
+   "teamPoints": "14:2"
+  },
+  {
+   "rank": 4,
    "team": "Sgi Waldenburg",
    "singlePoints": "25:10",
    "teamPoints": "12:2"
   },
   {
-   "rank": 4,
-   "team": "FSG Kempten 1",
-   "singlePoints": "25:14",
-   "teamPoints": "12:4"
-  },
-  {
    "rank": 5,
    "team": "SGi Ludwigsburg",
-   "singlePoints": "22:17",
-   "teamPoints": "10:6"
+   "singlePoints": "21:19",
+   "teamPoints": "8:8"
   },
   {
    "rank": 6,
@@ -52,7 +52,7 @@
   {
    "rank": 8,
    "team": "Edelweiß Scheuring",
-   "singlePoints": "16:24",
+   "singlePoints": "17:23",
    "teamPoints": "6:10"
   },
   {
@@ -70,7 +70,7 @@
   {
    "rank": 11,
    "team": "SV Hubertus Hitzhofen-Oberzell",
-   "singlePoints": "16:24",
+   "singlePoints": "15:25",
    "teamPoints": "2:14"
   },
   {
@@ -6496,10 +6496,10 @@
        "time": "15:00",
        "home": "FSG Kempten 1",
        "away": "SGi Ludwigsburg",
-       "homeRings": 1494,
-       "awayRings": 1403,
-       "homePoints": 1,
-       "awayPoints": 3,
+       "homeRings": 1869,
+       "awayRings": 1868,
+       "homePoints": 3,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
@@ -6517,12 +6517,12 @@
          },
          "away": {
           "name": "Zechmeister, Richard",
-          "total": 280,
+          "total": 375,
           "series": [
            90,
            96,
            94,
-           0
+           95
           ],
           "shootOff": null
          },
@@ -6533,50 +6533,77 @@
          "position": 2,
          "home": {
           "name": "Heise, Michael",
-          "total": 277,
+          "total": 372,
           "series": [
            95,
            91,
            91,
-           0
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Miklis, André",
-          "total": 282,
+          "total": 371,
           "series": [
            97,
            93,
            92,
-           0
+           89
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Heise, Andreas",
-          "total": 280,
+          "total": 375,
           "series": [
            95,
            92,
            93,
-           0
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schmidt, Florian Daniel",
-          "total": 282,
+          "total": 374,
           "series": [
            95,
            94,
            93,
-           0
+           92
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Rinn, Marcel",
+          "total": 376,
+          "series": [
+           95,
+           94,
+           95,
+           92
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Hlousek, Julia",
+          "total": 381,
+          "series": [
+           94,
+           94,
+           96,
+           97
           ],
           "shootOff": null
          },
@@ -6584,53 +6611,26 @@
          "awayPoint": 1
         },
         {
-         "position": 4,
-         "home": {
-          "name": "Rinn, Marcel",
-          "total": 284,
-          "series": [
-           95,
-           94,
-           95,
-           0
-          ],
-          "shootOff": null
-         },
-         "away": {
-          "name": "Hlousek, Julia",
-          "total": 284,
-          "series": [
-           94,
-           94,
-           96,
-           0
-          ],
-          "shootOff": null
-         },
-         "homePoint": 0,
-         "awayPoint": 0
-        },
-        {
          "position": 5,
          "home": {
           "name": "Behl, Ralf",
-          "total": 272,
+          "total": 365,
           "series": [
            89,
            92,
            91,
-           0
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kerl, Lucien",
-          "total": 275,
+          "total": 367,
           "series": [
            92,
            90,
            93,
-           0
+           92
           ],
           "shootOff": null
          },
@@ -6653,7 +6653,7 @@
         {
          "position": 1,
          "home": {
-          "name": null,
+          "name": "Korn, Sören",
           "total": 0,
           "series": [
            0,
@@ -6664,7 +6664,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Walter, Robin",
           "total": 0,
           "series": [
            0,
@@ -6680,7 +6680,7 @@
         {
          "position": 2,
          "home": {
-          "name": null,
+          "name": "Demierre, Steve",
           "total": 0,
           "series": [
            0,
@@ -6691,7 +6691,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Baumeister, Eduard",
           "total": 0,
           "series": [
            0,
@@ -6707,7 +6707,7 @@
         {
          "position": 3,
          "home": {
-          "name": null,
+          "name": "Heyer, Philip",
           "total": 0,
           "series": [
            0,
@@ -6718,7 +6718,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Fries, Hugo",
           "total": 0,
           "series": [
            0,
@@ -6734,7 +6734,7 @@
         {
          "position": 4,
          "home": {
-          "name": null,
+          "name": "Reitz, Sandra",
           "total": 0,
           "series": [
            0,
@@ -6745,7 +6745,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Kudrya, Serhiy",
           "total": 0,
           "series": [
            0,
@@ -6761,7 +6761,7 @@
         {
          "position": 5,
          "home": {
-          "name": null,
+          "name": "Raabe, Martin",
           "total": 0,
           "series": [
            0,
@@ -6772,7 +6772,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Wußler, Marco",
           "total": 0,
           "series": [
            0,
@@ -6950,33 +6950,33 @@
        "time": "15:00",
        "home": "SV Hubertus Hitzhofen-Oberzell",
        "away": "Edelweiß Scheuring",
-       "homeRings": 1671,
-       "awayRings": 1588,
-       "homePoints": 2,
-       "awayPoints": 3,
+       "homeRings": 1858,
+       "awayRings": 1872,
+       "homePoints": 1,
+       "awayPoints": 4,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Bres, Klaudia",
-          "total": 288,
+          "total": 382,
           "series": [
            96,
            97,
            95,
-           0
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Probst, David",
-          "total": 284,
+          "total": 380,
           "series": [
            96,
            93,
            95,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -6987,23 +6987,23 @@
          "position": 2,
          "home": {
           "name": "Fröhlich, Paul",
-          "total": 281,
+          "total": 374,
           "series": [
            93,
            96,
            92,
-           0
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Ranzinger, Philipp",
-          "total": 283,
+          "total": 376,
           "series": [
            95,
            96,
            92,
-           0
+           93
           ],
           "shootOff": null
          },
@@ -7025,17 +7025,17 @@
          },
          "away": {
           "name": "Baamann, Theresia",
-          "total": 274,
+          "total": 369,
           "series": [
            90,
            94,
            90,
-           0
+           95
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 4,
@@ -10612,6 +10612,243 @@
    }
   },
   {
+   "name": "FSG Kempten 1",
+   "setlist": {
+    "updatedAt": "2026-12-10T20:17",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Gampierakis, Georgios",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 382.33,
+      "results": [
+       0,
+       0,
+       383,
+       381,
+       383,
+       0,
+       0,
+       381,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Heise, Michael",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 379.71,
+      "results": [
+       384,
+       382,
+       374,
+       375,
+       383,
+       377,
+       383,
+       372,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Fait, Alessandra",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 379,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       377,
+       381,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Heise, Andreas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 375.57,
+      "results": [
+       372,
+       382,
+       376,
+       374,
+       371,
+       373,
+       381,
+       375,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Rinn, Marcel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 375.17,
+      "results": [
+       370,
+       0,
+       378,
+       375,
+       380,
+       375,
+       373,
+       376,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Bechter, Manfred",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 374.5,
+      "results": [
+       376,
+       373,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Veser, Adrian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 372.5,
+      "results": [
+       373,
+       370,
+       0,
+       371,
+       378,
+       369,
+       374,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Faulkner, Emilia",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 371,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Behl, Ralf",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 368.5,
+      "results": [
+       0,
+       373,
+       364,
+       0,
+       0,
+       0,
+       0,
+       365,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Schwarzer, Dominik",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 356.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Heilgemeier, Manuel",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/CA033B7E-7385-449A-8544-C05A5FDB63B5/3038",
+   "club": {
+    "name": "Kgl.priv.FSG 1466 Kempten",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Lindauer Str. 173",
+    "city": "87435 Kempten",
+    "website": null,
+    "logo": "logos/DB03E928-102F-42F3-8D9B-7C5439E4E659.webp"
+   }
+  },
+  {
    "name": "Sgi Waldenburg",
    "setlist": {
     "updatedAt": "2026-11-29T14:43",
@@ -10929,243 +11166,6 @@
    }
   },
   {
-   "name": "FSG Kempten 1",
-   "setlist": {
-    "updatedAt": "2026-12-10T20:17",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Gampierakis, Georgios",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 382.33,
-      "results": [
-       0,
-       0,
-       383,
-       381,
-       383,
-       0,
-       0,
-       381,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Heise, Michael",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 379.71,
-      "results": [
-       384,
-       382,
-       374,
-       375,
-       383,
-       377,
-       383,
-       277,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Fait, Alessandra",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 379,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       377,
-       381,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Heise, Andreas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 375.57,
-      "results": [
-       372,
-       382,
-       376,
-       374,
-       371,
-       373,
-       381,
-       280,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Rinn, Marcel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 375.17,
-      "results": [
-       370,
-       0,
-       378,
-       375,
-       380,
-       375,
-       373,
-       284,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Bechter, Manfred",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 374.5,
-      "results": [
-       376,
-       373,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Veser, Adrian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 372.5,
-      "results": [
-       373,
-       370,
-       0,
-       371,
-       378,
-       369,
-       374,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Faulkner, Emilia",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 371,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Behl, Ralf",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 368.5,
-      "results": [
-       0,
-       373,
-       364,
-       0,
-       0,
-       0,
-       0,
-       272,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Schwarzer, Dominik",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 356.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Heilgemeier, Manuel",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/CA033B7E-7385-449A-8544-C05A5FDB63B5/3038",
-   "club": {
-    "name": "Kgl.priv.FSG 1466 Kempten",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Lindauer Str. 173",
-    "city": "87435 Kempten",
-    "website": null,
-    "logo": "logos/DB03E928-102F-42F3-8D9B-7C5439E4E659.webp"
-   }
-  },
-  {
    "name": "SGi Ludwigsburg",
    "setlist": {
     "updatedAt": "2026-11-29T14:43",
@@ -11264,7 +11264,7 @@
        0,
        381,
        378,
-       282,
+       371,
        0,
        0,
        0
@@ -11284,7 +11284,7 @@
        368,
        0,
        0,
-       282,
+       374,
        0,
        0,
        0
@@ -11324,7 +11324,7 @@
        0,
        372,
        374,
-       275,
+       367,
        0,
        0,
        0
@@ -11708,7 +11708,7 @@
       "rank": 4,
       "name": "Demierre, Steve",
       "foreign": "A",
-      "status": "E",
+      "status": "F",
       "startAverage": 376,
       "results": [
        0,
@@ -11915,7 +11915,7 @@
        370,
        0,
        0,
-       284,
+       380,
        0,
        0,
        0
@@ -11955,7 +11955,7 @@
        375,
        370,
        0,
-       283,
+       376,
        0,
        0,
        0
@@ -11975,7 +11975,7 @@
        369,
        373,
        379,
-       274,
+       369,
        0,
        0,
        0
@@ -12626,7 +12626,7 @@
        375,
        380,
        376,
-       281,
+       374,
        0,
        0,
        0

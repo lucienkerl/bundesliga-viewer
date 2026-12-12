@@ -6496,8 +6496,8 @@
        "time": "15:00",
        "home": "Sp.Sch.St.Seb.Pier2000",
        "away": "1. BSGi zu Oelsnitz/Vogtland",
-       "homeRings": 1308,
-       "awayRings": 1308,
+       "homeRings": 1866,
+       "awayRings": 1871,
        "homePoints": 3,
        "awayPoints": 2,
        "played": true,
@@ -6506,12 +6506,12 @@
          "position": 1,
          "home": {
           "name": "Rostamiyan, Haniyeh",
-          "total": 286,
+          "total": 382,
           "series": [
            93,
            95,
            98,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -6526,30 +6526,30 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Kremser, Markus",
-          "total": 284,
+          "total": 381,
           "series": [
            95,
            95,
            94,
-           0
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Eichel, Enrico",
-          "total": 189,
+          "total": 379,
           "series": [
            94,
            95,
-           0,
-           0
+           97,
+           93
           ],
           "shootOff": null
          },
@@ -6560,23 +6560,23 @@
          "position": 3,
          "home": {
           "name": "Januszek, Robin",
-          "total": 280,
+          "total": 373,
           "series": [
            94,
            91,
            95,
-           0
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hirte, Henry",
-          "total": 277,
+          "total": 369,
           "series": [
            91,
            95,
            91,
-           0
+           92
           ],
           "shootOff": null
          },
@@ -6587,50 +6587,50 @@
          "position": 4,
          "home": {
           "name": "Kaulen, Tobias",
-          "total": 278,
+          "total": 369,
           "series": [
            92,
            93,
            93,
-           0
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Krieger, Norman",
-          "total": 188,
+          "total": 378,
           "series": [
            94,
            94,
-           0,
-           0
+           96,
+           94
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Verbist, Shane",
-          "total": 180,
+          "total": 361,
           "series": [
            91,
            89,
-           0,
-           0
+           91,
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Stephan, Ronny",
-          "total": 273,
+          "total": 364,
           "series": [
            88,
            94,
            91,
-           0
+           91
           ],
           "shootOff": null
          },
@@ -6950,8 +6950,8 @@
        "time": "15:00",
        "home": "SV Falke Dasbach",
        "away": "SV Lindwedel",
-       "homeRings": 1282,
-       "awayRings": 1487,
+       "homeRings": 1841,
+       "awayRings": 1861,
        "homePoints": 0,
        "awayPoints": 5,
        "played": true,
@@ -6960,23 +6960,23 @@
          "position": 1,
          "home": {
           "name": null,
-          "total": 276,
+          "total": 370,
           "series": [
            93,
            88,
            95,
-           0
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": null,
-          "total": 279,
+          "total": 373,
           "series": [
            90,
            95,
            94,
-           0
+           94
           ],
           "shootOff": null
          },
@@ -6987,23 +6987,23 @@
          "position": 2,
          "home": {
           "name": null,
-          "total": 275,
+          "total": 369,
           "series": [
            96,
            90,
            89,
-           0
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": null,
-          "total": 279,
+          "total": 370,
           "series": [
            93,
            95,
            91,
-           0
+           91
           ],
           "shootOff": null
          },
@@ -7014,23 +7014,23 @@
          "position": 3,
          "home": {
           "name": null,
-          "total": 185,
+          "total": 369,
           "series": [
            91,
            94,
-           0,
-           0
+           90,
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": null,
-          "total": 279,
+          "total": 374,
           "series": [
            94,
            95,
            90,
-           0
+           95
           ],
           "shootOff": null
          },
@@ -7041,23 +7041,23 @@
          "position": 4,
          "home": {
           "name": null,
-          "total": 274,
+          "total": 368,
           "series": [
            93,
            90,
            91,
-           0
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": null,
-          "total": 278,
+          "total": 372,
           "series": [
            93,
            95,
            90,
-           0
+           94
           ],
           "shootOff": null
          },
@@ -7068,12 +7068,12 @@
          "position": 5,
          "home": {
           "name": null,
-          "total": 272,
+          "total": 365,
           "series": [
            92,
            88,
            92,
-           0
+           93
           ],
           "shootOff": null
          },
@@ -10156,7 +10156,7 @@
        0,
        0,
        0,
-       286,
+       382,
        0,
        0,
        0
@@ -10216,7 +10216,7 @@
        376,
        379,
        380,
-       284,
+       381,
        0,
        0,
        0
@@ -10236,7 +10236,7 @@
        377,
        383,
        376,
-       280,
+       373,
        0,
        0,
        0
@@ -10256,7 +10256,7 @@
        0,
        376,
        369,
-       278,
+       369,
        0,
        0,
        0
@@ -10296,7 +10296,7 @@
        370,
        369,
        0,
-       180,
+       361,
        0,
        0,
        0
@@ -10847,7 +10847,7 @@
        373,
        369,
        372,
-       189,
+       379,
        0,
        0,
        0
@@ -10887,7 +10887,7 @@
        366,
        365,
        372,
-       277,
+       369,
        0,
        0,
        0
@@ -10907,7 +10907,7 @@
        359,
        0,
        0,
-       188,
+       378,
        0,
        0,
        0
@@ -10987,7 +10987,7 @@
        0,
        0,
        0,
-       273,
+       364,
        0,
        0,
        0
