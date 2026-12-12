@@ -10,7 +10,7 @@
   {
    "rank": 1,
    "team": "SV Kelheim-Gmünd",
-   "singlePoints": "29:11",
+   "singlePoints": "30:10",
    "teamPoints": "16:0"
   },
   {
@@ -58,7 +58,7 @@
   {
    "rank": 9,
    "team": "HSG München",
-   "singlePoints": "15:25",
+   "singlePoints": "14:26",
    "teamPoints": "4:12"
   },
   {
@@ -6644,8 +6644,8 @@
        "time": "16:30",
        "home": "SSG RWS Fürth",
        "away": "KKS Hambrücken",
-       "homeRings": 1400,
-       "awayRings": 1406,
+       "homeRings": 1865,
+       "awayRings": 1879,
        "homePoints": 2,
        "awayPoints": 3,
        "played": true,
@@ -6654,23 +6654,23 @@
          "position": 1,
          "home": {
           "name": "Korn, Sören",
-          "total": 289,
+          "total": 383,
           "series": [
            96,
            97,
            96,
-           0
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Walter, Robin",
-          "total": 292,
+          "total": 388,
           "series": [
            98,
            96,
            98,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -6681,25 +6681,25 @@
          "position": 2,
          "home": {
           "name": "Demierre, Steve",
-          "total": 285,
+          "total": 378,
           "series": [
            92,
            97,
            96,
-           0
+           93
           ],
-          "shootOff": null
+          "shootOff": 10
          },
          "away": {
           "name": "Baumeister, Eduard",
-          "total": 283,
+          "total": 378,
           "series": [
            95,
            93,
            95,
-           0
+           95
           ],
-          "shootOff": null
+          "shootOff": 9
          },
          "homePoint": 1,
          "awayPoint": 0
@@ -6708,23 +6708,23 @@
          "position": 3,
          "home": {
           "name": "Heyer, Philip",
-          "total": 272,
+          "total": 362,
           "series": [
            89,
            91,
            92,
-           0
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Fries, Hugo",
-          "total": 275,
+          "total": 366,
           "series": [
            94,
            88,
            93,
-           0
+           91
           ],
           "shootOff": null
          },
@@ -6735,23 +6735,23 @@
          "position": 4,
          "home": {
           "name": "Reitz, Sandra",
-          "total": 281,
+          "total": 377,
           "series": [
            93,
            94,
            94,
-           0
+           96
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kudrya, Serhiy",
-          "total": 278,
+          "total": 373,
           "series": [
            91,
            93,
            94,
-           0
+           95
           ],
           "shootOff": null
          },
@@ -6762,23 +6762,23 @@
          "position": 5,
          "home": {
           "name": "Raabe, Martin",
-          "total": 273,
+          "total": 365,
           "series": [
            92,
            91,
            90,
-           0
+           92
           ],
           "shootOff": null
          },
          "away": {
           "name": "Wußler, Marco",
-          "total": 278,
+          "total": 374,
           "series": [
            93,
            94,
            91,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -7098,22 +7098,22 @@
        "time": "16:30",
        "home": "HSG München",
        "away": "SV Kelheim-Gmünd",
-       "homeRings": 1381,
-       "awayRings": 1506,
-       "homePoints": 2,
-       "awayPoints": 3,
+       "homeRings": 1848,
+       "awayRings": 1877,
+       "homePoints": 1,
+       "awayPoints": 4,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Martin, Andreas",
-          "total": 280,
+          "total": 372,
           "series": [
            95,
            91,
            94,
-           0
+           92
           ],
           "shootOff": null
          },
@@ -7135,23 +7135,23 @@
          "position": 2,
          "home": {
           "name": "Duneva, Adiel",
-          "total": 189,
+          "total": 379,
           "series": [
            94,
            95,
-           0,
-           0
+           95,
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Karsch, Monika",
-          "total": 285,
+          "total": 380,
           "series": [
            97,
            95,
            93,
-           0
+           95
           ],
           "shootOff": null
          },
@@ -7173,39 +7173,39 @@
          },
          "away": {
           "name": "Weiß, Simon",
-          "total": 282,
+          "total": 375,
           "series": [
            88,
            96,
            98,
-           0
+           93
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Polischuk, Maria",
-          "total": 285,
+          "total": 381,
           "series": [
            96,
            96,
            93,
-           0
+           96
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schultheiß, Christoph",
-          "total": 283,
+          "total": 374,
           "series": [
            94,
            93,
            96,
-           0
+           91
           ],
           "shootOff": null
          },
@@ -7216,23 +7216,23 @@
          "position": 5,
          "home": {
           "name": "Schütt, Carsten",
-          "total": 265,
+          "total": 354,
           "series": [
            87,
            90,
            88,
-           0
+           89
           ],
           "shootOff": null
          },
          "away": {
           "name": "Neisinger, Susanne",
-          "total": 279,
+          "total": 371,
           "series": [
            90,
            95,
            94,
-           0
+           92
           ],
           "shootOff": null
          },
@@ -10236,7 +10236,7 @@
        382,
        379,
        378,
-       285,
+       380,
        0,
        0,
        0
@@ -10276,7 +10276,7 @@
        375,
        375,
        375,
-       282,
+       375,
        0,
        0,
        0
@@ -10296,7 +10296,7 @@
        375,
        378,
        378,
-       283,
+       374,
        0,
        0,
        0
@@ -10376,7 +10376,7 @@
        0,
        0,
        0,
-       279,
+       371,
        0,
        0,
        0
@@ -10877,7 +10877,7 @@
       "rank": 2,
       "name": "Tarhan, Sevval Ilayda",
       "foreign": "A",
-      "status": "E",
+      "status": "F",
       "startAverage": 382.5,
       "results": [
        0,
@@ -11441,7 +11441,7 @@
        383,
        384,
        385,
-       292,
+       388,
        0,
        0,
        0
@@ -11461,7 +11461,7 @@
        381,
        382,
        378,
-       283,
+       378,
        0,
        0,
        0
@@ -11481,7 +11481,7 @@
        371,
        377,
        377,
-       275,
+       366,
        0,
        0,
        0
@@ -11521,7 +11521,7 @@
        373,
        0,
        0,
-       278,
+       373,
        0,
        0,
        0
@@ -11601,7 +11601,7 @@
        0,
        376,
        367,
-       278,
+       374,
        0,
        0,
        0
@@ -11678,7 +11678,7 @@
        374,
        385,
        376,
-       289,
+       383,
        0,
        0,
        0
@@ -11718,7 +11718,7 @@
        0,
        0,
        0,
-       285,
+       378,
        0,
        0,
        0
@@ -11738,7 +11738,7 @@
        372,
        371,
        378,
-       272,
+       362,
        0,
        0,
        0
@@ -11758,7 +11758,7 @@
        0,
        375,
        377,
-       281,
+       377,
        0,
        0,
        0
@@ -11778,7 +11778,7 @@
        365,
        0,
        0,
-       273,
+       365,
        0,
        0,
        0
@@ -12192,7 +12192,7 @@
        375,
        376,
        380,
-       280,
+       372,
        0,
        0,
        0
@@ -12212,7 +12212,7 @@
        0,
        368,
        378,
-       189,
+       379,
        0,
        0,
        0
@@ -12252,7 +12252,7 @@
        380,
        370,
        361,
-       285,
+       381,
        0,
        0,
        0
@@ -12332,7 +12332,7 @@
        364,
        358,
        363,
-       265,
+       354,
        0,
        0,
        0
