@@ -22,8 +22,8 @@
   {
    "rank": 3,
    "team": "PSV Olympia Berlin",
-   "singlePoints": "25:15",
-   "teamPoints": "12:4"
+   "singlePoints": "24:16",
+   "teamPoints": "10:6"
   },
   {
    "rank": 4,
@@ -51,26 +51,26 @@
   },
   {
    "rank": 8,
-   "team": "SV Falke Dasbach",
+   "team": "SV Bassum von 1848",
    "singlePoints": "16:24",
    "teamPoints": "6:10"
   },
   {
    "rank": 9,
+   "team": "SV Falke Dasbach",
+   "singlePoints": "16:24",
+   "teamPoints": "6:10"
+  },
+  {
+   "rank": 10,
    "team": "SV Niedererbach",
    "singlePoints": "15:25",
    "teamPoints": "6:10"
   },
   {
-   "rank": 10,
+   "rank": 11,
    "team": "SV Lindwedel",
    "singlePoints": "16:24",
-   "teamPoints": "4:12"
-  },
-  {
-   "rank": 11,
-   "team": "SV Bassum von 1848",
-   "singlePoints": "15:25",
    "teamPoints": "4:12"
   },
   {
@@ -6792,33 +6792,33 @@
        "time": "18:00",
        "home": "PSV Olympia Berlin",
        "away": "SV Bassum von 1848",
-       "homeRings": 836,
-       "awayRings": 912,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 1572,
+       "awayRings": 1556,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Lamolle, Mathilde",
-          "total": 186,
+          "total": 280,
           "series": [
            94,
            92,
-           0,
+           94,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hoppe, Thomas",
-          "total": 187,
+          "total": 375,
           "series": [
            93,
            94,
-           0,
-           0
+           96,
+           92
           ],
           "shootOff": null
          },
@@ -6829,22 +6829,22 @@
          "position": 2,
          "home": {
           "name": "Knapik, Wojciech",
-          "total": 184,
+          "total": 370,
           "series": [
            94,
            90,
-           0,
-           0
+           93,
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Rother, Denis",
-          "total": 180,
+          "total": 268,
           "series": [
            91,
            89,
-           0,
+           88,
            0
           ],
           "shootOff": null
@@ -6856,49 +6856,49 @@
          "position": 3,
          "home": {
           "name": "Skeries, Michelle",
-          "total": 187,
+          "total": 282,
           "series": [
            96,
            91,
-           0,
+           95,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Michel, Pierre",
-          "total": 181,
+          "total": 360,
           "series": [
            90,
            91,
-           0,
-           0
+           89,
+           90
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Fijalkowski, Marc Leon",
-          "total": 91,
+          "total": 265,
           "series": [
            91,
-           0,
-           0,
+           84,
+           90,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Sandmann, Sascha",
-          "total": 182,
+          "total": 277,
           "series": [
            90,
            92,
-           0,
+           95,
            0
           ],
           "shootOff": null
@@ -6910,22 +6910,22 @@
          "position": 5,
          "home": {
           "name": "Eder, Josefin",
-          "total": 188,
+          "total": 375,
           "series": [
            94,
            94,
-           0,
-           0
+           93,
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Vollmer, Frederik",
-          "total": 182,
+          "total": 276,
           "series": [
            91,
            91,
-           0,
+           94,
            0
           ],
           "shootOff": null
@@ -7246,8 +7246,8 @@
        "time": "18:00",
        "home": "Spsch Raesfeld",
        "away": "SSV Fahrdorf",
-       "homeRings": 941,
-       "awayRings": 825,
+       "homeRings": 1593,
+       "awayRings": 1274,
        "homePoints": 4,
        "awayPoints": 1,
        "played": true,
@@ -7256,17 +7256,71 @@
          "position": 1,
          "home": {
           "name": "Alimoglu, Abdullah Ömer",
-          "total": 194,
+          "total": 387,
           "series": [
            97,
            97,
-           0,
-           0
+           98,
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hansen, Jonas Kofoed",
+          "total": 273,
+          "series": [
+           93,
+           91,
+           89,
+           0
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Brückner, Jan",
+          "total": 289,
+          "series": [
+           97,
+           97,
+           95,
+           0
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Wehage Strandgaard, Emil Mark",
+          "total": 184,
+          "series": [
+           94,
+           90,
+           0,
+           0
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Koch, Leon Philipp",
+          "total": 275,
+          "series": [
+           92,
+           91,
+           92,
+           0
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Buchwald, Tjark Wolfgang",
           "total": 184,
           "series": [
            93,
@@ -7280,80 +7334,26 @@
          "awayPoint": 0
         },
         {
-         "position": 2,
-         "home": {
-          "name": "Brückner, Jan",
-          "total": 194,
-          "series": [
-           97,
-           97,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "away": {
-          "name": "Wehage Strandgaard, Emil Mark",
-          "total": 94,
-          "series": [
-           94,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "homePoint": 1,
-         "awayPoint": 0
-        },
-        {
-         "position": 3,
-         "home": {
-          "name": "Koch, Leon Philipp",
-          "total": 183,
-          "series": [
-           92,
-           91,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "away": {
-          "name": "Buchwald, Tjark Wolfgang",
-          "total": 93,
-          "series": [
-           93,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "homePoint": 1,
-         "awayPoint": 0
-        },
-        {
          "position": 4,
          "home": {
           "name": "Reichelt, Nadine",
-          "total": 183,
+          "total": 274,
           "series": [
            92,
            91,
-           0,
+           91,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Vollertsen, Stefan",
-          "total": 272,
+          "total": 360,
           "series": [
            91,
            90,
            91,
-           0
+           88
           ],
           "shootOff": null
          },
@@ -7364,22 +7364,22 @@
          "position": 5,
          "home": {
           "name": "Terboven, Jona",
-          "total": 187,
+          "total": 368,
           "series": [
            93,
            94,
-           0,
-           0
+           92,
+           89
           ],
           "shootOff": null
          },
          "away": {
           "name": "Lütt, Jana",
-          "total": 182,
+          "total": 273,
           "series": [
            91,
            91,
-           0,
+           91,
            0
           ],
           "shootOff": null
@@ -10610,7 +10610,7 @@
        0,
        381,
        376,
-       186,
+       280,
        0,
        0,
        0
@@ -10690,7 +10690,7 @@
        374,
        379,
        376,
-       184,
+       370,
        0,
        0,
        0
@@ -10730,7 +10730,7 @@
        0,
        0,
        0,
-       187,
+       282,
        0,
        0,
        0
@@ -10750,7 +10750,7 @@
        360,
        363,
        355,
-       91,
+       357,
        0,
        0,
        0
@@ -10790,7 +10790,7 @@
        0,
        0,
        0,
-       188,
+       375,
        0,
        0,
        0
@@ -11538,7 +11538,7 @@
        0,
        373,
        379,
-       292,
+       387,
        0,
        0,
        0
@@ -11558,7 +11558,7 @@
        0,
        0,
        0,
-       194,
+       289,
        0,
        0,
        0
@@ -11578,7 +11578,7 @@
        370,
        0,
        376,
-       183,
+       275,
        0,
        0,
        0
@@ -11598,7 +11598,7 @@
        361,
        373,
        374,
-       183,
+       274,
        0,
        0,
        0
@@ -11638,7 +11638,7 @@
        0,
        367,
        0,
-       279,
+       368,
        0,
        0,
        0
@@ -11794,6 +11794,223 @@
     "city": "46348 Raesfeld",
     "website": "https://spsch-raesfeld.eu/",
     "logo": "logos/3C7049D1-5E11-42DF-A3D6-D6D29A46E53F.webp"
+   }
+  },
+  {
+   "name": "SV Bassum von 1848",
+   "setlist": {
+    "updatedAt": "2026-11-29T14:43",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Hoppe, Thomas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 374.71,
+      "results": [
+       377,
+       370,
+       375,
+       379,
+       369,
+       378,
+       375,
+       375,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Eknes, Erik",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 373,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       368,
+       378,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Rother, Denis",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 369,
+      "results": [
+       372,
+       374,
+       368,
+       370,
+       370,
+       362,
+       367,
+       268,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Hadeler, Lea Carolin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 369,
+      "results": [
+       365,
+       370,
+       0,
+       0,
+       369,
+       367,
+       374,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Michel, Pierre",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 367.4,
+      "results": [
+       0,
+       360,
+       372,
+       368,
+       0,
+       370,
+       367,
+       360,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Sandmann, Sascha",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365,
+      "results": [
+       365,
+       362,
+       365,
+       368,
+       365,
+       0,
+       0,
+       370,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Vollmer, Frederik",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 361,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       361,
+       0,
+       0,
+       369,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Samojlenko, Valerij",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 357.5,
+      "results": [
+       0,
+       0,
+       362,
+       353,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Pohl, Claas-Cervin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 344,
+      "results": [
+       344,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Käseberg-Böschen, Tim",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 341.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/323DA2E7-556D-4D45-AADB-76BAB61463E7/3036",
+   "club": {
+    "name": "Schützenverein Bassum von 1848 e.V.",
+    "federation": "Nordwestdeutscher Schützenbund",
+    "street": "Am Schützenplatz 4",
+    "city": "27211 Bassum",
+    "website": "https://www.bassum1848.de",
+    "logo": "logos/99ABBD70-86D0-4257-8A0B-CD1F6A908ABF.webp"
    }
   },
   {
@@ -12568,223 +12785,6 @@
    }
   },
   {
-   "name": "SV Bassum von 1848",
-   "setlist": {
-    "updatedAt": "2026-11-29T14:43",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Hoppe, Thomas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 374.71,
-      "results": [
-       377,
-       370,
-       375,
-       379,
-       369,
-       378,
-       375,
-       187,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Eknes, Erik",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 373,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       368,
-       378,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Rother, Denis",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 369,
-      "results": [
-       372,
-       374,
-       368,
-       370,
-       370,
-       362,
-       367,
-       180,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Hadeler, Lea Carolin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 369,
-      "results": [
-       365,
-       370,
-       0,
-       0,
-       369,
-       367,
-       374,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Michel, Pierre",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 367.4,
-      "results": [
-       0,
-       360,
-       372,
-       368,
-       0,
-       370,
-       367,
-       181,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Sandmann, Sascha",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365,
-      "results": [
-       365,
-       362,
-       365,
-       368,
-       365,
-       0,
-       0,
-       182,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Vollmer, Frederik",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 361,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       361,
-       0,
-       0,
-       182,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Samojlenko, Valerij",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 357.5,
-      "results": [
-       0,
-       0,
-       362,
-       353,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Pohl, Claas-Cervin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 344,
-      "results": [
-       344,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Käseberg-Böschen, Tim",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 341.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/323DA2E7-556D-4D45-AADB-76BAB61463E7/3036",
-   "club": {
-    "name": "Schützenverein Bassum von 1848 e.V.",
-    "federation": "Nordwestdeutscher Schützenbund",
-    "street": "Am Schützenplatz 4",
-    "city": "27211 Bassum",
-    "website": "https://www.bassum1848.de",
-    "logo": "logos/99ABBD70-86D0-4257-8A0B-CD1F6A908ABF.webp"
-   }
-  },
-  {
    "name": "SSV Fahrdorf",
    "setlist": {
     "updatedAt": "2026-11-29T14:43",
@@ -12803,7 +12803,7 @@
        370,
        371,
        359,
-       184,
+       273,
        0,
        0,
        0
@@ -12823,7 +12823,7 @@
        370,
        368,
        376,
-       94,
+       273,
        0,
        0,
        0
@@ -12843,7 +12843,7 @@
        362,
        369,
        368,
-       93,
+       184,
        0,
        0,
        0
@@ -12903,7 +12903,7 @@
        364,
        366,
        363,
-       272,
+       360,
        0,
        0,
        0
@@ -12923,7 +12923,7 @@
        0,
        0,
        0,
-       182,
+       273,
        0,
        0,
        0
