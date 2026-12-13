@@ -10,7 +10,7 @@
   {
    "rank": 1,
    "team": "Sp.Sch.St.Seb.Pier2000",
-   "singlePoints": "35:9",
+   "singlePoints": "36:9",
    "teamPoints": "16:2"
   },
   {
@@ -22,7 +22,7 @@
   {
    "rank": 3,
    "team": "PSV Olympia Berlin",
-   "singlePoints": "28:16",
+   "singlePoints": "28:17",
    "teamPoints": "14:4"
   },
   {
@@ -34,37 +34,37 @@
   {
    "rank": 5,
    "team": "Freischütz Wathlingen",
-   "singlePoints": "22:22",
-   "teamPoints": "10:8"
+   "singlePoints": "22:23",
+   "teamPoints": "8:10"
   },
   {
    "rank": 6,
+   "team": "Spsch Raesfeld",
+   "singlePoints": "20:25",
+   "teamPoints": "8:10"
+  },
+  {
+   "rank": 7,
    "team": "SV Falke Dasbach",
    "singlePoints": "19:26",
    "teamPoints": "8:10"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "SV Niedererbach",
    "singlePoints": "18:27",
    "teamPoints": "8:10"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "team": "SV Lindwedel",
    "singlePoints": "20:25",
    "teamPoints": "6:12"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "team": "SV Schirumer Leegmoor",
    "singlePoints": "19:26",
-   "teamPoints": "6:12"
-  },
-  {
-   "rank": 10,
-   "team": "Spsch Raesfeld",
-   "singlePoints": "19:25",
    "teamPoints": "6:12"
   },
   {
@@ -7706,33 +7706,33 @@
        "time": "13:00",
        "home": "PSV Olympia Berlin",
        "away": "Sp.Sch.St.Seb.Pier2000",
-       "homeRings": 1593,
-       "awayRings": 1497,
+       "homeRings": 1876,
+       "awayRings": 1871,
        "homePoints": 3,
-       "awayPoints": 1,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Lamolle, Mathilde",
-          "total": 282,
+          "total": 378,
           "series": [
            95,
            94,
            93,
-           0
+           96
           ],
           "shootOff": null
          },
          "away": {
           "name": "Rostamiyan, Haniyeh",
-          "total": 290,
+          "total": 383,
           "series": [
            99,
            95,
            96,
-           0
+           93
           ],
           "shootOff": null
          },
@@ -7754,39 +7754,39 @@
          },
          "away": {
           "name": "Kremser, Markus",
-          "total": 283,
+          "total": 378,
           "series": [
            92,
            95,
            96,
-           0
+           95
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Kabisch, Leon",
-          "total": 283,
+          "total": 375,
           "series": [
            96,
            95,
            92,
-           0
+           92
           ],
           "shootOff": null
          },
          "away": {
           "name": "Januszek, Robin",
-          "total": 281,
+          "total": 374,
           "series": [
            96,
            93,
            92,
-           0
+           93
           ],
           "shootOff": null
          },
@@ -7797,27 +7797,27 @@
          "position": 4,
          "home": {
           "name": "Skeries, Michelle",
-          "total": 275,
+          "total": 370,
           "series": [
            90,
            92,
            93,
-           0
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kaulen, Tobias",
-          "total": 275,
+          "total": 368,
           "series": [
            93,
            88,
            94,
-           0
+           93
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
@@ -8160,9 +8160,9 @@
        "time": "13:00",
        "home": "Spsch Raesfeld",
        "away": "Freischütz Wathlingen",
-       "homeRings": 1464,
-       "awayRings": 1380,
-       "homePoints": 2,
+       "homeRings": 1833,
+       "awayRings": 1845,
+       "homePoints": 3,
        "awayPoints": 2,
        "played": true,
        "pairs": [
@@ -8170,50 +8170,50 @@
          "position": 1,
          "home": {
           "name": "Alimoglu, Abdullah Ömer",
-          "total": 277,
+          "total": 372,
           "series": [
            94,
            89,
            94,
-           0
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Tauermann, Sarah",
-          "total": 277,
+          "total": 371,
           "series": [
            90,
            95,
            92,
-           0
+           94
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Brückner, Jan",
-          "total": 279,
+          "total": 372,
           "series": [
            92,
            92,
            95,
-           0
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Aranowski, Philip",
-          "total": 275,
+          "total": 369,
           "series": [
            90,
            90,
            95,
-           0
+           94
           ],
           "shootOff": null
          },
@@ -8224,23 +8224,23 @@
          "position": 3,
          "home": {
           "name": "Koch, Leon Philipp",
-          "total": 270,
+          "total": 359,
           "series": [
            90,
            90,
            90,
-           0
+           89
           ],
           "shootOff": null
          },
          "away": {
           "name": "Oehns, Sarah",
-          "total": 272,
+          "total": 364,
           "series": [
            90,
            91,
            91,
-           0
+           92
           ],
           "shootOff": null
          },
@@ -8251,23 +8251,23 @@
          "position": 4,
          "home": {
           "name": "Reichelt, Nadine",
-          "total": 273,
+          "total": 365,
           "series": [
            88,
            92,
            93,
-           0
+           92
           ],
           "shootOff": null
          },
          "away": {
           "name": "Rohbani, Cedric",
-          "total": 282,
+          "total": 378,
           "series": [
            96,
            93,
            93,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -8289,12 +8289,12 @@
          },
          "away": {
           "name": "Oehns, Christian",
-          "total": 274,
+          "total": 363,
           "series": [
            93,
            91,
            90,
-           0
+           89
           ],
           "shootOff": null
          },
@@ -10157,7 +10157,7 @@
        0,
        0,
        382,
-       290,
+       383,
        0,
        0
       ]
@@ -10217,7 +10217,7 @@
        379,
        380,
        381,
-       283,
+       378,
        0,
        0
       ]
@@ -10237,7 +10237,7 @@
        383,
        376,
        373,
-       281,
+       374,
        0,
        0
       ]
@@ -10257,7 +10257,7 @@
        376,
        369,
        369,
-       275,
+       368,
        0,
        0
       ]
@@ -10611,7 +10611,7 @@
        381,
        376,
        374,
-       282,
+       378,
        0,
        0
       ]
@@ -10671,7 +10671,7 @@
        373,
        381,
        0,
-       283,
+       375,
        0,
        0
       ]
@@ -10731,7 +10731,7 @@
        0,
        0,
        379,
-       275,
+       370,
        0,
        0
       ]
@@ -11105,7 +11105,7 @@
        380,
        377,
        370,
-       277,
+       371,
        0,
        0
       ]
@@ -11145,7 +11145,7 @@
        368,
        369,
        379,
-       275,
+       369,
        0,
        0
       ]
@@ -11165,7 +11165,7 @@
        0,
        0,
        372,
-       272,
+       364,
        0,
        0
       ]
@@ -11205,7 +11205,7 @@
        372,
        362,
        373,
-       282,
+       378,
        0,
        0
       ]
@@ -11225,7 +11225,7 @@
        368,
        377,
        365,
-       274,
+       363,
        0,
        0
       ]
@@ -11300,6 +11300,283 @@
     "city": "29339 Wathlingen",
     "website": null,
     "logo": "logos/3B2D6EB7-670F-44BC-BE47-08890BF98B4D.webp"
+   }
+  },
+  {
+   "name": "Spsch Raesfeld",
+   "setlist": {
+    "updatedAt": "2026-11-29T14:43",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Alimoglu, Abdullah Ömer",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 377.5,
+      "results": [
+       383,
+       375,
+       0,
+       0,
+       0,
+       373,
+       379,
+       387,
+       372,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Brückner, Jan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 377.5,
+      "results": [
+       381,
+       374,
+       0,
+       0,
+       0,
+       0,
+       0,
+       381,
+       372,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Koch, Leon Philipp",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 373,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       370,
+       0,
+       376,
+       365,
+       359,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Reichelt, Nadine",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 368,
+      "results": [
+       374,
+       360,
+       368,
+       366,
+       361,
+       373,
+       374,
+       361,
+       365,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Krampe, Lena",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 367.43,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Terboven, Jona",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365.25,
+      "results": [
+       365,
+       0,
+       372,
+       357,
+       0,
+       367,
+       0,
+       368,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Ley, Manfred",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 364.75,
+      "results": [
+       0,
+       0,
+       374,
+       356,
+       0,
+       371,
+       358,
+       0,
+       365,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Halke, Matthias",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 362.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Litterscheid, Heiko",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 359.33,
+      "results": [
+       0,
+       362,
+       358,
+       0,
+       358,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Trömer, Manuel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357.5,
+      "results": [
+       358,
+       0,
+       0,
+       0,
+       357,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Ermes, Andrè",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 357.2,
+      "results": [
+       0,
+       350,
+       0,
+       354,
+       362,
+       366,
+       354,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Fiedler, Hanna",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 350.5,
+      "results": [
+       0,
+       0,
+       353,
+       348,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 13,
+      "name": "Höller, Margit",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/EF175F7A-730C-4F25-9193-E9567D3030A9/3036",
+   "club": {
+    "name": "SpSch Raesfeld/Westf",
+    "federation": "Westfälischer Schützenbund",
+    "street": "Hüberskamp 7",
+    "city": "46348 Raesfeld",
+    "website": "https://spsch-raesfeld.eu/",
+    "logo": "logos/3C7049D1-5E11-42DF-A3D6-D6D29A46E53F.webp"
    }
   },
   {
@@ -12288,283 +12565,6 @@
     "city": "26605 Aurich",
     "website": "https://www.sv-schirumer-leegmoor.de",
     "logo": "logos/16D69F85-A2CB-4380-8BEA-9C2BB7E60B99.webp"
-   }
-  },
-  {
-   "name": "Spsch Raesfeld",
-   "setlist": {
-    "updatedAt": "2026-11-29T14:43",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Alimoglu, Abdullah Ömer",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 377.5,
-      "results": [
-       383,
-       375,
-       0,
-       0,
-       0,
-       373,
-       379,
-       387,
-       277,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Brückner, Jan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 377.5,
-      "results": [
-       381,
-       374,
-       0,
-       0,
-       0,
-       0,
-       0,
-       381,
-       279,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Koch, Leon Philipp",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 373,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       370,
-       0,
-       376,
-       365,
-       270,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Reichelt, Nadine",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 368,
-      "results": [
-       374,
-       360,
-       368,
-       366,
-       361,
-       373,
-       374,
-       361,
-       365,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Krampe, Lena",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 367.43,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Terboven, Jona",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365.25,
-      "results": [
-       365,
-       0,
-       372,
-       357,
-       0,
-       367,
-       0,
-       368,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Ley, Manfred",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 364.75,
-      "results": [
-       0,
-       0,
-       374,
-       356,
-       0,
-       371,
-       358,
-       0,
-       365,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Halke, Matthias",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 362.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Litterscheid, Heiko",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 359.33,
-      "results": [
-       0,
-       362,
-       358,
-       0,
-       358,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Trömer, Manuel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 357.5,
-      "results": [
-       358,
-       0,
-       0,
-       0,
-       357,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Ermes, Andrè",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 357.2,
-      "results": [
-       0,
-       350,
-       0,
-       354,
-       362,
-       366,
-       354,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Fiedler, Hanna",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 350.5,
-      "results": [
-       0,
-       0,
-       353,
-       348,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 13,
-      "name": "Höller, Margit",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/EF175F7A-730C-4F25-9193-E9567D3030A9/3036",
-   "club": {
-    "name": "SpSch Raesfeld/Westf",
-    "federation": "Westfälischer Schützenbund",
-    "street": "Hüberskamp 7",
-    "city": "46348 Raesfeld",
-    "website": "https://spsch-raesfeld.eu/",
-    "logo": "logos/3C7049D1-5E11-42DF-A3D6-D6D29A46E53F.webp"
    }
   },
   {
