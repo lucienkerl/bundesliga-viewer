@@ -34,14 +34,14 @@
   {
    "rank": 5,
    "team": "SG 1883 Ebersdorf",
-   "singlePoints": "18:17",
-   "teamPoints": "8:6"
+   "singlePoints": "19:18",
+   "teamPoints": "8:8"
   },
   {
    "rank": 6,
    "team": "SV Waldkirch",
-   "singlePoints": "17:18",
-   "teamPoints": "6:8"
+   "singlePoints": "18:19",
+   "teamPoints": "8:8"
   },
   {
    "rank": 7,
@@ -57,14 +57,14 @@
   },
   {
    "rank": 9,
-   "team": "SG Edelweiß Scheuring 2",
-   "singlePoints": "18:21",
+   "team": "Kgl. priv. FSG Bad Tölz",
+   "singlePoints": "17:23",
    "teamPoints": "6:10"
   },
   {
    "rank": 10,
-   "team": "Kgl. priv. FSG Bad Tölz",
-   "singlePoints": "15:24",
+   "team": "SG Edelweiß Scheuring 2",
+   "singlePoints": "17:23",
    "teamPoints": "6:10"
   },
   {
@@ -6872,16 +6872,16 @@
        "time": "11:00",
        "home": "SG 1883 Ebersdorf",
        "away": "SV Waldkirch",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 95,
+       "awayRings": 94,
+       "homePoints": 1,
+       "awayPoints": 1,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
+          "name": "Kunstmann, Max",
           "total": 0,
           "series": [
            0,
@@ -6892,10 +6892,10 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Schulz, Sebastian",
+          "total": 94,
           "series": [
-           0,
+           94,
            0,
            0,
            0
@@ -6903,15 +6903,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Gräf, Benjamin",
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
@@ -6919,7 +6919,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Lichtl, Henrik",
           "total": 0,
           "series": [
            0,
@@ -6929,13 +6929,13 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
+          "name": "Wagner, Jan",
           "total": 0,
           "series": [
            0,
@@ -6946,7 +6946,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Rogg, Simon",
           "total": 0,
           "series": [
            0,
@@ -6962,7 +6962,7 @@
         {
          "position": 4,
          "home": {
-          "name": null,
+          "name": "Penner, Waldemar",
           "total": 0,
           "series": [
            0,
@@ -6973,7 +6973,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Schrotter, Marie",
           "total": 0,
           "series": [
            0,
@@ -6989,7 +6989,7 @@
         {
          "position": 5,
          "home": {
-          "name": null,
+          "name": "Spickmann, Torsten",
           "total": 0,
           "series": [
            0,
@@ -7000,7 +7000,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Lück, Sophia",
           "total": 0,
           "series": [
            0,
@@ -7178,20 +7178,20 @@
        "time": "11:00",
        "home": "SG Edelweiß Scheuring 2",
        "away": "Kgl. priv. FSG Bad Tölz",
-       "homeRings": 456,
-       "awayRings": 539,
-       "homePoints": 2,
-       "awayPoints": 2,
+       "homeRings": 541,
+       "awayRings": 721,
+       "homePoints": 1,
+       "awayPoints": 4,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Bösl, Michaela",
-          "total": 94,
+          "total": 179,
           "series": [
            94,
-           0,
+           85,
            0,
            0
           ],
@@ -7199,17 +7199,17 @@
          },
          "away": {
           "name": "Müller, Thomas",
-          "total": 94,
+          "total": 188,
           "series": [
            94,
-           0,
+           94,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
@@ -7307,17 +7307,17 @@
          },
          "away": {
           "name": "Bertl, Michael",
-          "total": 80,
+          "total": 168,
           "series": [
            80,
-           0,
+           88,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         }
        ]
       },
@@ -11331,7 +11331,7 @@
        369,
        370,
        367,
-       0,
+       94,
        0,
        0,
        0
@@ -11924,6 +11924,223 @@
    }
   },
   {
+   "name": "Kgl. priv. FSG Bad Tölz",
+   "setlist": {
+    "updatedAt": "2026-12-04T10:37",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Müller, Thomas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 368.57,
+      "results": [
+       366,
+       381,
+       359,
+       367,
+       371,
+       365,
+       371,
+       188,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Schwaiger, Markus",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 366.14,
+      "results": [
+       361,
+       371,
+       375,
+       365,
+       368,
+       363,
+       360,
+       184,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Müller, Georg",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365.57,
+      "results": [
+       373,
+       370,
+       369,
+       366,
+       354,
+       363,
+       364,
+       89,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Bruckmeier, Barbara",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 362.43,
+      "results": [
+       366,
+       354,
+       356,
+       369,
+       354,
+       368,
+       370,
+       92,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Bertl, Michael",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 361.86,
+      "results": [
+       358,
+       358,
+       364,
+       369,
+       362,
+       362,
+       360,
+       168,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Libowsky, Michael",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 353.64,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Baum, Benno",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Nietsch, Angela Maria",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Demegni, Stefan",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Müller, Georg sen.",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/52EEB105-CAB6-400C-98FF-A94EAB7CAD69/3037",
+   "club": {
+    "name": "Kgl.priv.FSG Bad Tölz",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Kiefersau 138",
+    "city": "83646 Bad Tölz OT Wackersberg",
+    "website": null,
+    "logo": null
+   }
+  },
+  {
    "name": "SG Edelweiß Scheuring 2",
    "setlist": {
     "updatedAt": "2026-12-04T10:37",
@@ -11982,7 +12199,7 @@
        359,
        370,
        358,
-       94,
+       179,
        0,
        0,
        0
@@ -12158,223 +12375,6 @@
     "city": "86937 Scheuring",
     "website": "https://www.edelweiss-scheuring.de",
     "logo": "logos/344D365C-83B0-41B0-8451-20AC8A6488F9.webp"
-   }
-  },
-  {
-   "name": "Kgl. priv. FSG Bad Tölz",
-   "setlist": {
-    "updatedAt": "2026-12-04T10:37",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Müller, Thomas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 368.57,
-      "results": [
-       366,
-       381,
-       359,
-       367,
-       371,
-       365,
-       371,
-       94,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Schwaiger, Markus",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 366.14,
-      "results": [
-       361,
-       371,
-       375,
-       365,
-       368,
-       363,
-       360,
-       90,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Müller, Georg",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365.57,
-      "results": [
-       373,
-       370,
-       369,
-       366,
-       354,
-       363,
-       364,
-       89,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Bruckmeier, Barbara",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 362.43,
-      "results": [
-       366,
-       354,
-       356,
-       369,
-       354,
-       368,
-       370,
-       92,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Bertl, Michael",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 361.86,
-      "results": [
-       358,
-       358,
-       364,
-       369,
-       362,
-       362,
-       360,
-       80,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Libowsky, Michael",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 353.64,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Baum, Benno",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Nietsch, Angela Maria",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Demegni, Stefan",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Müller, Georg sen.",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/52EEB105-CAB6-400C-98FF-A94EAB7CAD69/3037",
-   "club": {
-    "name": "Kgl.priv.FSG Bad Tölz",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Kiefersau 138",
-    "city": "83646 Bad Tölz OT Wackersberg",
-    "website": null,
-    "logo": null
    }
   },
   {
