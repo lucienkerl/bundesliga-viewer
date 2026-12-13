@@ -2382,8 +2382,8 @@
        "time": "11:30",
        "home": "SSabt TSV Ötlingen",
        "away": "Sportschützen Püttlingen",
-       "homeRings": 454,
-       "awayRings": 443,
+       "homeRings": 916,
+       "awayRings": 803,
        "homePoints": 4,
        "awayPoints": 1,
        "played": true,
@@ -2392,10 +2392,10 @@
          "position": 1,
          "home": {
           "name": "Schaufler, Stefan",
-          "total": 95,
+          "total": 190,
           "series": [
            95,
-           0,
+           95,
            0,
            0
           ],
@@ -2403,10 +2403,10 @@
          },
          "away": {
           "name": "Roth, Sébastien",
-          "total": 94,
+          "total": 182,
           "series": [
            94,
-           0,
+           88,
            0,
            0
           ],
@@ -2419,10 +2419,10 @@
          "position": 2,
          "home": {
           "name": "Štrbac, Marijana Matea",
-          "total": 94,
+          "total": 187,
           "series": [
            94,
-           0,
+           93,
            0,
            0
           ],
@@ -2446,10 +2446,10 @@
          "position": 3,
          "home": {
           "name": "Vogler, Amelie",
-          "total": 90,
+          "total": 183,
           "series": [
            90,
-           0,
+           93,
            0,
            0
           ],
@@ -2457,10 +2457,10 @@
          },
          "away": {
           "name": "Weber, Silvain",
-          "total": 89,
+          "total": 181,
           "series": [
            89,
-           0,
+           92,
            0,
            0
           ],
@@ -2473,10 +2473,10 @@
          "position": 4,
          "home": {
           "name": "Engel, Torben",
-          "total": 87,
+          "total": 179,
           "series": [
            87,
-           0,
+           92,
            0,
            0
           ],
@@ -2484,10 +2484,10 @@
          },
          "away": {
           "name": "Mootz, Thomas",
-          "total": 90,
+          "total": 180,
           "series": [
            90,
-           0,
+           90,
            0,
            0
           ],
@@ -2500,10 +2500,10 @@
          "position": 5,
          "home": {
           "name": "Blumenthal, Roland",
-          "total": 88,
+          "total": 177,
           "series": [
            88,
-           0,
+           89,
            0,
            0
           ],
@@ -2511,10 +2511,10 @@
          },
          "away": {
           "name": "Schaff, Frédéric",
-          "total": 83,
+          "total": 173,
           "series": [
            83,
-           0,
+           90,
            0,
            0
           ],
@@ -4565,7 +4565,7 @@
        379,
        376,
        0,
-       95,
+       190,
        0,
        0,
        0,
@@ -4605,7 +4605,7 @@
        0,
        368,
        378,
-       94,
+       187,
        0,
        0,
        0,
@@ -4645,7 +4645,7 @@
        372,
        356,
        358,
-       90,
+       183,
        0,
        0,
        0,
@@ -4705,7 +4705,7 @@
        362,
        363,
        346,
-       87,
+       179,
        0,
        0,
        0,
@@ -4725,7 +4725,7 @@
        0,
        0,
        0,
-       88,
+       177,
        0,
        0,
        0,
@@ -5369,7 +5369,7 @@
        375,
        370,
        363,
-       94,
+       182,
        0,
        0,
        0
@@ -5401,7 +5401,7 @@
        0,
        0,
        363,
-       89,
+       181,
        0,
        0,
        0
@@ -5417,7 +5417,7 @@
        368,
        357,
        361,
-       90,
+       180,
        0,
        0,
        0
@@ -5433,7 +5433,7 @@
        356,
        352,
        357,
-       83,
+       173,
        0,
        0,
        0

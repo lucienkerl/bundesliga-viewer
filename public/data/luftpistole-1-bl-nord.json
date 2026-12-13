@@ -64,7 +64,7 @@
   {
    "rank": 10,
    "team": "SV Lindwedel",
-   "singlePoints": "17:25",
+   "singlePoints": "19:26",
    "teamPoints": "6:12"
   },
   {
@@ -76,7 +76,7 @@
   {
    "rank": 12,
    "team": "SSV Fahrdorf",
-   "singlePoints": "15:27",
+   "singlePoints": "16:29",
    "teamPoints": "4:14"
   }
  ],
@@ -8012,20 +8012,20 @@
        "time": "11:30",
        "home": "SSV Fahrdorf",
        "away": "SV Lindwedel",
-       "homeRings": 91,
-       "awayRings": 93,
-       "homePoints": 1,
-       "awayPoints": 1,
+       "homeRings": 995,
+       "awayRings": 829,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Hansen, Jonas Kofoed",
-          "total": 0,
+          "total": 182,
           "series": [
-           0,
-           0,
+           89,
+           93,
            0,
            0
           ],
@@ -8033,37 +8033,10 @@
          },
          "away": {
           "name": "Wilkens, Boris",
-          "total": 0,
+          "total": 185,
           "series": [
-           0,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "homePoint": 0,
-         "awayPoint": 0
-        },
-        {
-         "position": 2,
-         "home": {
-          "name": "Buchwald, Tjark Wolfgang",
-          "total": 0,
-          "series": [
-           0,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "away": {
-          "name": "Bittner, Michael",
-          "total": 93,
-          "series": [
-           93,
-           0,
+           91,
+           94,
            0,
            0
           ],
@@ -8073,13 +8046,40 @@
          "awayPoint": 1
         },
         {
+         "position": 2,
+         "home": {
+          "name": "Buchwald, Tjark Wolfgang",
+          "total": 187,
+          "series": [
+           95,
+           92,
+           0,
+           0
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Bittner, Michael",
+          "total": 185,
+          "series": [
+           93,
+           92,
+           0,
+           0
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
          "position": 3,
          "home": {
           "name": "Wehage Strandgaard, Michelle",
-          "total": 0,
+          "total": 181,
           "series": [
-           0,
-           0,
+           89,
+           92,
            0,
            0
           ],
@@ -8087,26 +8087,26 @@
          },
          "away": {
           "name": "Schulz, Jascha",
-          "total": 0,
+          "total": 184,
           "series": [
-           0,
-           0,
+           91,
+           93,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Sahakian, Gagik",
-          "total": 0,
+          "total": 177,
           "series": [
-           0,
-           0,
+           91,
+           86,
            0,
            0
           ],
@@ -8114,36 +8114,36 @@
          },
          "away": {
           "name": "Horstmann, Tim",
-          "total": 0,
+          "total": 183,
           "series": [
-           0,
-           0,
+           92,
+           91,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Vollertsen, Stefan",
-          "total": 91,
+          "total": 268,
           "series": [
            91,
-           0,
-           0,
+           88,
+           89,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Scheidler, Fabian",
-          "total": 0,
+          "total": 92,
           "series": [
-           0,
+           92,
            0,
            0,
            0
@@ -12350,7 +12350,7 @@
        0,
        381,
        0,
-       91,
+       185,
        0,
        0
       ]
@@ -12370,7 +12370,7 @@
        371,
        377,
        0,
-       93,
+       185,
        0,
        0
       ]
@@ -12390,7 +12390,7 @@
        377,
        366,
        0,
-       91,
+       184,
        0,
        0
       ]
@@ -12410,7 +12410,7 @@
        363,
        372,
        0,
-       92,
+       183,
        0,
        0
       ]
@@ -12430,7 +12430,7 @@
        366,
        0,
        0,
-       0,
+       92,
        0,
        0
       ]
@@ -12804,7 +12804,7 @@
        371,
        359,
        365,
-       0,
+       182,
        0,
        0
       ]
@@ -12844,7 +12844,7 @@
        369,
        368,
        371,
-       95,
+       187,
        0,
        0
       ]
@@ -12864,7 +12864,7 @@
        0,
        0,
        0,
-       89,
+       181,
        0,
        0
       ]
@@ -12884,7 +12884,7 @@
        368,
        361,
        0,
-       91,
+       177,
        0,
        0
       ]
@@ -12904,7 +12904,7 @@
        366,
        363,
        360,
-       179,
+       268,
        0,
        0
       ]

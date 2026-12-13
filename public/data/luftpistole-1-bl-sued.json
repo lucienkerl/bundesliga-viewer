@@ -10,13 +10,13 @@
   {
    "rank": 1,
    "team": "SV Kelheim-Gmünd",
-   "singlePoints": "32:11",
+   "singlePoints": "33:11",
    "teamPoints": "18:0"
   },
   {
    "rank": 2,
    "team": "ESV Weil am Rhein",
-   "singlePoints": "36:7",
+   "singlePoints": "36:8",
    "teamPoints": "16:2"
   },
   {
@@ -40,8 +40,8 @@
   {
    "rank": 6,
    "team": "KKS Hambrücken",
-   "singlePoints": "20:20",
-   "teamPoints": "8:8"
+   "singlePoints": "22:22",
+   "teamPoints": "10:8"
   },
   {
    "rank": 7,
@@ -70,8 +70,8 @@
   {
    "rank": 11,
    "team": "SG 1928 Glattbach",
-   "singlePoints": "11:29",
-   "teamPoints": "2:14"
+   "singlePoints": "13:31",
+   "teamPoints": "2:16"
   },
   {
    "rank": 12,
@@ -7558,19 +7558,19 @@
        "time": "11:30",
        "home": "SG 1928 Glattbach",
        "away": "KKS Hambrücken",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 557,
+       "awayRings": 459,
+       "homePoints": 2,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Kunkel, Leon",
-          "total": 0,
+          "total": 94,
           "series": [
-           0,
+           94,
            0,
            0,
            0
@@ -7579,9 +7579,9 @@
          },
          "away": {
           "name": "Walter, Robin",
-          "total": 0,
+          "total": 94,
           "series": [
-           0,
+           94,
            0,
            0,
            0
@@ -7595,9 +7595,9 @@
          "position": 2,
          "home": {
           "name": "Ruckerbauer, Mathias",
-          "total": 0,
+          "total": 98,
           "series": [
-           0,
+           98,
            0,
            0,
            0
@@ -7606,26 +7606,26 @@
          },
          "away": {
           "name": "Baumeister, Eduard",
-          "total": 0,
+          "total": 91,
           "series": [
-           0,
+           91,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Drawert, Carolin",
-          "total": 0,
+          "total": 185,
           "series": [
-           0,
-           0,
+           94,
+           91,
            0,
            0
           ],
@@ -7633,25 +7633,25 @@
          },
          "away": {
           "name": "Fries, Hugo",
-          "total": 0,
+          "total": 90,
           "series": [
-           0,
+           90,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Meister, Martin",
-          "total": 0,
+          "total": 91,
           "series": [
-           0,
+           91,
            0,
            0,
            0
@@ -7660,9 +7660,9 @@
          },
          "away": {
           "name": "Kudrya, Serhiy",
-          "total": 0,
+          "total": 92,
           "series": [
-           0,
+           92,
            0,
            0,
            0
@@ -7670,15 +7670,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Hartig, Sebastian",
-          "total": 0,
+          "total": 89,
           "series": [
-           0,
+           89,
            0,
            0,
            0
@@ -7687,9 +7687,9 @@
          },
          "away": {
           "name": "Wußler, Marco",
-          "total": 0,
+          "total": 92,
           "series": [
-           0,
+           92,
            0,
            0,
            0
@@ -7697,7 +7697,7 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -8012,9 +8012,9 @@
        "time": "11:30",
        "home": "SV Kelheim-Gmünd",
        "away": "ESV Weil am Rhein",
-       "homeRings": 285,
-       "awayRings": 285,
-       "homePoints": 2,
+       "homeRings": 1049,
+       "awayRings": 948,
+       "homePoints": 3,
        "awayPoints": 1,
        "played": true,
        "pairs": [
@@ -8022,21 +8022,21 @@
          "position": 1,
          "home": {
           "name": "Dubovy, Jindrich",
-          "total": 95,
+          "total": 288,
           "series": [
            95,
-           0,
-           0,
+           96,
+           97,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Sauter, Aaron",
-          "total": 94,
+          "total": 189,
           "series": [
            94,
-           0,
+           95,
            0,
            0
           ],
@@ -8049,10 +8049,10 @@
          "position": 2,
          "home": {
           "name": "Karsch, Monika",
-          "total": 0,
+          "total": 192,
           "series": [
-           0,
-           0,
+           97,
+           95,
            0,
            0
           ],
@@ -8060,64 +8060,10 @@
          },
          "away": {
           "name": "Schwald, Michael",
-          "total": 0,
+          "total": 191,
           "series": [
-           0,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "homePoint": 0,
-         "awayPoint": 0
-        },
-        {
-         "position": 3,
-         "home": {
-          "name": "Weiß, Simon",
-          "total": 0,
-          "series": [
-           0,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "away": {
-          "name": "Svetlik, Pavel",
-          "total": 0,
-          "series": [
-           0,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "homePoint": 0,
-         "awayPoint": 0
-        },
-        {
-         "position": 4,
-         "home": {
-          "name": "Schultheiß, Christoph",
-          "total": 97,
-          "series": [
+           94,
            97,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "away": {
-          "name": "Meyer, Patrick",
-          "total": 96,
-          "series": [
-           96,
-           0,
            0,
            0
           ],
@@ -8127,13 +8073,67 @@
          "awayPoint": 0
         },
         {
+         "position": 3,
+         "home": {
+          "name": "Weiß, Simon",
+          "total": 190,
+          "series": [
+           94,
+           96,
+           0,
+           0
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Svetlik, Pavel",
+          "total": 187,
+          "series": [
+           93,
+           94,
+           0,
+           0
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Schultheiß, Christoph",
+          "total": 191,
+          "series": [
+           97,
+           94,
+           0,
+           0
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Meyer, Patrick",
+          "total": 191,
+          "series": [
+           96,
+           95,
+           0,
+           0
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 0
+        },
+        {
          "position": 5,
          "home": {
           "name": "Neisinger, Susanne",
-          "total": 93,
+          "total": 188,
           "series": [
            93,
-           0,
+           95,
            0,
            0
           ],
@@ -8141,10 +8141,10 @@
          },
          "away": {
           "name": "Schaich, Enrico",
-          "total": 95,
+          "total": 190,
           "series": [
            95,
-           0,
+           95,
            0,
            0
           ],
@@ -10177,7 +10177,7 @@
        0,
        0,
        377,
-       95,
+       288,
        0,
        0
       ]
@@ -10237,7 +10237,7 @@
        379,
        378,
        380,
-       97,
+       192,
        0,
        0
       ]
@@ -10277,7 +10277,7 @@
        375,
        375,
        375,
-       94,
+       190,
        0,
        0
       ]
@@ -10297,7 +10297,7 @@
        378,
        378,
        374,
-       97,
+       283,
        0,
        0
       ]
@@ -10377,7 +10377,7 @@
        0,
        0,
        371,
-       93,
+       188,
        0,
        0
       ]
@@ -10434,7 +10434,7 @@
        382,
        386,
        0,
-       94,
+       189,
        0,
        0
       ]
@@ -10454,7 +10454,7 @@
        385,
        385,
        378,
-       94,
+       191,
        0,
        0
       ]
@@ -10494,7 +10494,7 @@
        0,
        0,
        376,
-       93,
+       187,
        0,
        0
       ]
@@ -10514,7 +10514,7 @@
        383,
        374,
        376,
-       96,
+       191,
        0,
        0
       ]
@@ -10554,7 +10554,7 @@
        380,
        376,
        381,
-       95,
+       282,
        0,
        0
       ]
@@ -11442,7 +11442,7 @@
        384,
        385,
        388,
-       0,
+       94,
        0,
        0
       ]
@@ -11462,7 +11462,7 @@
        382,
        378,
        378,
-       0,
+       91,
        0,
        0
       ]
@@ -11482,7 +11482,7 @@
        377,
        377,
        366,
-       0,
+       90,
        0,
        0
       ]
@@ -11522,7 +11522,7 @@
        0,
        0,
        373,
-       0,
+       92,
        0,
        0
       ]
@@ -11602,7 +11602,7 @@
        376,
        367,
        374,
-       0,
+       92,
        0,
        0
       ]
