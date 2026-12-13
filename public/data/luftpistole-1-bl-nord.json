@@ -40,7 +40,7 @@
   {
    "rank": 6,
    "team": "SV Falke Dasbach",
-   "singlePoints": "18:26",
+   "singlePoints": "19:26",
    "teamPoints": "8:10"
   },
   {
@@ -58,7 +58,7 @@
   {
    "rank": 9,
    "team": "SV Schirumer Leegmoor",
-   "singlePoints": "19:25",
+   "singlePoints": "19:26",
    "teamPoints": "6:12"
   },
   {
@@ -7410,8 +7410,8 @@
        "time": "10:00",
        "home": "SV Niedererbach",
        "away": "1. BSGi zu Oelsnitz/Vogtland",
-       "homeRings": 1393,
-       "awayRings": 1373,
+       "homeRings": 1850,
+       "awayRings": 1838,
        "homePoints": 3,
        "awayPoints": 2,
        "played": true,
@@ -7420,12 +7420,12 @@
          "position": 1,
          "home": {
           "name": "Günther, Sarah",
-          "total": 280,
+          "total": 373,
           "series": [
            94,
            95,
            91,
-           0
+           93
           ],
           "shootOff": null
          },
@@ -7458,12 +7458,12 @@
          },
          "away": {
           "name": "Eichel, Enrico",
-          "total": 279,
+          "total": 371,
           "series": [
            95,
            92,
            92,
-           0
+           92
           ],
           "shootOff": null
          },
@@ -7474,50 +7474,23 @@
          "position": 3,
          "home": {
           "name": "Kozlowski, Krzysztof",
-          "total": 179,
+          "total": 365,
           "series": [
            91,
            88,
-           0,
-           0
+           97,
+           89
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hirte, Henry",
-          "total": 268,
+          "total": 362,
           "series": [
            89,
            93,
            86,
-           0
-          ],
-          "shootOff": null
-         },
-         "homePoint": 0,
-         "awayPoint": 1
-        },
-        {
-         "position": 4,
-         "home": {
-          "name": "Röller, Dirk",
-          "total": 278,
-          "series": [
-           93,
-           93,
-           92,
-           0
-          ],
-          "shootOff": null
-         },
-         "away": {
-          "name": "Krieger, Norman",
-          "total": 186,
-          "series": [
-           96,
-           90,
-           0,
-           0
+           94
           ],
           "shootOff": null
          },
@@ -7525,26 +7498,53 @@
          "awayPoint": 0
         },
         {
+         "position": 4,
+         "home": {
+          "name": "Röller, Dirk",
+          "total": 365,
+          "series": [
+           93,
+           93,
+           92,
+           87
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Krieger, Norman",
+          "total": 369,
+          "series": [
+           96,
+           90,
+           92,
+           91
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
          "position": 5,
          "home": {
           "name": "Abram, Enrico",
-          "total": 279,
+          "total": 370,
           "series": [
            95,
            92,
            92,
-           0
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Stephan, Ronny",
-          "total": 266,
+          "total": 362,
           "series": [
            90,
            90,
            86,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -7864,22 +7864,22 @@
        "time": "10:00",
        "home": "SV Schirumer Leegmoor",
        "away": "SV Falke Dasbach",
-       "homeRings": 1384,
-       "awayRings": 1459,
+       "homeRings": 1833,
+       "awayRings": 1820,
        "homePoints": 2,
-       "awayPoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Nooij, Sander",
-          "total": 279,
+          "total": 373,
           "series": [
            91,
            93,
            95,
-           0
+           94
           ],
           "shootOff": null
          },
@@ -7901,23 +7901,23 @@
          "position": 2,
          "home": {
           "name": "Stürken, Marcel",
-          "total": 276,
+          "total": 366,
           "series": [
            94,
            91,
            91,
-           0
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Haas, Philipp",
-          "total": 277,
+          "total": 369,
           "series": [
            90,
            94,
            93,
-           0
+           92
           ],
           "shootOff": null
          },
@@ -7928,23 +7928,23 @@
          "position": 3,
          "home": {
           "name": "Grünhoff, Dennis",
-          "total": 279,
+          "total": 366,
           "series": [
            94,
            93,
            92,
-           0
+           87
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bahrmann, Ann-Kathrin",
-          "total": 263,
+          "total": 356,
           "series": [
            91,
            89,
            83,
-           0
+           93
           ],
           "shootOff": null
          },
@@ -7955,23 +7955,23 @@
          "position": 4,
          "home": {
           "name": "Ritter, Maik",
-          "total": 274,
+          "total": 366,
           "series": [
            89,
            92,
            93,
-           0
+           92
           ],
           "shootOff": null
          },
          "away": {
           "name": "Löhr, Sven",
-          "total": 269,
+          "total": 357,
           "series": [
            87,
            92,
            90,
-           0
+           88
           ],
           "shootOff": null
          },
@@ -7982,28 +7982,28 @@
          "position": 5,
          "home": {
           "name": "Barden, Rainer",
-          "total": 276,
+          "total": 362,
           "series": [
            93,
            92,
            91,
-           0
+           86
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schwender, Matthias",
-          "total": 276,
+          "total": 364,
           "series": [
            91,
            93,
            92,
-           0
+           88
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -10848,7 +10848,7 @@
        369,
        372,
        379,
-       279,
+       371,
        0,
        0
       ]
@@ -10888,7 +10888,7 @@
        365,
        372,
        369,
-       268,
+       362,
        0,
        0
       ]
@@ -10908,7 +10908,7 @@
        0,
        0,
        378,
-       186,
+       369,
        0,
        0
       ]
@@ -10988,7 +10988,7 @@
        0,
        0,
        364,
-       266,
+       362,
        0,
        0
       ]
@@ -11402,7 +11402,7 @@
        374,
        372,
        0,
-       277,
+       369,
        0,
        0
       ]
@@ -11442,7 +11442,7 @@
        372,
        361,
        0,
-       263,
+       356,
        0,
        0
       ]
@@ -11462,7 +11462,7 @@
        367,
        363,
        0,
-       269,
+       357,
        0,
        0
       ]
@@ -11502,7 +11502,7 @@
        369,
        362,
        0,
-       276,
+       364,
        0,
        0
       ]
@@ -11599,7 +11599,7 @@
        371,
        372,
        371,
-       280,
+       373,
        0,
        0
       ]
@@ -11659,7 +11659,7 @@
        376,
        367,
        0,
-       179,
+       365,
        0,
        0
       ]
@@ -11679,7 +11679,7 @@
        370,
        363,
        363,
-       278,
+       365,
        0,
        0
       ]
@@ -11699,7 +11699,7 @@
        376,
        369,
        366,
-       279,
+       370,
        0,
        0
       ]
@@ -12133,7 +12133,7 @@
        374,
        375,
        374,
-       279,
+       373,
        0,
        0
       ]
@@ -12153,7 +12153,7 @@
        370,
        370,
        374,
-       276,
+       366,
        0,
        0
       ]
@@ -12173,7 +12173,7 @@
        376,
        363,
        369,
-       279,
+       366,
        0,
        0
       ]
@@ -12193,7 +12193,7 @@
        363,
        368,
        355,
-       274,
+       366,
        0,
        0
       ]
@@ -12253,7 +12253,7 @@
        0,
        0,
        0,
-       276,
+       362,
        0,
        0
       ]

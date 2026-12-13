@@ -34,7 +34,7 @@
   {
    "rank": 5,
    "team": "SGi Ludwigsburg",
-   "singlePoints": "26:19",
+   "singlePoints": "25:20",
    "teamPoints": "10:8"
   },
   {
@@ -52,7 +52,7 @@
   {
    "rank": 8,
    "team": "SSG RWS Fürth",
-   "singlePoints": "17:28",
+   "singlePoints": "18:27",
    "teamPoints": "6:12"
   },
   {
@@ -7410,33 +7410,33 @@
        "time": "10:00",
        "home": "SSG RWS Fürth",
        "away": "SGi Ludwigsburg",
-       "homeRings": 1398,
-       "awayRings": 1578,
-       "homePoints": 0,
-       "awayPoints": 5,
+       "homeRings": 1866,
+       "awayRings": 1861,
+       "homePoints": 1,
+       "awayPoints": 4,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Korn, Sören",
-          "total": 280,
+          "total": 375,
           "series": [
            96,
            90,
            94,
-           0
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Zechmeister, Richard",
-          "total": 282,
+          "total": 376,
           "series": [
            94,
            93,
            95,
-           0
+           94
           ],
           "shootOff": null
          },
@@ -7447,23 +7447,23 @@
          "position": 2,
          "home": {
           "name": "Demierre, Steve",
-          "total": 275,
+          "total": 370,
           "series": [
            89,
            93,
            93,
-           0
+           95
           ],
           "shootOff": null
          },
          "away": {
           "name": "Miklis, André",
-          "total": 278,
+          "total": 372,
           "series": [
            95,
            90,
            93,
-           0
+           94
           ],
           "shootOff": null
          },
@@ -7474,12 +7474,12 @@
          "position": 3,
          "home": {
           "name": "Heyer, Philip",
-          "total": 278,
+          "total": 370,
           "series": [
            92,
            93,
            93,
-           0
+           92
           ],
           "shootOff": null
          },
@@ -7501,23 +7501,23 @@
          "position": 4,
          "home": {
           "name": "Reitz, Sandra",
-          "total": 279,
+          "total": 373,
           "series": [
            92,
            94,
            93,
-           0
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hlousek, Julia",
-          "total": 281,
+          "total": 376,
           "series": [
            93,
            95,
            93,
-           0
+           95
           ],
           "shootOff": null
          },
@@ -7528,12 +7528,12 @@
          "position": 5,
          "home": {
           "name": "Raabe, Martin",
-          "total": 286,
+          "total": 378,
           "series": [
            95,
            96,
            95,
-           0
+           92
           ],
           "shootOff": null
          },
@@ -7548,8 +7548,8 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         }
        ]
       },
@@ -7567,7 +7567,7 @@
         {
          "position": 1,
          "home": {
-          "name": null,
+          "name": "Kunkel, Leon",
           "total": 0,
           "series": [
            0,
@@ -7578,7 +7578,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Walter, Robin",
           "total": 0,
           "series": [
            0,
@@ -7594,7 +7594,7 @@
         {
          "position": 2,
          "home": {
-          "name": null,
+          "name": "Ruckerbauer, Mathias",
           "total": 0,
           "series": [
            0,
@@ -7605,7 +7605,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Baumeister, Eduard",
           "total": 0,
           "series": [
            0,
@@ -7621,7 +7621,7 @@
         {
          "position": 3,
          "home": {
-          "name": null,
+          "name": "Drawert, Carolin",
           "total": 0,
           "series": [
            0,
@@ -7632,7 +7632,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Fries, Hugo",
           "total": 0,
           "series": [
            0,
@@ -7648,7 +7648,7 @@
         {
          "position": 4,
          "home": {
-          "name": null,
+          "name": "Meister, Martin",
           "total": 0,
           "series": [
            0,
@@ -7659,7 +7659,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Kudrya, Serhiy",
           "total": 0,
           "series": [
            0,
@@ -7675,7 +7675,7 @@
         {
          "position": 5,
          "home": {
-          "name": null,
+          "name": "Hartig, Sebastian",
           "total": 0,
           "series": [
            0,
@@ -7686,7 +7686,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Wußler, Marco",
           "total": 0,
           "series": [
            0,
@@ -7864,8 +7864,8 @@
        "time": "10:00",
        "home": "HSG München",
        "away": "SV Hubertus Hitzhofen-Oberzell",
-       "homeRings": 1660,
-       "awayRings": 1780,
+       "homeRings": 1842,
+       "awayRings": 1872,
        "homePoints": 0,
        "awayPoints": 5,
        "played": true,
@@ -7874,23 +7874,23 @@
          "position": 1,
          "home": {
           "name": "Martin, Andreas",
-          "total": 278,
+          "total": 371,
           "series": [
            93,
            93,
            92,
-           0
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bres, Klaudia",
-          "total": 289,
+          "total": 381,
           "series": [
            99,
            96,
            94,
-           0
+           92
           ],
           "shootOff": null
          },
@@ -7955,12 +7955,12 @@
          "position": 4,
          "home": {
           "name": "Polischuk, Maria",
-          "total": 271,
+          "total": 360,
           "series": [
            91,
            93,
            87,
-           0
+           89
           ],
           "shootOff": null
          },
@@ -8021,7 +8021,7 @@
         {
          "position": 1,
          "home": {
-          "name": null,
+          "name": "Dubovy, Jindrich",
           "total": 0,
           "series": [
            0,
@@ -8032,7 +8032,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Sauter, Aaron",
           "total": 0,
           "series": [
            0,
@@ -8048,7 +8048,7 @@
         {
          "position": 2,
          "home": {
-          "name": null,
+          "name": "Karsch, Monika",
           "total": 0,
           "series": [
            0,
@@ -8059,7 +8059,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Schwald, Michael",
           "total": 0,
           "series": [
            0,
@@ -8075,7 +8075,7 @@
         {
          "position": 3,
          "home": {
-          "name": null,
+          "name": "Weiß, Simon",
           "total": 0,
           "series": [
            0,
@@ -8086,7 +8086,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Svetlik, Pavel",
           "total": 0,
           "series": [
            0,
@@ -8102,7 +8102,7 @@
         {
          "position": 4,
          "home": {
-          "name": null,
+          "name": "Schultheiß, Christoph",
           "total": 0,
           "series": [
            0,
@@ -8113,7 +8113,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Meyer, Patrick",
           "total": 0,
           "series": [
            0,
@@ -8129,7 +8129,7 @@
         {
          "position": 5,
          "home": {
-          "name": null,
+          "name": "Neisinger, Susanne",
           "total": 0,
           "series": [
            0,
@@ -8140,7 +8140,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Schaich, Enrico",
           "total": 0,
           "series": [
            0,
@@ -11225,7 +11225,7 @@
        378,
        379,
        375,
-       282,
+       376,
        0,
        0
       ]
@@ -11265,7 +11265,7 @@
        381,
        378,
        371,
-       278,
+       372,
        0,
        0
       ]
@@ -11305,7 +11305,7 @@
        370,
        371,
        381,
-       281,
+       376,
        0,
        0
       ]
@@ -11876,7 +11876,7 @@
        385,
        376,
        383,
-       280,
+       375,
        0,
        0
       ]
@@ -11916,7 +11916,7 @@
        0,
        0,
        378,
-       275,
+       370,
        0,
        0
       ]
@@ -11936,7 +11936,7 @@
        371,
        378,
        362,
-       278,
+       370,
        0,
        0
       ]
@@ -11956,7 +11956,7 @@
        375,
        377,
        377,
-       279,
+       373,
        0,
        0
       ]
@@ -11976,7 +11976,7 @@
        0,
        0,
        365,
-       286,
+       378,
        0,
        0
       ]
@@ -12113,7 +12113,7 @@
        0,
        0,
        382,
-       289,
+       381,
        0,
        0
       ]
@@ -12153,7 +12153,7 @@
        380,
        376,
        374,
-       284,
+       380,
        0,
        0
       ]
@@ -12213,7 +12213,7 @@
        370,
        364,
        368,
-       276,
+       366,
        0,
        0
       ]
@@ -12430,7 +12430,7 @@
        376,
        380,
        372,
-       278,
+       371,
        0,
        0
       ]
@@ -12490,7 +12490,7 @@
        370,
        361,
        381,
-       271,
+       360,
        0,
        0
       ]

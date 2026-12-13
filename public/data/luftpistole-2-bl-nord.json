@@ -16,8 +16,8 @@
   {
    "rank": 2,
    "team": "BSG Stadtwerke Norderstedt",
-   "singlePoints": "13:7",
-   "teamPoints": "6:2"
+   "singlePoints": "17:8",
+   "teamPoints": "8:2"
   },
   {
    "rank": 3,
@@ -45,15 +45,15 @@
   },
   {
    "rank": 7,
-   "team": "PC Rendsburg",
+   "team": "SB Süpplingen",
    "singlePoints": "6:14",
    "teamPoints": "0:8"
   },
   {
    "rank": 8,
-   "team": "SB Süpplingen",
-   "singlePoints": "6:14",
-   "teamPoints": "0:8"
+   "team": "PC Rendsburg",
+   "singlePoints": "7:18",
+   "teamPoints": "0:10"
   }
  ],
  "matchDays": [
@@ -2546,146 +2546,146 @@
        "time": "10:00",
        "home": "PC Rendsburg",
        "away": "BSG Stadtwerke Norderstedt",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1790,
+       "awayRings": 1802,
+       "homePoints": 1,
+       "awayPoints": 4,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Deleske, Viktor",
-          "total": 0,
+          "total": 363,
           "series": [
-           0,
-           0,
-           0,
-           0
+           89,
+           94,
+           91,
+           89
           ],
           "shootOff": null
          },
          "away": {
           "name": "Ortiz, Diego",
-          "total": 0,
+          "total": 364,
           "series": [
-           0,
-           0,
-           0,
-           0
+           89,
+           92,
+           91,
+           92
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Nesemann, Holger",
-          "total": 0,
+          "total": 357,
           "series": [
-           0,
-           0,
-           0,
-           0
+           86,
+           91,
+           89,
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Greutner, Daniel",
-          "total": 0,
+          "total": 362,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           91,
+           90,
+           89
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Kannerup, Ian",
-          "total": 0,
+          "total": 359,
           "series": [
-           0,
-           0,
-           0,
-           0
+           88,
+           90,
+           89,
+           92
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kemner, Felix",
-          "total": 0,
+          "total": 365,
           "series": [
-           0,
-           0,
-           0,
-           0
+           88,
+           92,
+           91,
+           94
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Feindt, Joris",
-          "total": 0,
+          "total": 364,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           93,
+           86,
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Marron, Lucie",
-          "total": 0,
+          "total": 356,
           "series": [
-           0,
-           0,
-           0,
-           0
+           87,
+           89,
+           93,
+           87
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Hofmann, Uwe",
-          "total": 0,
+          "total": 347,
           "series": [
-           0,
-           0,
-           0,
-           0
+           89,
+           91,
+           90,
+           77
           ],
           "shootOff": null
          },
          "away": {
           "name": "Scharff Rasmussen, Louise",
-          "total": 0,
+          "total": 355,
           "series": [
-           0,
-           0,
-           0,
-           0
+           90,
+           87,
+           88,
+           90
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -2703,7 +2703,7 @@
         {
          "position": 1,
          "home": {
-          "name": null,
+          "name": "Cordes, Timon",
           "total": 0,
           "series": [
            0,
@@ -2730,7 +2730,7 @@
         {
          "position": 2,
          "home": {
-          "name": null,
+          "name": "Varnhorn, Christoph",
           "total": 0,
           "series": [
            0,
@@ -2757,7 +2757,7 @@
         {
          "position": 3,
          "home": {
-          "name": null,
+          "name": "von Döllen, Timo",
           "total": 0,
           "series": [
            0,
@@ -2784,7 +2784,7 @@
         {
          "position": 4,
          "home": {
-          "name": null,
+          "name": "Wingert, Jennifer",
           "total": 0,
           "series": [
            0,
@@ -2811,7 +2811,7 @@
         {
          "position": 5,
          "home": {
-          "name": null,
+          "name": "Wingert, Marina",
           "total": 0,
           "series": [
            0,
@@ -4600,7 +4600,7 @@
        373,
        370,
        381,
-       0,
+       364,
        0,
        0
       ]
@@ -4616,7 +4616,7 @@
        356,
        363,
        370,
-       0,
+       362,
        0,
        0
       ]
@@ -4648,7 +4648,7 @@
        371,
        360,
        362,
-       0,
+       365,
        0,
        0
       ]
@@ -4664,7 +4664,7 @@
        0,
        0,
        359,
-       0,
+       356,
        0,
        0
       ]
@@ -4680,7 +4680,7 @@
        0,
        0,
        0,
-       0,
+       355,
        0,
        0
       ]
@@ -5390,135 +5390,6 @@
    }
   },
   {
-   "name": "PC Rendsburg",
-   "setlist": {
-    "updatedAt": "2026-11-16T08:45",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Deleske, Viktor",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 370.5,
-      "results": [
-       370,
-       379,
-       364,
-       369,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Nesemann, Holger",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 360.75,
-      "results": [
-       363,
-       365,
-       361,
-       354,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Kannerup, Ian",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 359.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Feindt, Joris",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 358.5,
-      "results": [
-       0,
-       0,
-       358,
-       359,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Schiring, Philip",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 357.5,
-      "results": [
-       355,
-       360,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Hofmann, Uwe",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 356.25,
-      "results": [
-       354,
-       358,
-       355,
-       358,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Kühn, Ronny",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 349.75,
-      "results": [
-       335,
-       355,
-       354,
-       355,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A53F1DEF-2144-433C-B51A-02A36616850F/3039",
-   "club": {
-    "name": "Pistolensport-Club-Rendsburg 1966 e.V. -P.C.R.-",
-    "federation": "Norddeutscher Schützenbund",
-    "street": "Neuwerker Gärten / Am Schießstand 14",
-    "city": "24768 Rendsburg",
-    "website": null,
-    "logo": null
-   }
-  },
-  {
    "name": "SB Süpplingen",
    "setlist": {
     "updatedAt": "2026-11-16T08:45",
@@ -5677,6 +5548,135 @@
     "city": "38373 Süpplingen",
     "website": null,
     "logo": "logos/3FF0C892-0436-42E7-9EE7-294A857E5BC1.webp"
+   }
+  },
+  {
+   "name": "PC Rendsburg",
+   "setlist": {
+    "updatedAt": "2026-11-16T08:45",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Deleske, Viktor",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 370.5,
+      "results": [
+       370,
+       379,
+       364,
+       369,
+       363,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Nesemann, Holger",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 360.75,
+      "results": [
+       363,
+       365,
+       361,
+       354,
+       357,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Kannerup, Ian",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 359.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       359,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Feindt, Joris",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 358.5,
+      "results": [
+       0,
+       0,
+       358,
+       359,
+       364,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Schiring, Philip",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357.5,
+      "results": [
+       355,
+       360,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Hofmann, Uwe",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 356.25,
+      "results": [
+       354,
+       358,
+       355,
+       358,
+       347,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Kühn, Ronny",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 349.75,
+      "results": [
+       335,
+       355,
+       354,
+       355,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A53F1DEF-2144-433C-B51A-02A36616850F/3039",
+   "club": {
+    "name": "Pistolensport-Club-Rendsburg 1966 e.V. -P.C.R.-",
+    "federation": "Norddeutscher Schützenbund",
+    "street": "Neuwerker Gärten / Am Schießstand 14",
+    "city": "24768 Rendsburg",
+    "website": null,
+    "logo": null
    }
   }
  ]
