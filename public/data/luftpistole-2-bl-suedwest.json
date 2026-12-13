@@ -28,7 +28,7 @@
   {
    "rank": 4,
    "team": "SV Altheim-Waldhausen",
-   "singlePoints": "15:10",
+   "singlePoints": "14:11",
    "teamPoints": "6:4"
   },
   {
@@ -46,7 +46,7 @@
   {
    "rank": 7,
    "team": "Sportschützen Püttlingen",
-   "singlePoints": "6:19",
+   "singlePoints": "7:18",
    "teamPoints": "2:8"
   },
   {
@@ -2852,32 +2852,32 @@
        "time": "14:00",
        "home": "SV Altheim-Waldhausen",
        "away": "Sportschützen Püttlingen",
-       "homeRings": 922,
-       "awayRings": 907,
-       "homePoints": 4,
-       "awayPoints": 1,
+       "homeRings": 1386,
+       "awayRings": 1351,
+       "homePoints": 3,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Schwarz, Günther",
-          "total": 183,
+          "total": 277,
           "series": [
            95,
            88,
-           0,
+           94,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Roth, Sébastien",
-          "total": 191,
+          "total": 285,
           "series": [
            98,
            93,
-           0,
+           94,
            0
           ],
           "shootOff": null
@@ -2889,11 +2889,11 @@
          "position": 2,
          "home": {
           "name": "Riedener, Andreas",
-          "total": 185,
+          "total": 280,
           "series": [
            94,
            91,
-           0,
+           95,
            0
           ],
           "shootOff": null
@@ -2916,49 +2916,49 @@
          "position": 3,
          "home": {
           "name": "Laub, Frank",
-          "total": 187,
+          "total": 281,
           "series": [
            96,
            91,
-           0,
+           94,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Weber, Silvain",
-          "total": 178,
+          "total": 352,
           "series": [
            91,
            87,
-           0,
-           0
+           92,
+           82
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Morar, Christian",
-          "total": 180,
+          "total": 272,
           "series": [
            89,
            91,
-           0,
+           92,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Mootz, Thomas",
-          "total": 178,
+          "total": 266,
           "series": [
            92,
            86,
-           0,
+           88,
            0
           ],
           "shootOff": null
@@ -2970,22 +2970,22 @@
          "position": 5,
          "home": {
           "name": "Schwarz, Markus",
-          "total": 187,
+          "total": 276,
           "series": [
            91,
            96,
-           0,
+           89,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schaff, Frédéric",
-          "total": 176,
+          "total": 264,
           "series": [
            88,
            88,
-           0,
+           88,
            0
           ],
           "shootOff": null
@@ -4944,7 +4944,7 @@
        372,
        0,
        367,
-       183,
+       277,
        0,
        0
       ]
@@ -4960,7 +4960,7 @@
        0,
        369,
        372,
-       185,
+       280,
        0,
        0
       ]
@@ -4992,7 +4992,7 @@
        360,
        359,
        365,
-       187,
+       281,
        0,
        0
       ]
@@ -5008,7 +5008,7 @@
        369,
        365,
        362,
-       180,
+       272,
        0,
        0
       ]
@@ -5088,7 +5088,7 @@
        0,
        0,
        0,
-       187,
+       276,
        0,
        0
       ]
@@ -5563,7 +5563,7 @@
        370,
        363,
        366,
-       191,
+       285,
        0,
        0
       ]
@@ -5595,7 +5595,7 @@
        0,
        363,
        353,
-       178,
+       352,
        0,
        0
       ]
@@ -5611,7 +5611,7 @@
        357,
        361,
        360,
-       178,
+       266,
        0,
        0
       ]
@@ -5627,7 +5627,7 @@
        352,
        357,
        351,
-       176,
+       264,
        0,
        0
       ]
