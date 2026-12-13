@@ -28,8 +28,8 @@
   {
    "rank": 4,
    "team": "1. BSGi zu Oelsnitz/Vogtland",
-   "singlePoints": "24:20",
-   "teamPoints": "12:6"
+   "singlePoints": "23:22",
+   "teamPoints": "10:8"
   },
   {
    "rank": 5,
@@ -45,20 +45,20 @@
   },
   {
    "rank": 7,
+   "team": "SV Niedererbach",
+   "singlePoints": "18:27",
+   "teamPoints": "8:10"
+  },
+  {
+   "rank": 8,
    "team": "Spsch Raesfeld",
    "singlePoints": "17:23",
    "teamPoints": "6:10"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "team": "SV Schirumer Leegmoor",
    "singlePoints": "19:25",
-   "teamPoints": "6:12"
-  },
-  {
-   "rank": 9,
-   "team": "SV Niedererbach",
-   "singlePoints": "16:28",
    "teamPoints": "6:12"
   },
   {
@@ -7410,59 +7410,59 @@
        "time": "10:00",
        "home": "SV Niedererbach",
        "away": "1. BSGi zu Oelsnitz/Vogtland",
-       "homeRings": 656,
-       "awayRings": 924,
-       "homePoints": 1,
-       "awayPoints": 3,
+       "homeRings": 1393,
+       "awayRings": 1373,
+       "homePoints": 3,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Günther, Sarah",
-          "total": 189,
+          "total": 280,
           "series": [
            94,
            95,
-           0,
+           91,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Grießbach, Yannic",
-          "total": 189,
+          "total": 374,
           "series": [
            94,
            95,
-           0,
-           0
+           93,
+           92
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Wollnitza, Pascal",
-          "total": 188,
+          "total": 377,
           "series": [
            93,
            95,
-           0,
-           0
+           95,
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Eichel, Enrico",
-          "total": 187,
+          "total": 279,
           "series": [
            95,
            92,
-           0,
+           92,
            0
           ],
           "shootOff": null
@@ -7474,10 +7474,10 @@
          "position": 3,
          "home": {
           "name": "Kozlowski, Krzysztof",
-          "total": 91,
+          "total": 179,
           "series": [
            91,
-           0,
+           88,
            0,
            0
           ],
@@ -7485,11 +7485,11 @@
          },
          "away": {
           "name": "Hirte, Henry",
-          "total": 182,
+          "total": 268,
           "series": [
            89,
            93,
-           0,
+           86,
            0
           ],
           "shootOff": null
@@ -7501,11 +7501,11 @@
          "position": 4,
          "home": {
           "name": "Röller, Dirk",
-          "total": 93,
+          "total": 278,
           "series": [
            93,
-           0,
-           0,
+           93,
+           92,
            0
           ],
           "shootOff": null
@@ -7521,35 +7521,35 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Abram, Enrico",
-          "total": 95,
+          "total": 279,
           "series": [
            95,
-           0,
-           0,
+           92,
+           92,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Stephan, Ronny",
-          "total": 180,
+          "total": 266,
           "series": [
            90,
            90,
-           0,
+           86,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         }
        ]
       },
@@ -7864,8 +7864,8 @@
        "time": "10:00",
        "home": "SV Schirumer Leegmoor",
        "away": "SV Falke Dasbach",
-       "homeRings": 739,
-       "awayRings": 822,
+       "homeRings": 1384,
+       "awayRings": 1459,
        "homePoints": 2,
        "awayPoints": 2,
        "played": true,
@@ -7874,49 +7874,49 @@
          "position": 1,
          "home": {
           "name": "Nooij, Sander",
-          "total": 184,
+          "total": 279,
           "series": [
            91,
            93,
-           0,
+           95,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Polgár, János",
-          "total": 184,
+          "total": 374,
           "series": [
            92,
            92,
-           0,
-           0
+           93,
+           97
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Stürken, Marcel",
-          "total": 94,
+          "total": 276,
           "series": [
            94,
-           0,
-           0,
+           91,
+           91,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Haas, Philipp",
-          "total": 184,
+          "total": 277,
           "series": [
            90,
            94,
-           0,
+           93,
            0
           ],
           "shootOff": null
@@ -7928,22 +7928,22 @@
          "position": 3,
          "home": {
           "name": "Grünhoff, Dennis",
-          "total": 187,
+          "total": 279,
           "series": [
            94,
            93,
-           0,
+           92,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bahrmann, Ann-Kathrin",
-          "total": 91,
+          "total": 263,
           "series": [
            91,
-           0,
-           0,
+           89,
+           83,
            0
           ],
           "shootOff": null
@@ -7955,22 +7955,22 @@
          "position": 4,
          "home": {
           "name": "Ritter, Maik",
-          "total": 181,
+          "total": 274,
           "series": [
            89,
            92,
-           0,
+           93,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Löhr, Sven",
-          "total": 179,
+          "total": 269,
           "series": [
            87,
            92,
-           0,
+           90,
            0
           ],
           "shootOff": null
@@ -7982,28 +7982,28 @@
          "position": 5,
          "home": {
           "name": "Barden, Rainer",
-          "total": 93,
+          "total": 276,
           "series": [
            93,
-           0,
-           0,
+           92,
+           91,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schwender, Matthias",
-          "total": 184,
+          "total": 276,
           "series": [
            91,
            93,
-           0,
+           92,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 1
+         "awayPoint": 0
         }
        ]
       },
@@ -10828,7 +10828,7 @@
        376,
        385,
        381,
-       189,
+       374,
        0,
        0
       ]
@@ -10848,7 +10848,7 @@
        369,
        372,
        379,
-       187,
+       279,
        0,
        0
       ]
@@ -10888,7 +10888,7 @@
        365,
        372,
        369,
-       182,
+       268,
        0,
        0
       ]
@@ -10988,7 +10988,7 @@
        0,
        0,
        364,
-       180,
+       266,
        0,
        0
       ]
@@ -11362,7 +11362,7 @@
        0,
        0,
        0,
-       184,
+       374,
        0,
        0
       ]
@@ -11402,7 +11402,7 @@
        374,
        372,
        0,
-       184,
+       277,
        0,
        0
       ]
@@ -11442,7 +11442,7 @@
        372,
        361,
        0,
-       91,
+       263,
        0,
        0
       ]
@@ -11462,7 +11462,7 @@
        367,
        363,
        0,
-       179,
+       269,
        0,
        0
       ]
@@ -11502,7 +11502,7 @@
        369,
        362,
        0,
-       184,
+       276,
        0,
        0
       ]
@@ -11577,6 +11577,263 @@
     "city": "65510 Idstein",
     "website": "https://www.svfalkedasbach1962ev.de/",
     "logo": "logos/D22D71D2-D718-4C90-B91E-A156885CD38C.webp"
+   }
+  },
+  {
+   "name": "SV Niedererbach",
+   "setlist": {
+    "updatedAt": "2026-11-29T14:43",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Günther, Sarah",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 373,
+      "results": [
+       371,
+       382,
+       376,
+       371,
+       368,
+       371,
+       372,
+       371,
+       280,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Wollnitza, Pascal",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 373,
+      "results": [
+       377,
+       366,
+       376,
+       365,
+       372,
+       376,
+       379,
+       375,
+       377,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Rehnig, Marcel",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 372.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Kozlowski, Krzysztof",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 372.14,
+      "results": [
+       373,
+       371,
+       374,
+       372,
+       372,
+       376,
+       367,
+       0,
+       179,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Röller, Dirk",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 367,
+      "results": [
+       0,
+       0,
+       367,
+       364,
+       371,
+       370,
+       363,
+       363,
+       278,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Abram, Enrico",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 362.6,
+      "results": [
+       354,
+       354,
+       0,
+       0,
+       360,
+       376,
+       369,
+       366,
+       279,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Wagner, Friedhold",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 361,
+      "results": [
+       0,
+       0,
+       360,
+       362,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Pfeifer, Torsten",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 358,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Betzing, Thomas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 355.33,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Setzer, Lars",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 352.5,
+      "results": [
+       358,
+       347,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Costantino, Sara",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       363,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Klinger, Finn",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/AA99CF3C-D17F-4917-B065-3ED86C7B0803/3036",
+   "club": {
+    "name": "SV Niedererbach 1978 e.V.",
+    "federation": "Rheinischer Schützenbund",
+    "street": "Auf der Kaiserwiese 15",
+    "city": "56412 Niedererbach",
+    "website": "https://www.schuetzenvereinniedererbach.de",
+    "logo": "logos/0D497BEF-7428-47F4-A549-8FB319284CA3.webp"
    }
   },
   {
@@ -11876,7 +12133,7 @@
        374,
        375,
        374,
-       184,
+       279,
        0,
        0
       ]
@@ -11896,7 +12153,7 @@
        370,
        370,
        374,
-       185,
+       276,
        0,
        0
       ]
@@ -11916,7 +12173,7 @@
        376,
        363,
        369,
-       187,
+       279,
        0,
        0
       ]
@@ -11936,7 +12193,7 @@
        363,
        368,
        355,
-       181,
+       274,
        0,
        0
       ]
@@ -11996,7 +12253,7 @@
        0,
        0,
        0,
-       185,
+       276,
        0,
        0
       ]
@@ -12071,263 +12328,6 @@
     "city": "26605 Aurich",
     "website": "https://www.sv-schirumer-leegmoor.de",
     "logo": "logos/16D69F85-A2CB-4380-8BEA-9C2BB7E60B99.webp"
-   }
-  },
-  {
-   "name": "SV Niedererbach",
-   "setlist": {
-    "updatedAt": "2026-11-29T14:43",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Günther, Sarah",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 373,
-      "results": [
-       371,
-       382,
-       376,
-       371,
-       368,
-       371,
-       372,
-       371,
-       189,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Wollnitza, Pascal",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 373,
-      "results": [
-       377,
-       366,
-       376,
-       365,
-       372,
-       376,
-       379,
-       375,
-       188,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Rehnig, Marcel",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 372.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Kozlowski, Krzysztof",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 372.14,
-      "results": [
-       373,
-       371,
-       374,
-       372,
-       372,
-       376,
-       367,
-       0,
-       91,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Röller, Dirk",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 367,
-      "results": [
-       0,
-       0,
-       367,
-       364,
-       371,
-       370,
-       363,
-       363,
-       93,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Abram, Enrico",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 362.6,
-      "results": [
-       354,
-       354,
-       0,
-       0,
-       360,
-       376,
-       369,
-       366,
-       95,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Wagner, Friedhold",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 361,
-      "results": [
-       0,
-       0,
-       360,
-       362,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Pfeifer, Torsten",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 358,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Betzing, Thomas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 355.33,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Setzer, Lars",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 352.5,
-      "results": [
-       358,
-       347,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Costantino, Sara",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       363,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Klinger, Finn",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/AA99CF3C-D17F-4917-B065-3ED86C7B0803/3036",
-   "club": {
-    "name": "SV Niedererbach 1978 e.V.",
-    "federation": "Rheinischer Schützenbund",
-    "street": "Auf der Kaiserwiese 15",
-    "city": "56412 Niedererbach",
-    "website": "https://www.schuetzenvereinniedererbach.de",
-    "logo": "logos/0D497BEF-7428-47F4-A549-8FB319284CA3.webp"
    }
   },
   {
