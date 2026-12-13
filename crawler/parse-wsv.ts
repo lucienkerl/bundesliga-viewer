@@ -1,5 +1,5 @@
 import * as cheerio from 'cheerio';
-import type { Match, MatchDay, Pair, Shooter, TableRow, Venue } from '../shared/types.js';
+import type { Match, MatchDay, Pair, Setlist, SetlistEntry, Shooter, TableRow, Venue } from '../shared/types.js';
 import type { Cell, Row } from './pdf.js';
 
 /**
@@ -11,6 +11,14 @@ import type { Cell, Row } from './pdf.js';
 export interface WsvLinks {
   results: string[];
   schedule: string | null;
+  /** The newest seeding list ("Setzliste 6. WK"), or null. */
+  setlist: string | null;
+}
+
+/** Match number of a seeding list file name: "Setzliste 6. WK", "Setzliste 4. WK_quer", "Setzlistequer-WK3". */
+export function setlistNumber(label: string): number | null {
+  const m = /setzliste[^/]*?(?:(\d+)\.?\s*WK|WK\s*-?(\d+))/i.exec(label);
+  return m ? Number(m[1] ?? m[2]) : null;
 }
 
 /** Result and schedule PDFs linked from a league page. Mirrors on other hosts are ignored. */
@@ -26,8 +34,14 @@ export function parseWsvPage(html: string, pageUrl: string): WsvLinks {
   const unique = (urls: string[]) => [...new Set(urls)];
   const results = unique(links.filter((l) => /ergebnis/i.test(l.label)).map((l) => l.url));
   const schedule = links.find((l) => /terminplan/i.test(l.label))?.url ?? null;
+  // Only lists of this league's folder: the page also links a list filed under another league.
+  const folder = decodeURIComponent(new URL(links.find((l) => /ergebnis/i.test(l.label))?.url ?? pageUrl).pathname).replace(/[^/]*$/, '');
+  const setlist =
+    links
+      .filter((l) => setlistNumber(l.label) !== null && decodeURIComponent(new URL(l.url).pathname).startsWith(folder))
+      .sort((a, b) => setlistNumber(b.label)! - setlistNumber(a.label)!)[0]?.url ?? null;
   if (results.length === 0 && !schedule) throw new Error('No result or schedule PDF linked on the WSV page');
-  return { results, schedule };
+  return { results, schedule, setlist };
 }
 
 // Column bands of the result pages (x in PDF points). Away series run S4..S1 from left to right.
@@ -234,4 +248,62 @@ export function buildWsvSeason(results: WsvResults[], schedule: WsvVenue[]): { t
   }));
   completeNames(matchDays);
   return { table: latest.table, matchDays };
+}
+
+export interface WsvSetlists {
+  /** Match the list was made for ("Setzliste für den 6. Wettkampf"). */
+  forMatch: number;
+  /** Seeding list per team name. */
+  teams: Map<string, Setlist>;
+}
+
+/** "347,57" -> 347.57 */
+const decimal = (t: string) => Number(t.replace(',', '.'));
+
+/**
+ * Parses the seeding list: per team the shooters with number, status (S/E/ES), last season's average, the current
+ * average and the result per match ("***" = no result, e.g. a match the opponent did not show up for).
+ * The current average plays the role of the DSB start average: last season's until the shooter has results.
+ */
+export function parseWsvSetlists(pages: Row[][]): WsvSetlists {
+  const teams = new Map<string, Setlist>();
+  let forMatch: number | null = null;
+  let printed: string | null = null;
+  let team: SetlistEntry[] | null = null;
+  let columns: { x: number; match: number }[] = [];
+
+  for (const rows of pages) {
+    for (const row of rows) {
+      const first = row.cells[0]?.text ?? '';
+      const title = /^Setzliste für den (\d+)\. Wettkampf/.exec(row.cells.map((c) => c.text).join(' '));
+      if (title) forMatch = Number(title[1]);
+      const stamp = /^Gedruckt am (\d{2}\.\d{2}\.\d{4}) (\d{2}:\d{2})/.exec(first);
+      if (stamp) printed ??= `${isoDate(stamp[1]!)}T${stamp[2]}`;
+      if (first === 'Verein') {
+        columns = row.cells.filter((c) => c.x >= 570 && isNum(c.text)).map((c) => ({ x: c.x, match: Number(c.text) }));
+        continue;
+      }
+      const nr = row.cells.find((c) => c.x >= 220 && c.x < 245 && isNum(c.text));
+      const st = row.cells.find((c) => c.x >= 245 && c.x < 265 && STATUS.test(c.text));
+      if (!nr || !st) continue;
+      const club = row.cells.find((c) => c.x < 220)?.text;
+      if (club) {
+        team = [];
+        teams.set(club, { updatedAt: null, entries: team });
+      }
+      if (!team) throw new Error(`Seeding list row without a team: ${row.cells.map((c) => c.text).join(' ')}`);
+      if (columns.length === 0) throw new Error('Seeding list without match columns');
+      const name = row.cells.filter((c) => c.x >= 265 && c.x < 425).map((c) => c.text).join(' ');
+      const current = row.cells.find((c) => c.x >= 520 && c.x < 570 && /^\d+,\d+$/.test(c.text));
+      const results = columns.map(() => 0);
+      for (const c of row.cells.filter((c) => c.x >= 570 && isNum(c.text))) {
+        const col = columns.reduce((best, k) => (Math.abs(k.x - c.x) < Math.abs(best.x - c.x) ? k : best));
+        results[col.match - 1] = Number(c.text);
+      }
+      team.push({ rank: Number(nr.text), name, foreign: null, status: st.text, startAverage: current ? decimal(current.text) : 0, results });
+    }
+  }
+  if (forMatch === null || teams.size === 0) throw new Error('No seeding list found in the WSV file');
+  for (const s of teams.values()) s.updatedAt = printed;
+  return { forMatch, teams };
 }

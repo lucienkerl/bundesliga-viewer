@@ -12,7 +12,7 @@ The Württembergischer Schützenverband publishes the league on `wsvligen.de`, o
 |---|---|---|
 | `…Ergebnis…` / `…ERGEBNIS…` | Page 1: matches per host with single and team points, "Tabelle nach dem N. Wettkampftag". Following pages: every match with the five pairs (four series, total, single point, shoot-off, status S/E/ES) | yes |
 | `…Terminplan…` | Draft schedule: date, host, pairings. Also team captains' addresses, phones and e-mails | dates, hosts, pairings and the "Wettkampfort" remark only |
-| `…Setzliste…` | Seeding list | not yet |
+| `…Setzliste…` | Seeding list per team: number, S/E/ES, last season's average, current average, result per match | the newest one of the league folder |
 | Ausschreibung, Mannschaftsführer list | Rules, contacts | no |
 
 robots.txt allows `/.cm4all/uproc.php/` (the PDFs) and asks for a crawl delay of 10 seconds, so requests to
@@ -35,9 +35,15 @@ schedule for dates without results.
 
 ## Model and UI
 
+The seeding list (added 2026-12-13, same day) is the file with the highest match number in the league's folder (the
+page also links a list filed under Landesliga Süd). Results are assigned to the match columns by the x position of the
+header numbers; "***" means no result. The current average ("Aktuell") plays the role of the DSB start average: last
+season's until the shooter has results, then the season average. The Bundesliga rules for regular and substitute
+shooters (Ausschreibung 3.8, 3.9) are not applied to WSV leagues; the team page shows the S/E status as printed, and
+labels name the WSV instead of the DSB.
+
 The league maps onto the existing `LeagueData`: one `MatchDay` per date (a date can hold two rounds, so the site's
-"n. Tag" counts dates, not the WSV's Wettkampftage), one `Venue` per host, match times empty. No setlists, clubs or
-logos. `LeagueRef.source = 'wsv'` selects the crawler and the source line in the footer and on the printed sheet.
+"n. Tag" counts dates, not the WSV's Wettkampftage), one `Venue` per host, match times empty. No clubs or logos. `LeagueRef.source = 'wsv'` selects the crawler and the source line in the footer and on the printed sheet.
 The league appears in the league picker under Luftpistole as "Landesliga Nord".
 
 ## Risks

@@ -32,7 +32,12 @@ function renderClub(team: Team, data: LeagueData): string {
   return `<section class="card pad club">${logoImg(logoHref(c?.logo), 'logo-lg')}<h2>${esc(team.name)}</h2><p class="muted club-lines">${lines.join('<br>')}</p></section>`;
 }
 
-function statusLabel(row: SeedingRow, remaining: number): { text: string; tone: 'ok' | 'info' } {
+/** Organisation whose seeding list is official for the league. */
+const orgOf = (data: LeagueData): string => (data.league.source === 'wsv' ? 'WSV' : 'DSB');
+
+function statusLabel(row: SeedingRow, remaining: number, raw: string, wsv: boolean): { text: string; tone: 'ok' | 'info' } {
+  // The Bundesliga rules for regular and substitute shooters (Ausschreibung 3.8, 3.9) do not apply to WSV leagues.
+  if (wsv) return raw === 'S' ? { text: de.status.stamm, tone: 'ok' } : { text: raw === 'E' ? de.status.ersatz : raw, tone: 'info' };
   if (row.status === 'f') return { text: de.status.f, tone: 'ok' };
   if (row.status === 'ersatz') return { text: de.status.ersatzProgress(3 - (row.startsUntilF ?? 3)), tone: 'info' };
   return row.starts === 0 ? { text: de.status.stammOpen(remaining), tone: 'info' } : { text: de.status.stamm, tone: 'ok' };
@@ -46,6 +51,8 @@ function renderSetlistSection(team: Team, ctx: ViewContext): string {
   const rows = calculateSeeding(team.setlist, running);
   const remaining = remainingMatchDays(ctx.data, team.name);
   const view = ctx.ui.setlistView;
+  const org = orgOf(ctx.data);
+  const wsv = ctx.data.league.source === 'wsv';
   // Names with at least one decided duel link to their entry in the shooter overview.
   const shot = new Set(shooterStats(ctx.data).filter((s) => s.team === team.name).map((s) => s.name));
   const who = (name: string) =>
@@ -53,7 +60,7 @@ function renderSetlistSection(team: Team, ctx: ViewContext): string {
       ? `<a href="${buildHash({ ...ctx.route, view: 'schuetzen', param: team.name, shooter: name })}" title="${esc(de.shooters.openDuels)}">${esc(name)}</a>`
       : esc(name);
   const seg = (['cmp', 'off', 'calc'] as const)
-    .map((v) => `<button class="seg ${view === v ? 'on' : ''}" data-action="sv" data-value="${v}">${de.setlistViews[v]}</button>`)
+    .map((v) => `<button class="seg ${view === v ? 'on' : ''}" data-action="sv" data-value="${v}">${de.setlistViews[v](org)}</button>`)
     .join('');
 
   const days = Math.max(0, ...team.setlist.entries.map((e) => e.results.reduce((last, r, i) => (r > 0 ? i + 1 : last), 0)));
@@ -78,30 +85,30 @@ function renderSetlistSection(team: Team, ctx: ViewContext): string {
           <td class="num strong">${r.calculatedRank}</td><td class="num">${mv}</td></tr>`;
       })
       .join('');
-    table = `<thead><tr><th class="num">${de.cols.official}</th><th>${de.cols.shooter}</th>${dayHeads}<th class="num">${de.cols.startAvg}</th><th class="num">${de.cols.newAvg}</th><th class="num">${de.cols.newRank}</th><th></th></tr></thead><tbody>${body}</tbody>`;
+    table = `<thead><tr><th class="num">${de.cols.official(org)}</th><th>${de.cols.shooter}</th>${dayHeads}<th class="num">${de.cols.startAvg(org)}</th><th class="num">${de.cols.newAvg}</th><th class="num">${de.cols.newRank}</th><th></th></tr></thead><tbody>${body}</tbody>`;
   } else if (view === 'off') {
     const body = team.setlist.entries
       .map((e) => `<tr><td class="num">${e.rank}</td><td>${who(e.name)}${foreignTag(e.foreign)}</td><td>${esc(e.status)}</td><td class="num">${e.startAverage ? avg(e.startAverage) : '–'}</td>${dayCells(e.results)}</tr>`)
       .join('');
-    table = `<thead><tr><th class="num">#</th><th>${de.cols.shooter}</th><th>${de.cols.status}</th><th class="num">${de.cols.startAvg}</th>${dayHeads}</tr></thead><tbody>${body}</tbody>`;
+    table = `<thead><tr><th class="num">#</th><th>${de.cols.shooter}</th><th>${de.cols.status}</th><th class="num">${de.cols.startAvg(org)}</th>${dayHeads}</tr></thead><tbody>${body}</tbody>`;
   } else {
     const body = rows
       .map((r) => {
-        const s = statusLabel(r, remaining);
+        const s = statusLabel(r, remaining, team.setlist!.entries.find((e) => e.name === r.name)?.status ?? '', wsv);
         const shown = r.noBasis ? de.noBasis : avg(r.average);
-        return `<tr><td class="num">${r.calculatedRank}</td><td>${who(r.name)}${foreignTag(r.foreign)}</td><td><span class="tag ${s.tone}">${esc(s.text)}</span></td><td class="num">${r.starts}</td><td class="num strong">${shown}${r.usesStartAverage && !r.noBasis ? ` <span class="dim">${de.startAvgShort}</span>` : ''}</td></tr>`;
+        return `<tr><td class="num">${r.calculatedRank}</td><td>${who(r.name)}${foreignTag(r.foreign)}</td><td><span class="tag ${s.tone}">${esc(s.text)}</span></td><td class="num">${r.starts}</td><td class="num strong">${shown}${r.usesStartAverage && !r.noBasis ? ` <span class="dim">${de.startAvgShort(org)}</span>` : ''}</td></tr>`;
       })
       .join('');
     table = `<thead><tr><th class="num">#</th><th>${de.cols.shooter}</th><th>${de.cols.status}</th><th class="num">${de.cols.starts}</th><th class="num">${de.cols.avgSeason}</th></tr></thead><tbody>${body}</tbody>`;
   }
 
-  const asOf = team.setlist.updatedAt ? de.setlistOfficialAsOf(dateTime(team.setlist.updatedAt)) : '';
+  const asOf = team.setlist.updatedAt ? de.setlistOfficialAsOf(org, dateTime(team.setlist.updatedAt)) : '';
   return `<h2 class="section-title">${de.setlist}</h2>
     <div class="segs">${seg}</div>
     <div class="card table-wrap"><table class="setlist">${table}</table></div>
     ${running.size ? `<p class="muted">* ${esc(de.runningNote([...running].map((i) => de.cols.day(i + 1)).join(', ')))}</p>` : ''}
     ${renderLineup(team, rows, running, ctx)}
-    <p class="muted"><span class="icon">ⓘ</span> ${esc(asOf)}${asOf ? '. ' : ''}${de.setlistNote}</p>`;
+    <p class="muted"><span class="icon">ⓘ</span> ${esc(asOf)}${asOf ? '. ' : ''}${de.setlistNote(org)}</p>`;
 }
 
 function renderLineup(team: Team, rows: SeedingRow[], running: Set<number>, ctx: ViewContext): string {
@@ -114,7 +121,7 @@ function renderLineup(team: Team, rows: SeedingRow[], running: Set<number>, ctx:
     .map((m) => `<button class="seg ${mode === m ? 'on' : ''}" data-action="lu" data-value="${m}">${de.lineup[m]}</button>`)
     .join('');
   const sortSeg = (['official', 'calculated'] as const)
-    .map((o) => `<button class="seg ${sort === o ? 'on' : ''}" data-action="ls" data-value="${o}">${de.lineup.sort[o]}</button>`)
+    .map((o) => `<button class="seg ${sort === o ? 'on' : ''}" data-action="ls" data-value="${o}">${de.lineup.sort[o](orgOf(ctx.data))}</button>`)
     .join('');
   const byName = new Map(rows.map((r) => [r.name, r]));
 
@@ -123,7 +130,7 @@ function renderLineup(team: Team, rows: SeedingRow[], running: Set<number>, ctx:
     `<ol class="lineup-list">${entries
       .map((e, i) => {
         const r = byName.get(e.name);
-        return `<li><span class="pos">${i + 1}</span><span class="who">${esc(e.name)}${foreignTag(e.foreign)}</span><span class="muted">${r ? esc(de.lineup.rankInfo(r.officialRank, r.calculatedRank)) : ''}${r && !r.noBasis ? ` · Ø ${avg(r.average)}` : ''}</span></li>`;
+        return `<li><span class="pos">${i + 1}</span><span class="who">${esc(e.name)}${foreignTag(e.foreign)}</span><span class="muted">${r ? esc(de.lineup.rankInfo(orgOf(ctx.data), r.officialRank, r.calculatedRank)) : ''}${r && !r.noBasis ? ` · Ø ${avg(r.average)}` : ''}</span></li>`;
       })
       .join('')}</ol>`;
 

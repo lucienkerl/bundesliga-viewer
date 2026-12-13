@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { pdfRows, type Row } from '../crawler/pdf';
-import { buildWsvSeason, parseWsvPage, parseWsvResults, parseWsvSchedule } from '../crawler/parse-wsv';
+import { buildWsvSeason, parseWsvPage, parseWsvResults, parseWsvSchedule, parseWsvSetlists, setlistNumber } from '../crawler/parse-wsv';
 
 const fixture = (name: string) => new Uint8Array(readFileSync(new URL(`../crawler/fixtures/${name}`, import.meta.url)));
 
@@ -19,6 +19,36 @@ describe('parseWsvPage', () => {
       'https://www.wsvligen.de/.cm4all/uproc.php/0/LLN/WR_LLN_LP_Ergebnis%203.%20WK.PDF?cdp=a&_=2',
     ]);
     expect(links.schedule).toBe('https://www.wsvligen.de/.cm4all/uproc.php/0/LLN/Entwurf-Terminplan-LLN-LP.pdf?cdp=a&_=3');
+    expect(links.setlist).toBe('https://www.wsvligen.de/.cm4all/uproc.php/0/LLN/Setzliste%206.%20WK.pdf');
+  });
+
+  it('takes the newest seeding list of the league folder', () => {
+    const html = `
+      <a href="/x/LLN/Ergebnis%203.%20WK.PDF">Ergebnis</a>
+      <a href="/x/LLN/Setzliste%204.%20WK_quer.pdf">4</a>
+      <a href="/x/LLN/Setzliste%206.%20WK.pdf">6</a>
+      <a href="/x/LLS/LLN-LP-Setzlistequer-WK7.pdf">filed under another league</a>`;
+    expect(parseWsvPage(html, 'https://www.wsvligen.de/p/').setlist).toBe('https://www.wsvligen.de/x/LLN/Setzliste%206.%20WK.pdf');
+    expect(['Setzliste 6. WK.pdf', 'Setzliste 4. WK_quer.pdf', 'Setzlistequer-WK3.pdf', 'Ergebnis 3. WK'].map(setlistNumber)).toEqual([6, 4, 3, null]);
+  });
+});
+
+describe('parseWsvSetlists (Setzliste für den 6. Wettkampf)', async () => {
+  const s = parseWsvSetlists(await pdfRows(fixture('wsv-lln-lp-setzliste-wk6.pdf')));
+
+  it('reads all teams with the print time', () => {
+    expect(s.forMatch).toBe(6);
+    expect(s.teams.size).toBe(8);
+    expect(s.teams.get('SGi Ludwigsburg II')!.updatedAt).toBe('2026-12-07T11:16');
+  });
+
+  it('puts results into their match column and reads the current average', () => {
+    const lb = s.teams.get('SGi Ludwigsburg II')!.entries;
+    expect(lb[0]).toEqual({ rank: 1, name: 'Hlousek, Julia', foreign: null, status: 'E', startAverage: 377, results: [0, 0, 377, 0, 0, 0, 0] });
+    // "***" in match 4 (the opponent did not show up) counts as no result.
+    expect(lb[2]).toMatchObject({ name: 'Gardener, Gerald', status: 'S', startAverage: 363, results: [364, 0, 0, 0, 362, 0, 0] });
+    expect(lb[8]).toMatchObject({ rank: 9, name: 'Becker, Andreas', startAverage: 0 });
+    expect(s.teams.get('SGi Kornwestheim I')!.entries[9]).toMatchObject({ rank: 10, status: 'ES', name: 'Hinderkott, Matthias' });
   });
 });
 

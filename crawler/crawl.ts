@@ -7,7 +7,7 @@ import { DATA_DIR } from './config.js';
 import { fetchImage, fetchPdf, fetchText } from './http.js';
 import { parseLeaguePage } from './parse-league.js';
 import { parseClub, parseSetlist } from './parse-setlist.js';
-import { buildWsvSeason, parseWsvPage, parseWsvResults, parseWsvSchedule } from './parse-wsv.js';
+import { buildWsvSeason, parseWsvPage, parseWsvResults, parseWsvSchedule, parseWsvSetlists } from './parse-wsv.js';
 import { pdfRows } from './pdf.js';
 
 /**
@@ -91,7 +91,7 @@ export async function crawlLeague(
  */
 async function crawlWsvLeague(league: LeagueRef, previous: LeagueData | null, log: (msg: string) => void): Promise<LeagueData> {
   const links = parseWsvPage(await fetchText(league.url), league.url);
-  const sources = [...links.results, ...(links.schedule ? [links.schedule] : [])];
+  const sources = [...links.results, links.schedule, links.setlist].filter((u): u is string => u !== null);
   if (previous && JSON.stringify(previous.sources) === JSON.stringify(sources)) {
     log('  PDF links unchanged, keeping previous data');
     return { ...previous, league };
@@ -100,6 +100,17 @@ async function crawlWsvLeague(league: LeagueRef, previous: LeagueData | null, lo
   for (const url of links.results) results.push(parseWsvResults(await pdfRows(await fetchPdf(url))));
   const schedule = links.schedule ? parseWsvSchedule(await pdfRows(await fetchPdf(links.schedule))) : [];
   const { table, matchDays } = buildWsvSeason(results, schedule);
-  const teams: Team[] = table.map((r) => ({ name: r.team, setlist: null, clubUrl: null, club: null }));
+  let setlists = new Map<string, Setlist>();
+  if (links.setlist) {
+    try {
+      setlists = parseWsvSetlists(await pdfRows(await fetchPdf(links.setlist))).teams;
+    } catch (err) {
+      log(`  warn: seeding list kept from previous run (${(err as Error).message})`);
+      for (const t of previous?.teams ?? []) if (t.setlist) setlists.set(t.name, t.setlist);
+    }
+  }
+  const teams: Team[] = table.map((r) => ({ name: r.team, setlist: setlists.get(r.team) ?? null, clubUrl: null, club: null }));
+  const unknown = [...setlists.keys()].filter((name) => !table.some((r) => r.team === name));
+  if (unknown.length) log(`  warn: seeding list names teams not in the table: ${unknown.join(', ')}`);
   return { league, table, matchDays, teams, sources };
 }
