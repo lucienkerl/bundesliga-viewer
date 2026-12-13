@@ -10,8 +10,8 @@
   {
    "rank": 1,
    "team": "Hubertus Rettenbach",
-   "singlePoints": "29:16",
-   "teamPoints": "18:0"
+   "singlePoints": "28:17",
+   "teamPoints": "16:2"
   },
   {
    "rank": 2,
@@ -22,8 +22,8 @@
   {
    "rank": 3,
    "team": "SG 1883 Ebersdorf",
-   "singlePoints": "23:17",
-   "teamPoints": "10:6"
+   "singlePoints": "28:17",
+   "teamPoints": "12:6"
   },
   {
    "rank": 4,
@@ -40,30 +40,30 @@
   {
    "rank": 6,
    "team": "SG Edelweiß Scheuring 2",
-   "singlePoints": "21:24",
-   "teamPoints": "8:10"
+   "singlePoints": "22:23",
+   "teamPoints": "10:8"
   },
   {
    "rank": 7,
-   "team": "Bogenschützen Grund",
-   "singlePoints": "18:22",
-   "teamPoints": "6:10"
-  },
-  {
-   "rank": 8,
    "team": "Adlerschützen Unteriglbach",
    "singlePoints": "21:24",
    "teamPoints": "6:12"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "team": "SV Pfeifferhütte",
    "singlePoints": "20:25",
    "teamPoints": "6:12"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "team": "HSG München 2",
+   "singlePoints": "18:27",
+   "teamPoints": "6:12"
+  },
+  {
+   "rank": 10,
+   "team": "Bogenschützen Grund",
    "singlePoints": "18:27",
    "teamPoints": "6:12"
   },
@@ -7944,145 +7944,145 @@
        "time": "16:15",
        "home": "SG 1883 Ebersdorf",
        "away": "Bogenschützen Grund",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
+       "homeRings": 1845,
+       "awayRings": 1805,
+       "homePoints": 5,
        "awayPoints": 0,
-       "played": false,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Kunstmann, Max",
+          "total": 379,
           "series": [
-           0,
-           0,
-           0,
-           0
+           95,
+           93,
+           98,
+           93
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Lipp, Stefan",
+          "total": 372,
           "series": [
-           0,
-           0,
-           0,
-           0
+           94,
+           93,
+           94,
+           91
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Gräf, Benjamin",
+          "total": 370,
           "series": [
-           0,
-           0,
-           0,
-           0
+           90,
+           95,
+           91,
+           94
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Höfl, Kai",
+          "total": 366,
           "series": [
-           0,
-           0,
-           0,
-           0
+           87,
+           91,
+           91,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Wagner, Jan",
+          "total": 374,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           93,
+           96,
+           93
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Schwarzbauer, Hans",
+          "total": 361,
           "series": [
-           0,
-           0,
-           0,
-           0
+           90,
+           87,
+           93,
+           91
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Penner, Waldemar",
+          "total": 363,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           89,
+           91,
+           87
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Mayerhofer, Hermann",
+          "total": 356,
           "series": [
-           0,
-           0,
-           0,
-           0
+           86,
+           91,
+           88,
+           91
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Spickmann, Torsten",
+          "total": 359,
           "series": [
-           0,
-           0,
-           0,
-           0
+           88,
+           87,
+           93,
+           91
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Wingruber, Josef",
+          "total": 350,
           "series": [
-           0,
-           0,
-           0,
-           0
+           87,
+           87,
+           87,
+           89
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -8250,59 +8250,59 @@
        "time": "16:15",
        "home": "SG Edelweiß Scheuring 2",
        "away": "Hubertus Rettenbach",
-       "homeRings": 1115,
-       "awayRings": 1483,
-       "homePoints": 2,
-       "awayPoints": 3,
+       "homeRings": 1831,
+       "awayRings": 1752,
+       "homePoints": 3,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Bösl, Michaela",
-          "total": 187,
+          "total": 367,
           "series": [
            95,
            92,
-           0,
-           0
+           89,
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Seitz, Johannes",
-          "total": 279,
+          "total": 366,
           "series": [
            95,
            90,
            94,
-           0
+           87
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Balg, Henrik",
-          "total": 186,
+          "total": 364,
           "series": [
            95,
            91,
-           0,
-           0
+           90,
+           88
           ],
           "shootOff": null
          },
          "away": {
           "name": "Holzner, Lena",
-          "total": 180,
+          "total": 272,
           "series": [
            92,
            88,
-           0,
+           92,
            0
           ],
           "shootOff": null
@@ -8314,23 +8314,23 @@
          "position": 3,
          "home": {
           "name": "Maisterl, Fabian",
-          "total": 180,
+          "total": 359,
           "series": [
            90,
            90,
-           0,
-           0
+           91,
+           88
           ],
           "shootOff": null
          },
          "away": {
           "name": "Meisinger, Matthias",
-          "total": 282,
+          "total": 372,
           "series": [
            94,
            97,
            91,
-           0
+           90
           ],
           "shootOff": null
          },
@@ -8368,12 +8368,12 @@
          "position": 5,
          "home": {
           "name": "Schupper, Eileen",
-          "total": 185,
+          "total": 364,
           "series": [
            92,
            93,
-           0,
-           0
+           90,
+           89
           ],
           "shootOff": null
          },
@@ -10287,7 +10287,7 @@
        367,
        370,
        360,
-       279,
+       366,
        0,
        0
       ]
@@ -10307,7 +10307,7 @@
        374,
        368,
        366,
-       180,
+       272,
        0,
        0
       ]
@@ -10327,7 +10327,7 @@
        367,
        367,
        372,
-       282,
+       372,
        0,
        0
       ]
@@ -10601,7 +10601,7 @@
        379,
        379,
        380,
-       0,
+       379,
        0,
        0
       ]
@@ -10621,7 +10621,7 @@
        368,
        366,
        370,
-       0,
+       370,
        0,
        0
       ]
@@ -10641,7 +10641,7 @@
        363,
        366,
        371,
-       0,
+       374,
        0,
        0
       ]
@@ -10661,7 +10661,7 @@
        361,
        368,
        365,
-       0,
+       363,
        0,
        0
       ]
@@ -10681,7 +10681,7 @@
        364,
        361,
        353,
-       0,
+       359,
        0,
        0
       ]
@@ -11332,7 +11332,7 @@
        370,
        358,
        367,
-       276,
+       367,
        0,
        0
       ]
@@ -11352,7 +11352,7 @@
        364,
        362,
        370,
-       276,
+       364,
        0,
        0
       ]
@@ -11372,7 +11372,7 @@
        366,
        370,
        359,
-       180,
+       359,
        0,
        0
       ]
@@ -11412,7 +11412,7 @@
        0,
        0,
        360,
-       185,
+       364,
        0,
        0
       ]
@@ -11507,143 +11507,6 @@
     "city": "86937 Scheuring",
     "website": "https://www.edelweiss-scheuring.de",
     "logo": "logos/344D365C-83B0-41B0-8451-20AC8A6488F9.webp"
-   }
-  },
-  {
-   "name": "Bogenschützen Grund",
-   "setlist": {
-    "updatedAt": "2026-12-04T10:37",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Lipp, Stefan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 372.29,
-      "results": [
-       370,
-       364,
-       373,
-       372,
-       373,
-       378,
-       376,
-       374,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Höfl, Kai",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 360.57,
-      "results": [
-       357,
-       351,
-       363,
-       365,
-       359,
-       360,
-       369,
-       363,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Schwarzbauer, Hans",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 358,
-      "results": [
-       350,
-       364,
-       352,
-       362,
-       367,
-       356,
-       355,
-       372,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Mayerhofer, Hermann",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 354.75,
-      "results": [
-       355,
-       353,
-       0,
-       0,
-       0,
-       358,
-       353,
-       361,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Weber, Andreas",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 352.25,
-      "results": [
-       0,
-       0,
-       354,
-       350,
-       349,
-       0,
-       356,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Wingruber, Josef",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 349.67,
-      "results": [
-       357,
-       357,
-       345,
-       353,
-       349,
-       337,
-       0,
-       346,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/446B8D0F-3528-4786-962D-552120C55221/3037",
-   "club": {
-    "name": "Bogenschützen Grund",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Grund 2",
-    "city": "94099 Ruhstorf a. d. Rott",
-    "website": null,
-    "logo": null
    }
   },
   {
@@ -12335,6 +12198,143 @@
     "city": "81379 München",
     "website": "https://www.hauptschuetzen.de",
     "logo": "logos/7AC32355-DE44-4AA1-A690-0169E5CBD39E.webp"
+   }
+  },
+  {
+   "name": "Bogenschützen Grund",
+   "setlist": {
+    "updatedAt": "2026-12-04T10:37",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Lipp, Stefan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 372.29,
+      "results": [
+       370,
+       364,
+       373,
+       372,
+       373,
+       378,
+       376,
+       374,
+       372,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Höfl, Kai",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 360.57,
+      "results": [
+       357,
+       351,
+       363,
+       365,
+       359,
+       360,
+       369,
+       363,
+       366,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Schwarzbauer, Hans",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 358,
+      "results": [
+       350,
+       364,
+       352,
+       362,
+       367,
+       356,
+       355,
+       372,
+       361,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Mayerhofer, Hermann",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 354.75,
+      "results": [
+       355,
+       353,
+       0,
+       0,
+       0,
+       358,
+       353,
+       361,
+       356,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Weber, Andreas",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 352.25,
+      "results": [
+       0,
+       0,
+       354,
+       350,
+       349,
+       0,
+       356,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Wingruber, Josef",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 349.67,
+      "results": [
+       357,
+       357,
+       345,
+       353,
+       349,
+       337,
+       0,
+       346,
+       350,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/446B8D0F-3528-4786-962D-552120C55221/3037",
+   "club": {
+    "name": "Bogenschützen Grund",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Grund 2",
+    "city": "94099 Ruhstorf a. d. Rott",
+    "website": null,
+    "logo": null
    }
   },
   {
