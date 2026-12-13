@@ -4,9 +4,11 @@ import { basename, join } from 'node:path';
 import sharp from 'sharp';
 import type { Club, LeagueData, LeagueRef, Setlist, Team } from '../shared/types.js';
 import { DATA_DIR } from './config.js';
-import { fetchImage, fetchText } from './http.js';
+import { fetchImage, fetchPdf, fetchText } from './http.js';
 import { parseLeaguePage } from './parse-league.js';
 import { parseClub, parseSetlist } from './parse-setlist.js';
+import { buildWsvSeason, parseWsvPage, parseWsvResults, parseWsvSchedule } from './parse-wsv.js';
+import { pdfRows } from './pdf.js';
 
 /**
  * Downloads a club logo, shrinks it to at most 160x160 (WebP, keeps transparency) and stores it in
@@ -50,6 +52,7 @@ export async function crawlLeague(
   options: CrawlOptions,
   log: (msg: string) => void,
 ): Promise<LeagueData> {
+  if (league.source === 'wsv') return crawlWsvLeague(league, previous, log);
   const page = parseLeaguePage(await fetchText(league.url), league.url);
   const teams: Team[] = [];
 
@@ -80,4 +83,23 @@ export async function crawlLeague(
   }
 
   return { league, table: page.table, matchDays: page.matchDays, teams };
+}
+
+/**
+ * Crawls a WSV league: the page lists result PDFs and a schedule PDF. When the links (which carry a version
+ * parameter) did not change since the last run, the previous data is kept without downloading any PDF.
+ */
+async function crawlWsvLeague(league: LeagueRef, previous: LeagueData | null, log: (msg: string) => void): Promise<LeagueData> {
+  const links = parseWsvPage(await fetchText(league.url), league.url);
+  const sources = [...links.results, ...(links.schedule ? [links.schedule] : [])];
+  if (previous && JSON.stringify(previous.sources) === JSON.stringify(sources)) {
+    log('  PDF links unchanged, keeping previous data');
+    return { ...previous, league };
+  }
+  const results = [];
+  for (const url of links.results) results.push(parseWsvResults(await pdfRows(await fetchPdf(url))));
+  const schedule = links.schedule ? parseWsvSchedule(await pdfRows(await fetchPdf(links.schedule))) : [];
+  const { table, matchDays } = buildWsvSeason(results, schedule);
+  const teams: Team[] = table.map((r) => ({ name: r.team, setlist: null, clubUrl: null, club: null }));
+  return { league, table, matchDays, teams, sources };
 }

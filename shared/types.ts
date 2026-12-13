@@ -8,6 +8,8 @@ export interface LeagueRef {
   /** Human readable, e.g. "1. BL Süd". */
   name: string;
   url: string;
+  /** Where the league is published: the DSB Bundesliga site (default) or the WSV league files on wsvligen.de. */
+  source?: 'dsb' | 'wsv';
 }
 
 export interface TableRow {
@@ -118,4 +120,6 @@ export interface LeagueData {
   table: TableRow[];
   matchDays: MatchDay[];
   teams: Team[];
+  /** WSV leagues: the PDF links (with their version parameter) the data was built from. */
+  sources?: string[];
 }

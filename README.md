@@ -6,7 +6,7 @@ A public, mobile-friendly viewer for the DSB Bundesliga (air rifle and air pisto
 
 ## Features
 
-- Match days with expandable single results for every league (data crawled from bundesliga.dsb.de)
+- Match days with expandable single results for every league (data crawled from bundesliga.dsb.de, plus the WSV Landesliga Nord air pistol from the PDF files on wsvligen.de)
 - League tables and team pages (venue, contact, shooters)
 - Official seeding list (Setzliste) next to a calculated preview based on season averages
 - Lineup helper that orders chosen shooters by the seeding list and checks the foreign-shooter rule

@@ -88,11 +88,11 @@ export const de = {
     note: 'Punkte = gewonnene Einzelduelle. Einsätze zählen nur entschiedene Duelle, ein laufender Wettkampf kommt erst nach dem letzten Schuss dazu. Ø Ringe nur aus Einsätzen mit allen vier Serien. Schützen werden je Team gezählt.',
   },
   dataAsOf: (when: string) => `Daten zuletzt geändert ${when}`,
-  source: 'Quelle: bundesliga.dsb.de · inoffiziell',
+  source: (host: string) => `Quelle: ${host} · inoffiziell`,
   sheet: {
     save: 'Bild öffnen',
     print: 'Drucken / als PDF speichern',
     popup: 'Pop-up wurde blockiert. Bitte Pop-ups für diese Seite erlauben.',
-    printedAt: (when: string) => `Ausdruck vom ${when}, erzeugt aus bundesliga.dsb.de`,
+    printedAt: (when: string, host: string) => `Ausdruck vom ${when}, erzeugt aus ${host}`,
   },
 } as const;

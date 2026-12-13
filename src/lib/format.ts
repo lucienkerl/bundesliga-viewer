@@ -12,6 +12,9 @@ export const disciplineLabel = (d: Discipline): string => de.disciplines[d];
 /** "1. BL Süd" -> "1. Bundesliga Süd" */
 export const leagueLong = (l: LeagueRef): string => l.name.replace('BL', 'Bundesliga');
 
+/** Site the league data comes from, for source lines. */
+export const sourceHost = (l: LeagueRef): string => (l.source === 'wsv' ? 'wsvligen.de' : 'bundesliga.dsb.de');
+
 export const leagueTitle = (l: LeagueRef): string => `${disciplineLabel(l.discipline)} ${leagueLong(l)}`;
 
 const parse = (iso: string) => new Date(`${iso}T00:00:00`);

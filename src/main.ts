@@ -2,7 +2,7 @@ import './styles.css';
 import type { LeagueData } from '../shared/types';
 import { de } from './i18n/de';
 import { loadIndex, loadLeague, type DataIndex } from './lib/data';
-import { disciplineLabel, esc, leagueLong, leagueTitle } from './lib/format';
+import { disciplineLabel, esc, leagueLong, leagueTitle, sourceHost } from './lib/format';
 import { buildHash, DEFAULT_ROUTE, leagueId, parseHash, type Route, type View } from './lib/route';
 import { openImage, openSheet } from './print/actions';
 import type { SheetContext } from './print/types';
@@ -99,7 +99,8 @@ function body(): string {
 
 function footer(): string {
   const when = index.generatedAt ? new Date(index.generatedAt).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' }) : '';
-  return `<footer class="foot muted">${when ? `${de.dataAsOf(when)}<br>` : ''}${de.source}</footer>`;
+  const ref = data?.league ?? index.leagues.find((l) => l.id === leagueId(route));
+  return `<footer class="foot muted">${when ? `${de.dataAsOf(when)}<br>` : ''}${de.source(ref ? sourceHost(ref) : 'bundesliga.dsb.de')}</footer>`;
 }
 
 function render(): void {
@@ -112,7 +113,7 @@ function sheetContext(key: string): SheetContext | null {
   const day = data.matchDays.find((x) => x.number === d);
   const match = day?.venues[v ?? -1]?.matches[m ?? -1];
   return day && match
-    ? { league: leagueTitle(data.league), day: day.number, date: day.date, match, homeLogo: teamLogo(data, match.home), awayLogo: teamLogo(data, match.away) }
+    ? { league: leagueTitle(data.league), source: sourceHost(data.league), day: day.number, date: day.date, match, homeLogo: teamLogo(data, match.home), awayLogo: teamLogo(data, match.away) }
     : null;
 }
 

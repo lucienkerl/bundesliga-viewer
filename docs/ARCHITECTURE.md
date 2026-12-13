@@ -3,7 +3,9 @@
 ## Data flow
 
 ```
-bundesliga.dsb.de ──(scheduled GitHub Action, crawler/)──> public/data/*.json ──> static site (src/)
+bundesliga.dsb.de ─┐
+                   ├─(scheduled GitHub Action, crawler/)──> public/data/*.json ──> static site (src/)
+wsvligen.de (PDF) ─┘
 ```
 
 Browsers cannot read bundesliga.dsb.de directly (CORS), so the crawler runs in GitHub Actions,
@@ -37,6 +39,13 @@ the last update.
 - 3.9: Substitutes from lower leagues become regular shooters (F) after three starts (counted by date).
 - Ligaordnung 3.1.3: At most one foreign shooter (A) per team and match.
 - 1.5: The seeding list defines the order of the chosen five shooters; the team chooses who shoots.
+
+## WSV leagues
+
+The Landesliga Nord air pistol of the Württembergischer Schützenverband is read from the PDF files linked on
+wsvligen.de (`crawler/parse-wsv.ts`, text with positions via `unpdf`). Requests to that host wait 10 seconds
+(robots.txt), and the PDFs are only downloaded again when their links change. Details in
+`docs/superpowers/specs/2026-12-13-landesliga-nord-lp.md`.
 
 ## Layout
 

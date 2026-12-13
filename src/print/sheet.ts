@@ -45,7 +45,7 @@ export function renderSheet(ctx: SheetContext, imageUrl: string): string {
     ${rows}
   </table>
   <div class="space"></div>
-  <div class="foot">${esc(de.sheet.printedAt(new Date().toLocaleString('de-DE')))}</div>
+  <div class="foot">${esc(de.sheet.printedAt(new Date().toLocaleString('de-DE'), ctx.source))}</div>
 </div>
 <script>
 // Prepare the image as a blob first, so opening it in a new tab happens synchronously inside the click.

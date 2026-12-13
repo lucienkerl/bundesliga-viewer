@@ -1,13 +1,15 @@
-import { REQUEST_DELAY_MS, USER_AGENT } from './config.js';
+import { HOST_DELAY_MS, REQUEST_DELAY_MS, USER_AGENT } from './config.js';
 
-let last = 0;
+/** Time of the last request per host, so each host gets its own pause. */
+const last = new Map<string, number>();
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 async function request(url: string, accept: string): Promise<Response> {
   for (let attempt = 0; ; attempt++) {
-    const wait = last + REQUEST_DELAY_MS - Date.now();
+    const host = new URL(url).host;
+    const wait = (last.get(host) ?? 0) + (HOST_DELAY_MS[host] ?? REQUEST_DELAY_MS) - Date.now();
     if (wait > 0) await sleep(wait);
-    last = Date.now();
+    last.set(host, Date.now());
     try {
       const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT, Accept: accept } });
       if (res.ok) return res;
@@ -32,4 +34,13 @@ export async function fetchImage(url: string, maxBytes = 500_000): Promise<{ byt
   const bytes = Buffer.from(await res.arrayBuffer());
   if (bytes.length > maxBytes) throw new Error(`Image too large (${bytes.length} bytes) for ${url}`);
   return { bytes, type };
+}
+
+/** Fetches a PDF. Rejects anything that is not a PDF or is unreasonably large. */
+export async function fetchPdf(url: string, maxBytes = 5_000_000): Promise<Uint8Array> {
+  const res = await request(url, 'application/pdf');
+  const bytes = new Uint8Array(await res.arrayBuffer());
+  if (bytes.length > maxBytes) throw new Error(`PDF too large (${bytes.length} bytes) for ${url}`);
+  if (String.fromCharCode(...bytes.subarray(0, 5)) !== '%PDF-') throw new Error(`Not a PDF: ${url}`);
+  return bytes;
 }
