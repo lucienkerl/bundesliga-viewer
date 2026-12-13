@@ -3107,49 +3107,1313 @@
  "teams": [
   {
    "name": "SAbt Niederstetten I",
-   "setlist": null,
+   "setlist": {
+    "updatedAt": "2026-12-07T11:16",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Schmitt, Stefan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 363.6,
+      "results": [
+       363,
+       365,
+       369,
+       359,
+       362,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Augst, Oliver",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 361.4,
+      "results": [
+       364,
+       351,
+       364,
+       365,
+       363,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Kiselev, Vyacheslav",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357,
+      "results": [
+       356,
+       361,
+       353,
+       365,
+       350,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Groß, Alexander",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 356.4,
+      "results": [
+       356,
+       352,
+       360,
+       364,
+       350,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Weidmann, Jürgen",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 336.25,
+      "results": [
+       326,
+       333,
+       343,
+       0,
+       343,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Götzelmann, Stefan",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 328.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Geppert, Thorben",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 325.17,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Richter, Jürgen",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 268,
+      "results": [
+       0,
+       0,
+       0,
+       268,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Weidmann, Fabienne",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
    "clubUrl": null,
    "club": null
   },
   {
    "name": "SSV Flochberg I",
-   "setlist": null,
+   "setlist": {
+    "updatedAt": "2026-12-07T11:16",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Grein, Steffen",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 361.67,
+      "results": [
+       0,
+       0,
+       349,
+       364,
+       372,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Schlosser, Florian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 360.6,
+      "results": [
+       368,
+       357,
+       354,
+       359,
+       365,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Abele, Tobias",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 360.2,
+      "results": [
+       356,
+       357,
+       360,
+       364,
+       364,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Schifferer, Marcus",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 353.6,
+      "results": [
+       346,
+       351,
+       354,
+       356,
+       361,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Schmid, Martin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 345.8,
+      "results": [
+       335,
+       340,
+       343,
+       354,
+       357,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Schlecht, Lucas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 334.5,
+      "results": [
+       341,
+       328,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Matscheko, Thorsten",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 317,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Baumann, Pius",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Etscher, Christian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Schlecht, Martin",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Litke, Benjamin",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
    "clubUrl": null,
    "club": null
   },
   {
    "name": "SV Brainkofen I",
-   "setlist": null,
+   "setlist": {
+    "updatedAt": "2026-12-07T11:16",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Blank, Markus",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 360.5,
+      "results": [
+       364,
+       356,
+       361,
+       361,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Mochmann, Johannes",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 354.75,
+      "results": [
+       352,
+       349,
+       358,
+       360,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Leinmüller, Julia",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 352.5,
+      "results": [
+       352,
+       356,
+       354,
+       348,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Leinmüller, Klaus",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 349.25,
+      "results": [
+       359,
+       350,
+       350,
+       338,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Kopp, Helga",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 342.5,
+      "results": [
+       343,
+       337,
+       337,
+       353,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Bundschuh, Sascha",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 342,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Leinmüller, Armin",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 338,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Maile, Winfried",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 328.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
    "clubUrl": null,
    "club": null
   },
   {
    "name": "SGi Ludwigsburg II",
-   "setlist": null,
+   "setlist": {
+    "updatedAt": "2026-12-07T11:16",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Hlousek, Julia",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 377,
+      "results": [
+       0,
+       0,
+       377,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Kerl, Lucien",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 368,
+      "results": [
+       0,
+       368,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Gardener, Gerald",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 363,
+      "results": [
+       364,
+       0,
+       0,
+       0,
+       362,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Grampes, Wilhelm",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 359,
+      "results": [
+       359,
+       355,
+       360,
+       0,
+       362,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Sarch, Waldemar",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357.5,
+      "results": [
+       356,
+       349,
+       366,
+       0,
+       359,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Frey, Patrick",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 349.25,
+      "results": [
+       341,
+       353,
+       349,
+       0,
+       354,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Frey, Cornelia",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 345.5,
+      "results": [
+       343,
+       338,
+       349,
+       0,
+       352,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Gedler, Tobias",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 335,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Becker, Andreas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Barth, Frank",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Nagel, Sabine",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
    "clubUrl": null,
    "club": null
   },
   {
    "name": "SSV Stuttgart-Untertürkheim I",
-   "setlist": null,
+   "setlist": {
+    "updatedAt": "2026-12-07T11:16",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Miller-Schäfer, Andreas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 366,
+      "results": [
+       363,
+       363,
+       377,
+       369,
+       358,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Sporer, Simon",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 366,
+      "results": [
+       0,
+       366,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "von Kopp-Ostrowski, Dominik",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 359.67,
+      "results": [
+       0,
+       0,
+       364,
+       357,
+       358,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Götz, Sebastian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 358.33,
+      "results": [
+       0,
+       0,
+       352,
+       359,
+       364,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Zipperer, Hans",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 353.33,
+      "results": [
+       0,
+       0,
+       354,
+       343,
+       363,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Saranov, Bogdan",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 350,
+      "results": [
+       0,
+       350,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Hentschel, Klaus-Jörg",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 349.6,
+      "results": [
+       353,
+       354,
+       348,
+       344,
+       349,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Ruhnke, Jannik",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 346,
+      "results": [
+       0,
+       346,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "He, Ruiqi",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 342.8,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Götz, Jürgen",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 342,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
    "clubUrl": null,
    "club": null
   },
   {
    "name": "SV Niedernhall I",
-   "setlist": null,
+   "setlist": {
+    "updatedAt": "2026-12-07T11:16",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Anders, Andreas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 354.33,
+      "results": [
+       346,
+       358,
+       359,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Gottschlich, Marcel",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 353,
+      "results": [
+       0,
+       0,
+       0,
+       357,
+       349,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Fischer, Robert",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 349.8,
+      "results": [
+       347,
+       353,
+       361,
+       352,
+       336,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Groth, Eugen",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 337.2,
+      "results": [
+       317,
+       330,
+       337,
+       356,
+       346,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Köhler, Torben",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 333.6,
+      "results": [
+       321,
+       339,
+       341,
+       334,
+       333,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Weimar, Michael",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 326.8,
+      "results": [
+       310,
+       327,
+       337,
+       318,
+       342,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Schell, Walter",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Hügel, Karl-Heinz",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
    "clubUrl": null,
    "club": null
   },
   {
    "name": "SV Bondorf I",
-   "setlist": null,
+   "setlist": {
+    "updatedAt": "2026-12-07T11:16",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Lutz, Marian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 373.67,
+      "results": [
+       372,
+       374,
+       375,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Sautter, Marc",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 361,
+      "results": [
+       0,
+       0,
+       361,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Erbele, Jens",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 359.67,
+      "results": [
+       364,
+       353,
+       362,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Bauer, Frank",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 350.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Kramer, Daniel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 348.33,
+      "results": [
+       338,
+       346,
+       361,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Fahrner, Daniel",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 339.5,
+      "results": [
+       337,
+       342,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Brekalo, Dražen",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 336.86,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Holler, Dirk",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 336.67,
+      "results": [
+       335,
+       338,
+       337,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Maier, Uwe",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 332,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Erbele, Tobias",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 319.8,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
    "clubUrl": null,
    "club": null
   },
   {
    "name": "SGi Kornwestheim I",
-   "setlist": null,
+   "setlist": {
+    "updatedAt": "2026-12-07T11:16",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Schimpel, Saskia",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357.5,
+      "results": [
+       359,
+       356,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Gmoser, Sophie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357,
+      "results": [
+       358,
+       360,
+       356,
+       357,
+       354,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Wilk, Slawomir",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 356.5,
+      "results": [
+       349,
+       357,
+       0,
+       357,
+       363,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Gustafsson, Lennart",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 349.4,
+      "results": [
+       346,
+       349,
+       361,
+       344,
+       347,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Baumann, Hans-Jörg",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 343,
+      "results": [
+       0,
+       0,
+       347,
+       341,
+       341,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Weissbach, Carolin",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 343,
+      "results": [
+       0,
+       0,
+       343,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Frase, Harald",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 341,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Blank, Natascha",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 336.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Schwarz, Volker",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 318,
+      "results": [
+       0,
+       0,
+       318,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Hinderkott, Matthias",
+      "foreign": null,
+      "status": "ES",
+      "startAverage": 317,
+      "results": [
+       321,
+       321,
+       0,
+       297,
+       329,
+       0,
+       0
+      ]
+     }
+    ]
+   },
    "clubUrl": null,
    "club": null
   }
@@ -3158,6 +4422,7 @@
   "https://www.wsvligen.de/.cm4all/uproc.php/0/WSV-Ligen/Landesliga/Winterrunde%202026-2027/Landesliga%20Nord%20Luftpistole/LLN-LP-ERGEBNIS-WK1-2.PDF?cdp=a&_=1a15355939e",
   "https://www.wsvligen.de/.cm4all/uproc.php/0/WSV-Ligen/Landesliga/Winterrunde%202026-2027/Landesliga%20Nord%20Luftpistole/WR2026-2027_LLN_LP_Ergebnis%203.%20WK.PDF?cdp=a&_=1a1bf23e7a2",
   "https://www.wsvligen.de/.cm4all/uproc.php/0/WSV-Ligen/Landesliga/Winterrunde%202026-2027/Landesliga%20Nord%20Luftpistole/WR2026-2027_LLN_LP_Ergebnis%204.%2B5.%20WK.PDF?cdp=a&_=1a254f6ddf9",
-  "https://www.wsvligen.de/.cm4all/uproc.php/0/WSV-Ligen/Landesliga/Winterrunde%202026-2027/Landesliga%20Nord%20Luftpistole/Entwurf-Terminplan-LLN-LP.pdf?cdp=a&_=19f0236baa8"
+  "https://www.wsvligen.de/.cm4all/uproc.php/0/WSV-Ligen/Landesliga/Winterrunde%202026-2027/Landesliga%20Nord%20Luftpistole/Entwurf-Terminplan-LLN-LP.pdf?cdp=a&_=19f0236baa8",
+  "https://www.wsvligen.de/.cm4all/uproc.php/0/WSV-Ligen/Landesliga/Winterrunde%202026-2027/Landesliga%20Nord%20Luftpistole/WR2026-2027_LLN_LP_Setzliste%206.%20WK.pdf?cdp=a&_=1a254f782ba"
  ]
 }
