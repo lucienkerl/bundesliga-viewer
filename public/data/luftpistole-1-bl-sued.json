@@ -9,14 +9,14 @@
  "table": [
   {
    "rank": 1,
-   "team": "SV Kelheim-Gmünd",
-   "singlePoints": "33:11",
+   "team": "ESV Weil am Rhein",
+   "singlePoints": "38:7",
    "teamPoints": "18:0"
   },
   {
    "rank": 2,
-   "team": "ESV Weil am Rhein",
-   "singlePoints": "36:8",
+   "team": "SV Kelheim-Gmünd",
+   "singlePoints": "32:13",
    "teamPoints": "16:2"
   },
   {
@@ -40,7 +40,7 @@
   {
    "rank": 6,
    "team": "KKS Hambrücken",
-   "singlePoints": "22:22",
+   "singlePoints": "23:22",
    "teamPoints": "10:8"
   },
   {
@@ -70,7 +70,7 @@
   {
    "rank": 11,
    "team": "SG 1928 Glattbach",
-   "singlePoints": "13:31",
+   "singlePoints": "13:32",
    "teamPoints": "2:16"
   },
   {
@@ -7558,59 +7558,59 @@
        "time": "11:30",
        "home": "SG 1928 Glattbach",
        "away": "KKS Hambrücken",
-       "homeRings": 557,
-       "awayRings": 459,
+       "homeRings": 1472,
+       "awayRings": 1483,
        "homePoints": 2,
-       "awayPoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Kunkel, Leon",
-          "total": 94,
+          "total": 283,
           "series": [
            94,
-           0,
-           0,
+           94,
+           95,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Walter, Robin",
-          "total": 94,
+          "total": 385,
           "series": [
            94,
-           0,
-           0,
-           0
+           96,
+           97,
+           98
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Ruckerbauer, Mathias",
-          "total": 98,
+          "total": 288,
           "series": [
            98,
-           0,
-           0,
+           93,
+           97,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Baumeister, Eduard",
-          "total": 91,
+          "total": 273,
           "series": [
            91,
-           0,
-           0,
+           89,
+           93,
            0
           ],
           "shootOff": null
@@ -7622,22 +7622,22 @@
          "position": 3,
          "home": {
           "name": "Drawert, Carolin",
-          "total": 185,
+          "total": 370,
           "series": [
            94,
            91,
-           0,
-           0
+           92,
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Fries, Hugo",
-          "total": 90,
+          "total": 268,
           "series": [
            90,
-           0,
-           0,
+           86,
+           92,
            0
           ],
           "shootOff": null
@@ -7649,22 +7649,22 @@
          "position": 4,
          "home": {
           "name": "Meister, Martin",
-          "total": 91,
+          "total": 271,
           "series": [
            91,
-           0,
-           0,
+           91,
+           89,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kudrya, Serhiy",
-          "total": 92,
+          "total": 276,
           "series": [
            92,
-           0,
-           0,
+           93,
+           91,
            0
           ],
           "shootOff": null
@@ -7676,22 +7676,22 @@
          "position": 5,
          "home": {
           "name": "Hartig, Sebastian",
-          "total": 89,
+          "total": 260,
           "series": [
            89,
-           0,
-           0,
+           86,
+           85,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Wußler, Marco",
-          "total": 92,
+          "total": 281,
           "series": [
            92,
-           0,
-           0,
+           94,
+           95,
            0
           ],
           "shootOff": null
@@ -8012,32 +8012,32 @@
        "time": "11:30",
        "home": "SV Kelheim-Gmünd",
        "away": "ESV Weil am Rhein",
-       "homeRings": 1049,
-       "awayRings": 948,
-       "homePoints": 3,
-       "awayPoints": 1,
+       "homeRings": 1611,
+       "awayRings": 1700,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Dubovy, Jindrich",
-          "total": 288,
+          "total": 385,
           "series": [
            95,
            96,
            97,
-           0
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Sauter, Aaron",
-          "total": 189,
+          "total": 284,
           "series": [
            94,
            95,
-           0,
+           95,
            0
           ],
           "shootOff": null
@@ -8049,22 +8049,22 @@
          "position": 2,
          "home": {
           "name": "Karsch, Monika",
-          "total": 192,
+          "total": 286,
           "series": [
            97,
            95,
-           0,
+           94,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schwald, Michael",
-          "total": 191,
+          "total": 285,
           "series": [
            94,
            97,
-           0,
+           94,
            0
           ],
           "shootOff": null
@@ -8076,77 +8076,77 @@
          "position": 3,
          "home": {
           "name": "Weiß, Simon",
-          "total": 190,
+          "total": 284,
           "series": [
            94,
            96,
-           0,
+           94,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Svetlik, Pavel",
-          "total": 187,
+          "total": 372,
           "series": [
            93,
            94,
-           0,
-           0
+           93,
+           92
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Schultheiß, Christoph",
-          "total": 191,
+          "total": 375,
           "series": [
            97,
            94,
-           0,
-           0
+           92,
+           92
           ],
           "shootOff": null
          },
          "away": {
           "name": "Meyer, Patrick",
-          "total": 191,
+          "total": 378,
           "series": [
            96,
            95,
-           0,
-           0
+           96,
+           91
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
           "name": "Neisinger, Susanne",
-          "total": 188,
+          "total": 281,
           "series": [
            93,
            95,
-           0,
+           93,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schaich, Enrico",
-          "total": 190,
+          "total": 381,
           "series": [
            95,
            95,
-           0,
-           0
+           92,
+           99
           ],
           "shootOff": null
          },
@@ -10138,6 +10138,223 @@
  ],
  "teams": [
   {
+   "name": "ESV Weil am Rhein",
+   "setlist": {
+    "updatedAt": "2026-11-29T14:43",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Bankin, Viktor",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 386,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Sauter, Aaron",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 384,
+      "results": [
+       389,
+       389,
+       382,
+       378,
+       382,
+       382,
+       386,
+       0,
+       284,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Schwald, Michael",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 383.71,
+      "results": [
+       380,
+       393,
+       382,
+       381,
+       380,
+       385,
+       385,
+       378,
+       285,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Omelchuk, Oleg",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 383,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Svetlik, Pavel",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 381,
+      "results": [
+       381,
+       381,
+       0,
+       0,
+       0,
+       0,
+       0,
+       376,
+       372,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Meyer, Patrick",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 379,
+      "results": [
+       377,
+       380,
+       382,
+       380,
+       377,
+       383,
+       374,
+       376,
+       287,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Grisoni, Cédric",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 378,
+      "results": [
+       0,
+       0,
+       375,
+       382,
+       375,
+       380,
+       378,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Schaich, Enrico",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 377.33,
+      "results": [
+       378,
+       372,
+       0,
+       381,
+       377,
+       380,
+       376,
+       381,
+       381,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Garconnot, Sylvain",
+      "foreign": "EU",
+      "status": "E",
+      "startAverage": 372,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Schelken, Nathalie",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 372,
+      "results": [
+       0,
+       0,
+       372,
+       0,
+       0,
+       0,
+       0,
+       361,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/1C87AC6D-81CE-4E72-90EA-13A2EBB4DC9B/3038",
+   "club": {
+    "name": "ESV Weil am Rhein 1926 e.V.",
+    "federation": "Südbadischer Sportschützenverband",
+    "street": "Weiherweg 10",
+    "city": "79576 Weil am Rhein",
+    "website": "https://www.esv-sportschuetzen.de",
+    "logo": "logos/5BFDEADE-ECEB-4C9F-906B-E34D65DD0174.webp"
+   }
+  },
+  {
    "name": "SV Kelheim-Gmünd",
    "setlist": {
     "updatedAt": "2026-11-29T14:43",
@@ -10177,7 +10394,7 @@
        0,
        0,
        377,
-       288,
+       385,
        0,
        0
       ]
@@ -10237,7 +10454,7 @@
        379,
        378,
        380,
-       192,
+       286,
        0,
        0
       ]
@@ -10277,7 +10494,7 @@
        375,
        375,
        375,
-       190,
+       284,
        0,
        0
       ]
@@ -10297,7 +10514,7 @@
        378,
        378,
        374,
-       283,
+       375,
        0,
        0
       ]
@@ -10377,7 +10594,7 @@
        0,
        0,
        371,
-       188,
+       281,
        0,
        0
       ]
@@ -10392,223 +10609,6 @@
     "city": "93309 Kelheim",
     "website": "http://www.kelheim-gmuend.de/",
     "logo": "logos/ECA67E93-E27B-4AF8-8CC2-F7BEF493CA57.webp"
-   }
-  },
-  {
-   "name": "ESV Weil am Rhein",
-   "setlist": {
-    "updatedAt": "2026-11-29T14:43",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Bankin, Viktor",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 386,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Sauter, Aaron",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 384,
-      "results": [
-       389,
-       389,
-       382,
-       378,
-       382,
-       382,
-       386,
-       0,
-       189,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Schwald, Michael",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 383.71,
-      "results": [
-       380,
-       393,
-       382,
-       381,
-       380,
-       385,
-       385,
-       378,
-       191,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Omelchuk, Oleg",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 383,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Svetlik, Pavel",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 381,
-      "results": [
-       381,
-       381,
-       0,
-       0,
-       0,
-       0,
-       0,
-       376,
-       187,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Meyer, Patrick",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 379,
-      "results": [
-       377,
-       380,
-       382,
-       380,
-       377,
-       383,
-       374,
-       376,
-       191,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Grisoni, Cédric",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 378,
-      "results": [
-       0,
-       0,
-       375,
-       382,
-       375,
-       380,
-       378,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Schaich, Enrico",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 377.33,
-      "results": [
-       378,
-       372,
-       0,
-       381,
-       377,
-       380,
-       376,
-       381,
-       282,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Garconnot, Sylvain",
-      "foreign": "EU",
-      "status": "E",
-      "startAverage": 372,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Schelken, Nathalie",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 372,
-      "results": [
-       0,
-       0,
-       372,
-       0,
-       0,
-       0,
-       0,
-       361,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/1C87AC6D-81CE-4E72-90EA-13A2EBB4DC9B/3038",
-   "club": {
-    "name": "ESV Weil am Rhein 1926 e.V.",
-    "federation": "Südbadischer Sportschützenverband",
-    "street": "Weiherweg 10",
-    "city": "79576 Weil am Rhein",
-    "website": "https://www.esv-sportschuetzen.de",
-    "logo": "logos/5BFDEADE-ECEB-4C9F-906B-E34D65DD0174.webp"
    }
   },
   {
@@ -11442,7 +11442,7 @@
        384,
        385,
        388,
-       94,
+       385,
        0,
        0
       ]
@@ -11462,7 +11462,7 @@
        382,
        378,
        378,
-       91,
+       273,
        0,
        0
       ]
@@ -11482,7 +11482,7 @@
        377,
        377,
        366,
-       90,
+       268,
        0,
        0
       ]
@@ -11522,7 +11522,7 @@
        0,
        0,
        373,
-       92,
+       276,
        0,
        0
       ]
@@ -11602,7 +11602,7 @@
        376,
        367,
        374,
-       92,
+       281,
        0,
        0
       ]
@@ -12627,7 +12627,7 @@
        377,
        375,
        372,
-       94,
+       283,
        0,
        0
       ]
@@ -12647,7 +12647,7 @@
        380,
        371,
        382,
-       98,
+       288,
        0,
        0
       ]
@@ -12687,7 +12687,7 @@
        365,
        372,
        366,
-       185,
+       370,
        0,
        0
       ]
@@ -12707,7 +12707,7 @@
        365,
        0,
        373,
-       91,
+       271,
        0,
        0
       ]
@@ -12767,7 +12767,7 @@
        0,
        0,
        346,
-       89,
+       260,
        0,
        0
       ]
