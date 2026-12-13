@@ -7558,8 +7558,8 @@
        "time": "11:30",
        "home": "SV 1935 Kriftel",
        "away": "SV Bassum von 1848",
-       "homeRings": 1786,
-       "awayRings": 1280,
+       "homeRings": 1879,
+       "awayRings": 1549,
        "homePoints": 5,
        "awayPoints": 0,
        "played": true,
@@ -7606,12 +7606,12 @@
          },
          "away": {
           "name": "Rother, Denis",
-          "total": 281,
+          "total": 372,
           "series": [
            93,
            95,
            93,
-           0
+           91
           ],
           "shootOff": null
          },
@@ -7633,12 +7633,12 @@
          },
          "away": {
           "name": "Michel, Pierre",
-          "total": 275,
+          "total": 361,
           "series": [
            93,
            88,
            94,
-           0
+           86
           ],
           "shootOff": null
          },
@@ -7660,12 +7660,12 @@
          },
          "away": {
           "name": "Sandmann, Sascha",
-          "total": 277,
+          "total": 369,
           "series": [
            92,
            93,
            92,
-           0
+           92
           ],
           "shootOff": null
          },
@@ -7676,12 +7676,12 @@
          "position": 5,
          "home": {
           "name": "Spangenberg, Ben",
-          "total": 274,
+          "total": 367,
           "series": [
            93,
            91,
            90,
-           0
+           93
           ],
           "shootOff": null
          },
@@ -8012,8 +8012,8 @@
        "time": "11:30",
        "home": "SSV Fahrdorf",
        "away": "SV Lindwedel",
-       "homeRings": 1447,
-       "awayRings": 1380,
+       "homeRings": 1818,
+       "awayRings": 1829,
        "homePoints": 1,
        "awayPoints": 4,
        "played": true,
@@ -8022,23 +8022,23 @@
          "position": 1,
          "home": {
           "name": "Hansen, Jonas Kofoed",
-          "total": 274,
+          "total": 367,
           "series": [
            89,
            93,
            92,
-           0
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Wilkens, Boris",
-          "total": 280,
+          "total": 375,
           "series": [
            91,
            94,
            95,
-           0
+           95
           ],
           "shootOff": null
          },
@@ -8049,12 +8049,12 @@
          "position": 2,
          "home": {
           "name": "Buchwald, Tjark Wolfgang",
-          "total": 282,
+          "total": 378,
           "series": [
            95,
            92,
            95,
-           0
+           96
           ],
           "shootOff": null
          },
@@ -8069,30 +8069,30 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Wehage Strandgaard, Michelle",
-          "total": 268,
+          "total": 359,
           "series": [
            89,
            92,
            87,
-           0
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schulz, Jascha",
-          "total": 273,
+          "total": 363,
           "series": [
            91,
            93,
            89,
-           0
+           90
           ],
           "shootOff": null
          },
@@ -8103,23 +8103,23 @@
          "position": 4,
          "home": {
           "name": "Sahakian, Gagik",
-          "total": 270,
+          "total": 361,
           "series": [
            91,
            86,
            93,
-           0
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Horstmann, Tim",
-          "total": 278,
+          "total": 369,
           "series": [
            92,
            91,
            95,
-           0
+           91
           ],
           "shootOff": null
          },
@@ -8141,17 +8141,17 @@
          },
          "away": {
           "name": "Scheidler, Fabian",
-          "total": 183,
+          "total": 356,
           "series": [
            92,
            91,
-           0,
-           0
+           85,
+           88
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         }
        ]
       },
@@ -12133,7 +12133,7 @@
        0,
        381,
        0,
-       280,
+       375,
        0,
        0
       ]
@@ -12173,7 +12173,7 @@
        377,
        366,
        0,
-       273,
+       363,
        0,
        0
       ]
@@ -12193,7 +12193,7 @@
        363,
        372,
        0,
-       278,
+       369,
        0,
        0
       ]
@@ -12213,7 +12213,7 @@
        366,
        0,
        0,
-       268,
+       356,
        0,
        0
       ]
@@ -12627,7 +12627,7 @@
        369,
        368,
        371,
-       282,
+       378,
        0,
        0
       ]
@@ -12647,7 +12647,7 @@
        0,
        0,
        0,
-       268,
+       359,
        0,
        0
       ]
@@ -12884,7 +12884,7 @@
        370,
        367,
        360,
-       275,
+       361,
        0,
        0
       ]

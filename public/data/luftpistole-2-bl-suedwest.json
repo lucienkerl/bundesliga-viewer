@@ -27,27 +27,27 @@
   },
   {
    "rank": 4,
-   "team": "ESV Weil am Rhein II",
-   "singlePoints": "7:8",
-   "teamPoints": "4:2"
-  },
-  {
-   "rank": 5,
    "team": "SV Altheim-Waldhausen",
    "singlePoints": "11:9",
    "teamPoints": "4:4"
   },
   {
+   "rank": 5,
+   "team": "ESV Weil am Rhein II",
+   "singlePoints": "9:11",
+   "teamPoints": "4:4"
+  },
+  {
    "rank": 6,
-   "team": "Sportschützen Püttlingen",
-   "singlePoints": "5:15",
+   "team": "SV Walldorf",
+   "singlePoints": "8:12",
    "teamPoints": "2:6"
   },
   {
    "rank": 7,
-   "team": "SV Walldorf",
-   "singlePoints": "5:10",
-   "teamPoints": "0:6"
+   "team": "Sportschützen Püttlingen",
+   "singlePoints": "5:15",
+   "teamPoints": "2:6"
   },
   {
    "rank": 8,
@@ -2076,146 +2076,146 @@
        "time": "11:30",
        "home": "ESV Weil am Rhein II",
        "away": "SV Walldorf",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1790,
+       "awayRings": 1794,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Garconnot, Sylvain",
+          "total": 366,
           "series": [
-           0,
-           0,
-           0,
-           0
+           94,
+           90,
+           89,
+           93
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Rogge, Ronald",
+          "total": 368,
           "series": [
-           0,
-           0,
-           0,
-           0
+           90,
+           92,
+           91,
+           95
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Röthlisberger, Daniela",
+          "total": 367,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           92,
+           91,
+           92
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Besser, Julius",
+          "total": 361,
           "series": [
-           0,
-           0,
-           0,
-           0
+           91,
+           93,
+           87,
+           90
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Pfeffer, Dirk",
+          "total": 362,
           "series": [
-           0,
-           0,
-           0,
-           0
+           91,
+           92,
+           90,
+           89
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Friedrich, Stefanie",
+          "total": 366,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           88,
+           93,
+           93
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Onuseit, Cora",
+          "total": 354,
           "series": [
-           0,
-           0,
-           0,
-           0
+           88,
+           87,
+           87,
+           92
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Reimer, Frank",
+          "total": 341,
           "series": [
-           0,
-           0,
-           0,
-           0
+           83,
+           93,
+           80,
+           85
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Weis, Arno",
+          "total": 341,
           "series": [
-           0,
-           0,
-           0,
-           0
+           86,
+           86,
+           86,
+           83
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Winkler, Meike",
+          "total": 358,
           "series": [
-           0,
-           0,
-           0,
-           0
+           87,
+           93,
+           89,
+           89
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       }
@@ -2382,8 +2382,8 @@
        "time": "11:30",
        "home": "SSabt TSV Ötlingen",
        "away": "Sportschützen Püttlingen",
-       "homeRings": 1285,
-       "awayRings": 1165,
+       "homeRings": 1822,
+       "awayRings": 1791,
        "homePoints": 4,
        "awayPoints": 1,
        "played": true,
@@ -2392,23 +2392,23 @@
          "position": 1,
          "home": {
           "name": "Schaufler, Stefan",
-          "total": 284,
+          "total": 374,
           "series": [
            95,
            95,
            94,
-           0
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Roth, Sébastien",
-          "total": 272,
+          "total": 366,
           "series": [
            94,
            88,
            90,
-           0
+           94
           ],
           "shootOff": null
          },
@@ -2419,23 +2419,23 @@
          "position": 2,
          "home": {
           "name": "Štrbac, Marijana Matea",
-          "total": 281,
+          "total": 371,
           "series": [
            94,
            93,
            94,
-           0
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Romang, Claire",
-          "total": 181,
+          "total": 361,
           "series": [
            87,
            94,
-           0,
-           0
+           88,
+           92
           ],
           "shootOff": null
          },
@@ -2446,23 +2446,23 @@
          "position": 3,
          "home": {
           "name": "Vogler, Amelie",
-          "total": 280,
+          "total": 370,
           "series": [
            90,
            93,
            97,
-           0
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Weber, Silvain",
-          "total": 270,
+          "total": 353,
           "series": [
            89,
-           92,
+           82,
            89,
-           0
+           93
           ],
           "shootOff": null
          },
@@ -2473,23 +2473,23 @@
          "position": 4,
          "home": {
           "name": "Engel, Torben",
-          "total": 263,
+          "total": 350,
           "series": [
            87,
            92,
            84,
-           0
+           87
           ],
           "shootOff": null
          },
          "away": {
           "name": "Mootz, Thomas",
-          "total": 269,
+          "total": 360,
           "series": [
            90,
            90,
            89,
-           0
+           91
           ],
           "shootOff": null
          },
@@ -2500,23 +2500,23 @@
          "position": 5,
          "home": {
           "name": "Blumenthal, Roland",
-          "total": 177,
+          "total": 357,
           "series": [
            88,
            89,
-           0,
-           0
+           90,
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schaff, Frédéric",
-          "total": 173,
+          "total": 351,
           "series": [
            83,
            90,
-           0,
-           0
+           90,
+           88
           ],
           "shootOff": null
          },
@@ -4565,7 +4565,7 @@
        379,
        376,
        0,
-       284,
+       374,
        0,
        0,
        0,
@@ -4605,7 +4605,7 @@
        0,
        368,
        378,
-       281,
+       371,
        0,
        0,
        0,
@@ -4645,7 +4645,7 @@
        372,
        356,
        358,
-       280,
+       370,
        0,
        0,
        0,
@@ -4705,7 +4705,7 @@
        362,
        363,
        346,
-       263,
+       350,
        0,
        0,
        0,
@@ -4725,7 +4725,7 @@
        0,
        0,
        0,
-       177,
+       357,
        0,
        0,
        0,
@@ -4929,223 +4929,6 @@
    }
   },
   {
-   "name": "ESV Weil am Rhein II",
-   "setlist": {
-    "updatedAt": "2026-11-14T18:26",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Schröder, Luca",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 374.33,
-      "results": [
-       371,
-       378,
-       374,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Garconnot, Sylvain",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 369,
-      "results": [
-       367,
-       371,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Röthlisberger, Daniela",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 369,
-      "results": [
-       0,
-       0,
-       369,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Marini, Chiara",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 364,
-      "results": [
-       369,
-       375,
-       348,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Pfeffer, Dirk",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 363.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Frommherz, Andrea",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 361.33,
-      "results": [
-       368,
-       360,
-       356,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Onuseit, Cora",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 360.5,
-      "results": [
-       358,
-       363,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Batku, Manuela",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 355,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Weis, Arno",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 353,
-      "results": [
-       0,
-       0,
-       353,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Jülle, Swen",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/1C87AC6D-81CE-4E72-90EA-13A2EBB4DC9B/3042",
-   "club": {
-    "name": "ESV Weil am Rhein 1926 e.V.",
-    "federation": "Südbadischer Sportschützenverband",
-    "street": "Weiherweg 10",
-    "city": "79576 Weil am Rhein",
-    "website": "https://www.esv-sportschuetzen.de",
-    "logo": "logos/5BFDEADE-ECEB-4C9F-906B-E34D65DD0174.webp"
-   }
-  },
-  {
    "name": "SV Altheim-Waldhausen",
    "setlist": {
     "updatedAt": "2026-11-14T18:25",
@@ -5339,6 +5122,416 @@
    }
   },
   {
+   "name": "ESV Weil am Rhein II",
+   "setlist": {
+    "updatedAt": "2026-11-14T18:26",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Schröder, Luca",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 374.33,
+      "results": [
+       371,
+       378,
+       374,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Garconnot, Sylvain",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 369,
+      "results": [
+       367,
+       371,
+       0,
+       366,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Röthlisberger, Daniela",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 369,
+      "results": [
+       0,
+       0,
+       369,
+       367,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Marini, Chiara",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 364,
+      "results": [
+       369,
+       375,
+       348,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Pfeffer, Dirk",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 363.67,
+      "results": [
+       0,
+       0,
+       0,
+       362,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Frommherz, Andrea",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 361.33,
+      "results": [
+       368,
+       360,
+       356,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Onuseit, Cora",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 360.5,
+      "results": [
+       358,
+       363,
+       0,
+       354,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Batku, Manuela",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 355,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Weis, Arno",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 353,
+      "results": [
+       0,
+       0,
+       353,
+       341,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Jülle, Swen",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/1C87AC6D-81CE-4E72-90EA-13A2EBB4DC9B/3042",
+   "club": {
+    "name": "ESV Weil am Rhein 1926 e.V.",
+    "federation": "Südbadischer Sportschützenverband",
+    "street": "Weiherweg 10",
+    "city": "79576 Weil am Rhein",
+    "website": "https://www.esv-sportschuetzen.de",
+    "logo": "logos/5BFDEADE-ECEB-4C9F-906B-E34D65DD0174.webp"
+   }
+  },
+  {
+   "name": "SV Walldorf",
+   "setlist": {
+    "updatedAt": "2026-11-14T18:25",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Günther, Konstantin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 367.67,
+      "results": [
+       366,
+       362,
+       375,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Jung, Marcel",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 367,
+      "results": [
+       373,
+       361,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Rogge, Ronald",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 365,
+      "results": [
+       0,
+       369,
+       361,
+       368,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Angelov, Dimitar",
+      "foreign": "EU",
+      "status": "E",
+      "startAverage": 362.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Hechler, Jan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 361.5,
+      "results": [
+       364,
+       359,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Besser, Julius",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 359,
+      "results": [
+       0,
+       0,
+       359,
+       361,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Friedrich, Stefanie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357,
+      "results": [
+       354,
+       356,
+       361,
+       366,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Quintel, Karsten",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 353.5,
+      "results": [
+       360,
+       0,
+       347,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Reimer, Frank",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       341,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Enzenauer, Rainer",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Winkler, Meike",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       358,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/79034F62-0512-4350-98FD-CC53A0036494/3042",
+   "club": {
+    "name": "Schützenverein Walldorf",
+    "federation": "Badischer Sportschützenverband",
+    "street": "Rennbahnstraße 69",
+    "city": "69190 Walldorf",
+    "website": "https://www.svwalldorf.de",
+    "logo": "logos/E72DC683-6F02-40DF-AEEB-76C2CD0627F5.webp"
+   }
+  },
+  {
    "name": "Sportschützen Püttlingen",
    "setlist": {
     "updatedAt": "2026-11-14T18:26",
@@ -5369,7 +5562,7 @@
        375,
        370,
        363,
-       272,
+       366,
        0,
        0,
        0
@@ -5385,7 +5578,7 @@
        357,
        371,
        370,
-       181,
+       361,
        0,
        0,
        0
@@ -5401,7 +5594,7 @@
        0,
        0,
        363,
-       270,
+       353,
        0,
        0,
        0
@@ -5417,7 +5610,7 @@
        368,
        357,
        361,
-       269,
+       360,
        0,
        0,
        0
@@ -5433,7 +5626,7 @@
        356,
        352,
        357,
-       173,
+       351,
        0,
        0,
        0
@@ -5529,199 +5722,6 @@
     "city": "66346 Püttlingen",
     "website": null,
     "logo": "logos/0C1E7646-9121-4C25-99BD-711143B62D87.webp"
-   }
-  },
-  {
-   "name": "SV Walldorf",
-   "setlist": {
-    "updatedAt": "2026-11-14T18:25",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Günther, Konstantin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 367.67,
-      "results": [
-       366,
-       362,
-       375,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Jung, Marcel",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 367,
-      "results": [
-       373,
-       361,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Rogge, Ronald",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 365,
-      "results": [
-       0,
-       369,
-       361,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Angelov, Dimitar",
-      "foreign": "EU",
-      "status": "E",
-      "startAverage": 362.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Hechler, Jan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 361.5,
-      "results": [
-       364,
-       359,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Besser, Julius",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 359,
-      "results": [
-       0,
-       0,
-       359,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Friedrich, Stefanie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 357,
-      "results": [
-       354,
-       356,
-       361,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Quintel, Karsten",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 353.5,
-      "results": [
-       360,
-       0,
-       347,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Reimer, Frank",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Enzenauer, Rainer",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Winkler, Meike",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/79034F62-0512-4350-98FD-CC53A0036494/3042",
-   "club": {
-    "name": "Schützenverein Walldorf",
-    "federation": "Badischer Sportschützenverband",
-    "street": "Rennbahnstraße 69",
-    "city": "69190 Walldorf",
-    "website": "https://www.svwalldorf.de",
-    "logo": "logos/E72DC683-6F02-40DF-AEEB-76C2CD0627F5.webp"
    }
   },
   {
