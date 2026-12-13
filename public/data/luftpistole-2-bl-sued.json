@@ -46,7 +46,7 @@
   {
    "rank": 7,
    "team": "SV Pfeifferhütte",
-   "singlePoints": "22:23",
+   "singlePoints": "21:24",
    "teamPoints": "8:10"
   },
   {
@@ -76,7 +76,7 @@
   {
    "rank": 12,
    "team": "Kgl. priv. FSG Bad Tölz",
-   "singlePoints": "16:29",
+   "singlePoints": "17:28",
    "teamPoints": "4:14"
   }
  ],
@@ -8102,20 +8102,20 @@
        "time": "14:45",
        "home": "Kgl. priv. FSG Bad Tölz",
        "away": "SV Pfeifferhütte",
-       "homeRings": 454,
-       "awayRings": 728,
-       "homePoints": 1,
-       "awayPoints": 4,
+       "homeRings": 996,
+       "awayRings": 1007,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Müller, Thomas",
-          "total": 85,
+          "total": 173,
           "series": [
            85,
-           0,
+           88,
            0,
            0
           ],
@@ -8139,11 +8139,11 @@
          "position": 2,
          "home": {
           "name": "Schwaiger, Markus",
-          "total": 96,
+          "total": 276,
           "series": [
            96,
-           0,
-           0,
+           87,
+           93,
            0
           ],
           "shootOff": null
@@ -8159,17 +8159,17 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "Müller, Georg",
-          "total": 94,
+          "total": 188,
           "series": [
            94,
-           0,
+           94,
            0,
            0
           ],
@@ -8177,11 +8177,11 @@
          },
          "away": {
           "name": "Otto, Lukas",
-          "total": 184,
+          "total": 276,
           "series": [
            94,
            90,
-           0,
+           92,
            0
           ],
           "shootOff": null
@@ -8193,10 +8193,10 @@
          "position": 4,
          "home": {
           "name": "Bruckmeier, Barbara",
-          "total": 91,
+          "total": 182,
           "series": [
            91,
-           0,
+           91,
            0,
            0
           ],
@@ -8204,10 +8204,10 @@
          },
          "away": {
           "name": "Kreußel, Peter",
-          "total": 87,
+          "total": 181,
           "series": [
            87,
-           0,
+           94,
            0,
            0
           ],
@@ -8220,10 +8220,10 @@
          "position": 5,
          "home": {
           "name": "Bertl, Michael",
-          "total": 88,
+          "total": 177,
           "series": [
            88,
-           0,
+           89,
            0,
            0
           ],
@@ -8231,10 +8231,10 @@
          },
          "away": {
           "name": "Backmeroff, Matthias",
-          "total": 89,
+          "total": 182,
           "series": [
            89,
-           0,
+           93,
            0,
            0
           ],
@@ -11529,7 +11529,7 @@
        376,
        375,
        361,
-       182,
+       269,
        0,
        0
       ]
@@ -11549,7 +11549,7 @@
        369,
        380,
        368,
-       186,
+       279,
        0,
        0
       ]
@@ -11569,7 +11569,7 @@
        370,
        365,
        362,
-       184,
+       276,
        0,
        0
       ]
@@ -11589,7 +11589,7 @@
        360,
        367,
        366,
-       87,
+       274,
        0,
        0
       ]
@@ -11649,7 +11649,7 @@
        0,
        0,
        364,
-       89,
+       276,
        0,
        0
       ]
@@ -12554,7 +12554,7 @@
        365,
        371,
        373,
-       85,
+       173,
        0,
        0
       ]
@@ -12574,7 +12574,7 @@
        363,
        360,
        369,
-       183,
+       276,
        0,
        0
       ]
@@ -12594,7 +12594,7 @@
        363,
        364,
        358,
-       94,
+       188,
        0,
        0
       ]
@@ -12614,7 +12614,7 @@
        368,
        370,
        359,
-       91,
+       182,
        0,
        0
       ]
@@ -12634,7 +12634,7 @@
        362,
        360,
        350,
-       88,
+       265,
        0,
        0
       ]
