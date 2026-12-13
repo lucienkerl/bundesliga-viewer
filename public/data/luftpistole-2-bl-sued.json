@@ -45,20 +45,20 @@
   },
   {
    "rank": 7,
-   "team": "SV Pfeifferhütte",
-   "singlePoints": "20:24",
-   "teamPoints": "8:10"
-  },
-  {
-   "rank": 8,
    "team": "Bogenschützen Grund",
    "singlePoints": "18:22",
    "teamPoints": "6:10"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "team": "Adlerschützen Unteriglbach",
    "singlePoints": "21:24",
+   "teamPoints": "6:12"
+  },
+  {
+   "rank": 9,
+   "team": "SV Pfeifferhütte",
+   "singlePoints": "20:25",
    "teamPoints": "6:12"
   },
   {
@@ -69,15 +69,15 @@
   },
   {
    "rank": 11,
-   "team": "SV Waldkirch",
-   "singlePoints": "17:28",
+   "team": "Kgl. priv. FSG Bad Tölz",
+   "singlePoints": "18:27",
    "teamPoints": "6:12"
   },
   {
    "rank": 12,
-   "team": "Kgl. priv. FSG Bad Tölz",
-   "singlePoints": "17:27",
-   "teamPoints": "4:14"
+   "team": "SV Waldkirch",
+   "singlePoints": "17:28",
+   "teamPoints": "6:12"
   }
  ],
  "matchDays": [
@@ -8104,7 +8104,7 @@
        "away": "SV Pfeifferhütte",
        "homeRings": 1830,
        "awayRings": 1825,
-       "homePoints": 2,
+       "homePoints": 3,
        "awayPoints": 2,
        "played": true,
        "pairs": [
@@ -8146,7 +8146,7 @@
            93,
            94
           ],
-          "shootOff": null
+          "shootOff": 9
          },
          "away": {
           "name": "Högner, Udo",
@@ -8157,9 +8157,9 @@
            93,
            91
           ],
-          "shootOff": null
+          "shootOff": 8
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
@@ -11510,223 +11510,6 @@
    }
   },
   {
-   "name": "SV Pfeifferhütte",
-   "setlist": {
-    "updatedAt": "2026-12-04T10:37",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Kärner, Rene",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 372,
-      "results": [
-       371,
-       370,
-       373,
-       370,
-       369,
-       376,
-       375,
-       361,
-       362,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Högner, Udo",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 370.14,
-      "results": [
-       373,
-       368,
-       371,
-       369,
-       361,
-       369,
-       380,
-       368,
-       370,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Otto, Lukas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 366.29,
-      "results": [
-       367,
-       364,
-       359,
-       373,
-       366,
-       370,
-       365,
-       362,
-       366,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Kreußel, Peter",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 360.71,
-      "results": [
-       363,
-       359,
-       344,
-       362,
-       370,
-       360,
-       367,
-       366,
-       364,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Fechter, Stefan",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 360,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Heim, Markus",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 359.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Backmeroff, Matthias",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 358,
-      "results": [
-       351,
-       356,
-       362,
-       361,
-       360,
-       0,
-       0,
-       364,
-       363,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Holzammer, Christopher",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 356.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Lang, Bastian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 353,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       353,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Kirschner, Kevin",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 343,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       343,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/996DFE0C-17C5-4A58-9564-80037D54410B/3037",
-   "club": {
-    "name": "SV Pfeifferhütte u. Umgebung",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Schützenstraße 1",
-    "city": "90592 Schwarzenbruck",
-    "website": "https://www.schuetzenverein-pfeifferhuette.de/",
-    "logo": "logos/8885E8B8-CC8F-4505-9385-954DA57C245C.webp"
-   }
-  },
-  {
    "name": "Bogenschützen Grund",
    "setlist": {
     "updatedAt": "2026-12-04T10:37",
@@ -12101,6 +11884,223 @@
    }
   },
   {
+   "name": "SV Pfeifferhütte",
+   "setlist": {
+    "updatedAt": "2026-12-04T10:37",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Kärner, Rene",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 372,
+      "results": [
+       371,
+       370,
+       373,
+       370,
+       369,
+       376,
+       375,
+       361,
+       362,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Högner, Udo",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 370.14,
+      "results": [
+       373,
+       368,
+       371,
+       369,
+       361,
+       369,
+       380,
+       368,
+       370,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Otto, Lukas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 366.29,
+      "results": [
+       367,
+       364,
+       359,
+       373,
+       366,
+       370,
+       365,
+       362,
+       366,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Kreußel, Peter",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 360.71,
+      "results": [
+       363,
+       359,
+       344,
+       362,
+       370,
+       360,
+       367,
+       366,
+       364,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Fechter, Stefan",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 360,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Heim, Markus",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 359.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Backmeroff, Matthias",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 358,
+      "results": [
+       351,
+       356,
+       362,
+       361,
+       360,
+       0,
+       0,
+       364,
+       363,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Holzammer, Christopher",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 356.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Lang, Bastian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 353,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       353,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Kirschner, Kevin",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 343,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       343,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/996DFE0C-17C5-4A58-9564-80037D54410B/3037",
+   "club": {
+    "name": "SV Pfeifferhütte u. Umgebung",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Schützenstraße 1",
+    "city": "90592 Schwarzenbruck",
+    "website": "https://www.schuetzenverein-pfeifferhuette.de/",
+    "logo": "logos/8885E8B8-CC8F-4505-9385-954DA57C245C.webp"
+   }
+  },
+  {
    "name": "HSG München 2",
    "setlist": {
     "updatedAt": "2026-12-12T09:44",
@@ -12338,203 +12338,6 @@
    }
   },
   {
-   "name": "SV Waldkirch",
-   "setlist": {
-    "updatedAt": "2026-12-04T10:37",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Grgic, Dimitrije",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 378.4,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Joldea, Luca",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 375.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Schulz, Sebastian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 370,
-      "results": [
-       369,
-       370,
-       366,
-       379,
-       369,
-       370,
-       367,
-       367,
-       364,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Lichtl, Henrik",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 366.2,
-      "results": [
-       364,
-       362,
-       0,
-       0,
-       368,
-       370,
-       367,
-       368,
-       367,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Rogg, Simon",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365.29,
-      "results": [
-       370,
-       370,
-       368,
-       370,
-       366,
-       353,
-       360,
-       364,
-       368,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Schrotter, Marie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 364.43,
-      "results": [
-       365,
-       363,
-       357,
-       365,
-       368,
-       363,
-       370,
-       348,
-       363,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Lück, Sophia",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 361.29,
-      "results": [
-       361,
-       353,
-       361,
-       356,
-       367,
-       367,
-       364,
-       352,
-       363,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Schlahsa, Andreas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 359,
-      "results": [
-       0,
-       0,
-       362,
-       356,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Schlaier, Daniel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 350,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/4A32C8BB-FDCA-42E2-A744-0B7F5A1A6D62/3037",
-   "club": {
-    "name": "SchV Edelweiß Waldkirch",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Obersorfstraße 24",
-    "city": "89368 Winterbach Ot. Waldkirch",
-    "website": null,
-    "logo": "logos/FE3CF56F-0576-4617-A57F-75F95CCDFAC4.webp"
-   }
-  },
-  {
    "name": "Kgl. priv. FSG Bad Tölz",
    "setlist": {
     "updatedAt": "2026-12-04T10:37",
@@ -12749,6 +12552,203 @@
     "city": "83646 Bad Tölz OT Wackersberg",
     "website": null,
     "logo": null
+   }
+  },
+  {
+   "name": "SV Waldkirch",
+   "setlist": {
+    "updatedAt": "2026-12-04T10:37",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Grgic, Dimitrije",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 378.4,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Joldea, Luca",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 375.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Schulz, Sebastian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 370,
+      "results": [
+       369,
+       370,
+       366,
+       379,
+       369,
+       370,
+       367,
+       367,
+       364,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Lichtl, Henrik",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 366.2,
+      "results": [
+       364,
+       362,
+       0,
+       0,
+       368,
+       370,
+       367,
+       368,
+       367,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Rogg, Simon",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365.29,
+      "results": [
+       370,
+       370,
+       368,
+       370,
+       366,
+       353,
+       360,
+       364,
+       368,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Schrotter, Marie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 364.43,
+      "results": [
+       365,
+       363,
+       357,
+       365,
+       368,
+       363,
+       370,
+       348,
+       363,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Lück, Sophia",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 361.29,
+      "results": [
+       361,
+       353,
+       361,
+       356,
+       367,
+       367,
+       364,
+       352,
+       363,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Schlahsa, Andreas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 359,
+      "results": [
+       0,
+       0,
+       362,
+       356,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Schlaier, Daniel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 350,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/4A32C8BB-FDCA-42E2-A744-0B7F5A1A6D62/3037",
+   "club": {
+    "name": "SchV Edelweiß Waldkirch",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Obersorfstraße 24",
+    "city": "89368 Winterbach Ot. Waldkirch",
+    "website": null,
+    "logo": "logos/FE3CF56F-0576-4617-A57F-75F95CCDFAC4.webp"
    }
   }
  ]
