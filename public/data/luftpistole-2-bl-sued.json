@@ -10,8 +10,8 @@
   {
    "rank": 1,
    "team": "Hubertus Rettenbach",
-   "singlePoints": "26:14",
-   "teamPoints": "16:0"
+   "singlePoints": "29:16",
+   "teamPoints": "18:0"
   },
   {
    "rank": 2,
@@ -40,8 +40,8 @@
   {
    "rank": 6,
    "team": "SG Edelweiß Scheuring 2",
-   "singlePoints": "19:21",
-   "teamPoints": "8:8"
+   "singlePoints": "21:24",
+   "teamPoints": "8:10"
   },
   {
    "rank": 7,
@@ -8250,19 +8250,19 @@
        "time": "16:15",
        "home": "SG Edelweiß Scheuring 2",
        "away": "Hubertus Rettenbach",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 558,
+       "awayRings": 738,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Bösl, Michaela",
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
@@ -8270,26 +8270,26 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Seitz, Johannes",
+          "total": 185,
           "series": [
-           0,
-           0,
+           95,
+           90,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Balg, Henrik",
+          "total": 95,
           "series": [
-           0,
+           95,
            0,
            0,
            0
@@ -8297,26 +8297,26 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Holzner, Lena",
+          "total": 92,
           "series": [
-           0,
+           92,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Maisterl, Fabian",
+          "total": 90,
           "series": [
-           0,
+           90,
            0,
            0,
            0
@@ -8324,10 +8324,10 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Meisinger, Matthias",
+          "total": 94,
           "series": [
-           0,
+           94,
            0,
            0,
            0
@@ -8335,42 +8335,42 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Balg, Marco",
+          "total": 186,
           "series": [
-           0,
-           0,
+           92,
+           94,
            0,
            0
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Diepelt, Christian",
+          "total": 181,
           "series": [
-           0,
-           0,
+           91,
+           90,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Schupper, Eileen",
+          "total": 92,
           "series": [
-           0,
+           92,
            0,
            0,
            0
@@ -8378,18 +8378,18 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Niedermaier, Maria",
+          "total": 186,
           "series": [
-           0,
-           0,
+           93,
+           93,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       }
@@ -10287,7 +10287,7 @@
        367,
        370,
        360,
-       0,
+       185,
        0,
        0
       ]
@@ -10307,7 +10307,7 @@
        374,
        368,
        366,
-       0,
+       92,
        0,
        0
       ]
@@ -10327,7 +10327,7 @@
        367,
        367,
        372,
-       0,
+       191,
        0,
        0
       ]
@@ -10367,7 +10367,7 @@
        372,
        360,
        374,
-       0,
+       181,
        0,
        0
       ]
@@ -10387,7 +10387,7 @@
        0,
        0,
        371,
-       0,
+       186,
        0,
        0
       ]
@@ -11332,7 +11332,7 @@
        370,
        358,
        367,
-       0,
+       95,
        0,
        0
       ]
@@ -11352,7 +11352,7 @@
        364,
        362,
        370,
-       0,
+       95,
        0,
        0
       ]
@@ -11372,7 +11372,7 @@
        366,
        370,
        359,
-       0,
+       90,
        0,
        0
       ]
@@ -11392,7 +11392,7 @@
        361,
        367,
        357,
-       0,
+       186,
        0,
        0
       ]
@@ -11401,7 +11401,7 @@
       "rank": 7,
       "name": "Schupper, Eileen",
       "foreign": null,
-      "status": "E",
+      "status": "F",
       "startAverage": 360,
       "results": [
        0,
@@ -11412,7 +11412,7 @@
        0,
        0,
        360,
-       0,
+       92,
        0,
        0
       ]

@@ -15,9 +15,9 @@
   },
   {
    "rank": 2,
-   "team": "SSV St. Peter",
-   "singlePoints": "11:9",
-   "teamPoints": "6:2"
+   "team": "SSabt TSV Ötlingen",
+   "singlePoints": "15:10",
+   "teamPoints": "8:2"
   },
   {
    "rank": 3,
@@ -27,33 +27,33 @@
   },
   {
    "rank": 4,
-   "team": "SSabt TSV Ötlingen",
-   "singlePoints": "14:11",
+   "team": "SSV St. Peter",
+   "singlePoints": "13:12",
    "teamPoints": "6:4"
   },
   {
    "rank": 5,
    "team": "ESV Weil am Rhein II",
-   "singlePoints": "9:11",
-   "teamPoints": "4:4"
+   "singlePoints": "12:13",
+   "teamPoints": "6:4"
   },
   {
    "rank": 6,
-   "team": "SG Pforzheim",
-   "singlePoints": "10:15",
-   "teamPoints": "2:8"
-  },
-  {
-   "rank": 7,
    "team": "SV Walldorf",
    "singlePoints": "8:17",
    "teamPoints": "2:8"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "team": "Sportschützen Püttlingen",
    "singlePoints": "6:19",
    "teamPoints": "2:8"
+  },
+  {
+   "rank": 8,
+   "team": "SG Pforzheim",
+   "singlePoints": "9:16",
+   "teamPoints": "0:10"
   }
  ],
  "matchDays": [
@@ -2694,146 +2694,146 @@
        "time": "15:30",
        "home": "ESV Weil am Rhein II",
        "away": "SSV St. Peter",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1846,
+       "awayRings": 1842,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Garconnot, Sylvain",
+          "total": 379,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           96,
+           94,
+           93
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Denysiuk, Oleksii",
+          "total": 374,
           "series": [
-           0,
-           0,
-           0,
-           0
+           94,
+           91,
+           94,
+           95
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Röthlisberger, Daniela",
+          "total": 375,
           "series": [
-           0,
-           0,
-           0,
-           0
+           95,
+           93,
+           96,
+           91
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Pitschke, Aileen",
+          "total": 377,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           95,
+           92,
+           94
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Pfeffer, Dirk",
+          "total": 377,
           "series": [
-           0,
-           0,
-           0,
-           0
+           95,
+           95,
+           93,
+           94
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Franke, Max",
+          "total": 361,
           "series": [
-           0,
-           0,
-           0,
-           0
+           90,
+           87,
+           93,
+           91
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Onuseit, Cora",
+          "total": 365,
           "series": [
-           0,
-           0,
-           0,
-           0
+           88,
+           93,
+           92,
+           92
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Gissler, Andreas",
+          "total": 363,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           91,
+           92,
+           88
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Weis, Arno",
+          "total": 350,
           "series": [
-           0,
-           0,
-           0,
-           0
+           87,
+           86,
+           89,
+           88
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Borrmann, Nils",
+          "total": 367,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           92,
+           94,
+           89
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       }
@@ -3000,10 +3000,10 @@
        "time": "15:30",
        "home": "SG Pforzheim",
        "away": "SSabt TSV Ötlingen",
-       "homeRings": 1632,
-       "awayRings": 1540,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 1814,
+       "awayRings": 1818,
+       "homePoints": 2,
+       "awayPoints": 3,
        "played": true,
        "pairs": [
         {
@@ -3048,17 +3048,17 @@
          },
          "away": {
           "name": "Štrbac, Marijana Matea",
-          "total": 278,
+          "total": 373,
           "series": [
            92,
            94,
            92,
-           0
+           95
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 3,
@@ -3075,12 +3075,12 @@
          },
          "away": {
           "name": "Vogler, Amelie",
-          "total": 267,
+          "total": 357,
           "series": [
            89,
            92,
            86,
-           0
+           90
           ],
           "shootOff": null
          },
@@ -3091,23 +3091,23 @@
          "position": 4,
          "home": {
           "name": "Mäken, Alina",
-          "total": 273,
+          "total": 365,
           "series": [
            95,
            91,
            87,
-           0
+           92
           ],
           "shootOff": null
          },
          "away": {
           "name": "Scharpf, Stefan",
-          "total": 264,
+          "total": 357,
           "series": [
            89,
            90,
            85,
-           0
+           93
           ],
           "shootOff": null
          },
@@ -3118,12 +3118,12 @@
          "position": 5,
          "home": {
           "name": "Iles, Stevan",
-          "total": 269,
+          "total": 359,
           "series": [
            87,
            92,
            90,
-           0
+           90
           ],
           "shootOff": null
          },
@@ -4531,17 +4531,21 @@
    }
   },
   {
-   "name": "SSV St. Peter",
+   "name": "SSabt TSV Ötlingen",
    "setlist": {
-    "updatedAt": "2026-11-14T18:25",
+    "updatedAt": "2026-11-14T18:24",
     "entries": [
      {
       "rank": 1,
-      "name": "Reimann, Theodor",
+      "name": "Dikec, Yusuf",
       "foreign": "A",
       "status": "E",
-      "startAverage": 376,
+      "startAverage": 388,
       "results": [
+       0,
+       0,
+       0,
+       0,
        0,
        0,
        0,
@@ -4553,15 +4557,19 @@
      },
      {
       "rank": 2,
-      "name": "Denysiuk, Oleksii",
-      "foreign": "A",
+      "name": "Schaufler, Stefan",
+      "foreign": null,
       "status": "S",
-      "startAverage": 372.5,
+      "startAverage": 377.5,
       "results": [
-       372,
-       373,
+       379,
+       376,
        0,
-       367,
+       374,
+       363,
+       0,
+       0,
+       0,
        0,
        0,
        0
@@ -4569,15 +4577,19 @@
      },
      {
       "rank": 3,
-      "name": "Pitschke, Aileen",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 370,
+      "name": "Veccaro, Margherita Brigida",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 373.5,
       "results": [
-       372,
-       371,
-       367,
-       381,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
        0,
        0,
        0
@@ -4585,15 +4597,19 @@
      },
      {
       "rank": 4,
-      "name": "Franke, Max",
-      "foreign": null,
+      "name": "Štrbac, Marijana Matea",
+      "foreign": "AS",
       "status": "S",
-      "startAverage": 366,
+      "startAverage": 373,
       "results": [
+       0,
+       368,
+       378,
        371,
-       365,
-       362,
-       370,
+       373,
+       0,
+       0,
+       0,
        0,
        0,
        0
@@ -4601,14 +4617,18 @@
      },
      {
       "rank": 5,
-      "name": "Gissler, Andreas",
+      "name": "Kobarg, Jörg",
       "foreign": null,
       "status": "E",
-      "startAverage": 365,
+      "startAverage": 366.5,
       "results": [
-       0,
-       0,
        365,
+       0,
+       368,
+       0,
+       0,
+       0,
+       0,
        0,
        0,
        0,
@@ -4617,15 +4637,19 @@
      },
      {
       "rank": 6,
-      "name": "Borrmann, Nils",
+      "name": "Vogler, Amelie",
       "foreign": null,
       "status": "S",
-      "startAverage": 364.33,
+      "startAverage": 362,
       "results": [
-       364,
-       362,
-       367,
        372,
+       356,
+       358,
+       370,
+       357,
+       0,
+       0,
+       0,
        0,
        0,
        0
@@ -4633,14 +4657,18 @@
      },
      {
       "rank": 7,
-      "name": "Mark, Matthias",
+      "name": "Mauch, Maximilian",
       "foreign": null,
       "status": "S",
-      "startAverage": 363,
+      "startAverage": 361,
       "results": [
-       365,
        363,
-       361,
+       360,
+       360,
+       0,
+       0,
+       0,
+       0,
        0,
        0,
        0,
@@ -4649,12 +4677,16 @@
      },
      {
       "rank": 8,
-      "name": "Borrmann, Jan",
+      "name": "Scharpf, Stefan",
       "foreign": null,
       "status": "E",
-      "startAverage": 0,
+      "startAverage": 359,
       "results": [
        0,
+       0,
+       0,
+       0,
+       357,
        0,
        0,
        0,
@@ -4665,15 +4697,59 @@
      },
      {
       "rank": 9,
-      "name": "Borrmann, Nele",
+      "name": "Engel, Torben",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357,
+      "results": [
+       362,
+       363,
+       346,
+       350,
+       368,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Blumenthal, Roland",
       "foreign": null,
       "status": "E",
-      "startAverage": 0,
+      "startAverage": 355.5,
       "results": [
        0,
        0,
        0,
-       334,
+       357,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Holzner, Philipp",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 346.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
        0,
        0,
        0
@@ -4681,14 +4757,14 @@
      }
     ]
    },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/2BA08FAE-FB99-485C-875A-C47699A6E070/3042",
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/1A061130-A24A-4073-86A7-EDF8FABD879C/3042",
    "club": {
-    "name": "Sportschützenverein St. Peter e.V.",
-    "federation": "Südbadischer Sportschützenverband",
-    "street": "Glottertalstraße 24",
-    "city": "79271 St. Peter",
-    "website": "https://www.ssv-st-peter.de",
-    "logo": "logos/7E8332DA-C27F-42A8-8856-AB11BE0B4F21.webp"
+    "name": "SSAbt Ötlingen",
+    "federation": "Württembergischer Schützenverband",
+    "street": "Rübholz 1",
+    "city": "73230 Kirchheim/Teck",
+    "website": "https://www.tsv-oetlingen.de",
+    "logo": "logos/CB220CAC-B5A2-40DC-99DF-1302217E689E.webp"
    }
   },
   {
@@ -4885,21 +4961,17 @@
    }
   },
   {
-   "name": "SSabt TSV Ötlingen",
+   "name": "SSV St. Peter",
    "setlist": {
-    "updatedAt": "2026-11-14T18:24",
+    "updatedAt": "2026-11-14T18:25",
     "entries": [
      {
       "rank": 1,
-      "name": "Dikec, Yusuf",
+      "name": "Reimann, Theodor",
       "foreign": "A",
       "status": "E",
-      "startAverage": 388,
+      "startAverage": 376,
       "results": [
-       0,
-       0,
-       0,
-       0,
        0,
        0,
        0,
@@ -4911,118 +4983,94 @@
      },
      {
       "rank": 2,
-      "name": "Schaufler, Stefan",
-      "foreign": null,
+      "name": "Denysiuk, Oleksii",
+      "foreign": "A",
       "status": "S",
-      "startAverage": 377.5,
+      "startAverage": 372.5,
       "results": [
-       379,
-       376,
+       372,
+       373,
        0,
+       367,
        374,
-       363,
-       0,
-       0,
-       0,
-       0,
        0,
        0
       ]
      },
      {
       "rank": 3,
-      "name": "Veccaro, Margherita Brigida",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 373.5,
+      "name": "Pitschke, Aileen",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 370,
       "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
+       372,
+       371,
+       367,
+       381,
+       377,
        0,
        0
       ]
      },
      {
       "rank": 4,
-      "name": "Štrbac, Marijana Matea",
-      "foreign": "AS",
+      "name": "Franke, Max",
+      "foreign": null,
       "status": "S",
-      "startAverage": 373,
+      "startAverage": 366,
       "results": [
-       0,
-       368,
-       378,
        371,
-       278,
-       0,
-       0,
-       0,
-       0,
+       365,
+       362,
+       370,
+       361,
        0,
        0
       ]
      },
      {
       "rank": 5,
-      "name": "Kobarg, Jörg",
+      "name": "Gissler, Andreas",
       "foreign": null,
       "status": "E",
-      "startAverage": 366.5,
+      "startAverage": 365,
       "results": [
+       0,
+       0,
        365,
        0,
-       368,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
+       363,
        0,
        0
       ]
      },
      {
       "rank": 6,
-      "name": "Vogler, Amelie",
+      "name": "Borrmann, Nils",
       "foreign": null,
       "status": "S",
-      "startAverage": 362,
+      "startAverage": 364.33,
       "results": [
+       364,
+       362,
+       367,
        372,
-       356,
-       358,
-       370,
-       267,
-       0,
-       0,
-       0,
-       0,
+       367,
        0,
        0
       ]
      },
      {
       "rank": 7,
-      "name": "Mauch, Maximilian",
+      "name": "Mark, Matthias",
       "foreign": null,
       "status": "S",
-      "startAverage": 361,
+      "startAverage": 363,
       "results": [
+       365,
        363,
-       360,
-       360,
-       0,
-       0,
-       0,
-       0,
+       361,
        0,
        0,
        0,
@@ -5031,16 +5079,12 @@
      },
      {
       "rank": 8,
-      "name": "Scharpf, Stefan",
+      "name": "Borrmann, Jan",
       "foreign": null,
       "status": "E",
-      "startAverage": 359,
+      "startAverage": 0,
       "results": [
        0,
-       0,
-       0,
-       0,
-       264,
        0,
        0,
        0,
@@ -5051,59 +5095,15 @@
      },
      {
       "rank": 9,
-      "name": "Engel, Torben",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 357,
-      "results": [
-       362,
-       363,
-       346,
-       350,
-       368,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Blumenthal, Roland",
+      "name": "Borrmann, Nele",
       "foreign": null,
       "status": "E",
-      "startAverage": 355.5,
+      "startAverage": 0,
       "results": [
        0,
        0,
        0,
-       357,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Holzner, Philipp",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 346.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
+       334,
        0,
        0,
        0
@@ -5111,14 +5111,14 @@
      }
     ]
    },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/1A061130-A24A-4073-86A7-EDF8FABD879C/3042",
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/2BA08FAE-FB99-485C-875A-C47699A6E070/3042",
    "club": {
-    "name": "SSAbt Ötlingen",
-    "federation": "Württembergischer Schützenverband",
-    "street": "Rübholz 1",
-    "city": "73230 Kirchheim/Teck",
-    "website": "https://www.tsv-oetlingen.de",
-    "logo": "logos/CB220CAC-B5A2-40DC-99DF-1302217E689E.webp"
+    "name": "Sportschützenverein St. Peter e.V.",
+    "federation": "Südbadischer Sportschützenverband",
+    "street": "Glottertalstraße 24",
+    "city": "79271 St. Peter",
+    "website": "https://www.ssv-st-peter.de",
+    "logo": "logos/7E8332DA-C27F-42A8-8856-AB11BE0B4F21.webp"
    }
   },
   {
@@ -5157,7 +5157,7 @@
        371,
        0,
        366,
-       0,
+       379,
        0,
        0,
        0,
@@ -5170,14 +5170,14 @@
       "rank": 3,
       "name": "Röthlisberger, Daniela",
       "foreign": "A",
-      "status": "E",
+      "status": "F",
       "startAverage": 369,
       "results": [
        0,
        0,
        369,
        367,
-       0,
+       375,
        0,
        0,
        0,
@@ -5217,7 +5217,7 @@
        0,
        0,
        362,
-       0,
+       377,
        0,
        0,
        0,
@@ -5257,7 +5257,7 @@
        363,
        0,
        354,
-       0,
+       365,
        0,
        0,
        0,
@@ -5290,14 +5290,14 @@
       "rank": 9,
       "name": "Weis, Arno",
       "foreign": null,
-      "status": "E",
+      "status": "F",
       "startAverage": 353,
       "results": [
        0,
        0,
        353,
        341,
-       0,
+       350,
        0,
        0,
        0,
@@ -5336,167 +5336,6 @@
     "city": "79576 Weil am Rhein",
     "website": "https://www.esv-sportschuetzen.de",
     "logo": "logos/5BFDEADE-ECEB-4C9F-906B-E34D65DD0174.webp"
-   }
-  },
-  {
-   "name": "SG Pforzheim",
-   "setlist": {
-    "updatedAt": "2026-11-14T18:26",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Grabs, Frederick",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 366.33,
-      "results": [
-       358,
-       371,
-       370,
-       364,
-       361,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Stathel, Stephan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365.5,
-      "results": [
-       367,
-       364,
-       0,
-       362,
-       368,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Weiß, Felix",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 359,
-      "results": [
-       0,
-       0,
-       359,
-       363,
-       361,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Barner, Daniel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 358.67,
-      "results": [
-       358,
-       363,
-       355,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Mäken, Alina",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 357.33,
-      "results": [
-       360,
-       362,
-       350,
-       372,
-       273,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Iles, Stevan",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 354,
-      "results": [
-       360,
-       350,
-       352,
-       355,
-       269,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Fritsch, Ralf",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Chadde, Martina",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Pfizenmayer, Dan",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/D76955E2-3F4E-46BE-85A4-5F72238BDFEB/3042",
-   "club": {
-    "name": "Schützengesellschaft Pforzheim 1450",
-    "federation": "Badischer Sportschützenverband",
-    "street": "Kirschenpfad 1",
-    "city": "75181 Pforzheim",
-    "website": "https://sgpf.de",
-    "logo": "logos/C35CFE6D-E81F-43BC-8F82-0148D80064BA.webp"
    }
   },
   {
@@ -5883,6 +5722,167 @@
     "city": "66346 Püttlingen",
     "website": null,
     "logo": "logos/0C1E7646-9121-4C25-99BD-711143B62D87.webp"
+   }
+  },
+  {
+   "name": "SG Pforzheim",
+   "setlist": {
+    "updatedAt": "2026-11-14T18:26",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Grabs, Frederick",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 366.33,
+      "results": [
+       358,
+       371,
+       370,
+       364,
+       361,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Stathel, Stephan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365.5,
+      "results": [
+       367,
+       364,
+       0,
+       362,
+       368,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Weiß, Felix",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 359,
+      "results": [
+       0,
+       0,
+       359,
+       363,
+       361,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Barner, Daniel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 358.67,
+      "results": [
+       358,
+       363,
+       355,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Mäken, Alina",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357.33,
+      "results": [
+       360,
+       362,
+       350,
+       372,
+       365,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Iles, Stevan",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 354,
+      "results": [
+       360,
+       350,
+       352,
+       355,
+       359,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Fritsch, Ralf",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Chadde, Martina",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Pfizenmayer, Dan",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/D76955E2-3F4E-46BE-85A4-5F72238BDFEB/3042",
+   "club": {
+    "name": "Schützengesellschaft Pforzheim 1450",
+    "federation": "Badischer Sportschützenverband",
+    "street": "Kirschenpfad 1",
+    "city": "75181 Pforzheim",
+    "website": "https://sgpf.de",
+    "logo": "logos/C35CFE6D-E81F-43BC-8F82-0148D80064BA.webp"
    }
   }
  ]
