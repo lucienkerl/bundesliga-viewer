@@ -28,7 +28,7 @@
   {
    "rank": 4,
    "team": "SSabt TSV Ötlingen",
-   "singlePoints": "13:11",
+   "singlePoints": "14:11",
    "teamPoints": "6:4"
   },
   {
@@ -40,7 +40,7 @@
   {
    "rank": 6,
    "team": "SG Pforzheim",
-   "singlePoints": "10:14",
+   "singlePoints": "10:15",
    "teamPoints": "2:8"
   },
   {
@@ -3000,32 +3000,59 @@
        "time": "15:30",
        "home": "SG Pforzheim",
        "away": "SSabt TSV Ötlingen",
-       "homeRings": 914,
-       "awayRings": 819,
+       "homeRings": 1632,
+       "awayRings": 1540,
        "homePoints": 3,
-       "awayPoints": 1,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Grabs, Frederick",
-          "total": 183,
+          "total": 361,
           "series": [
            92,
            91,
-           0,
-           0
+           90,
+           88
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schaufler, Stefan",
-          "total": 182,
+          "total": 363,
           "series": [
            93,
            89,
-           0,
+           89,
+           92
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Stathel, Stephan",
+          "total": 368,
+          "series": [
+           95,
+           91,
+           90,
+           92
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Štrbac, Marijana Matea",
+          "total": 278,
+          "series": [
+           92,
+           94,
+           92,
            0
           ],
           "shootOff": null
@@ -3034,52 +3061,25 @@
          "awayPoint": 0
         },
         {
-         "position": 2,
-         "home": {
-          "name": "Stathel, Stephan",
-          "total": 186,
-          "series": [
-           95,
-           91,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "away": {
-          "name": "Štrbac, Marijana Matea",
-          "total": 186,
-          "series": [
-           92,
-           94,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "homePoint": 0,
-         "awayPoint": 0
-        },
-        {
          "position": 3,
          "home": {
           "name": "Weiß, Felix",
-          "total": 180,
+          "total": 361,
           "series": [
            87,
            93,
-           0,
-           0
+           90,
+           91
           ],
           "shootOff": null
          },
          "away": {
           "name": "Vogler, Amelie",
-          "total": 89,
+          "total": 267,
           "series": [
            89,
-           0,
-           0,
+           92,
+           86,
            0
           ],
           "shootOff": null
@@ -3091,22 +3091,22 @@
          "position": 4,
          "home": {
           "name": "Mäken, Alina",
-          "total": 186,
+          "total": 273,
           "series": [
            95,
            91,
-           0,
+           87,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Scharpf, Stefan",
-          "total": 179,
+          "total": 264,
           "series": [
            89,
            90,
-           0,
+           85,
            0
           ],
           "shootOff": null
@@ -3118,23 +3118,23 @@
          "position": 5,
          "home": {
           "name": "Iles, Stevan",
-          "total": 179,
+          "total": 269,
           "series": [
            87,
            92,
-           0,
+           90,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Engel, Torben",
-          "total": 183,
+          "total": 368,
           "series": [
            91,
            92,
-           0,
-           0
+           93,
+           92
           ],
           "shootOff": null
          },
@@ -4920,7 +4920,7 @@
        376,
        0,
        374,
-       182,
+       363,
        0,
        0,
        0,
@@ -4960,7 +4960,7 @@
        368,
        378,
        371,
-       186,
+       278,
        0,
        0,
        0,
@@ -5000,7 +5000,7 @@
        356,
        358,
        370,
-       89,
+       267,
        0,
        0,
        0,
@@ -5040,7 +5040,7 @@
        0,
        0,
        0,
-       179,
+       264,
        0,
        0,
        0,
@@ -5060,7 +5060,7 @@
        363,
        346,
        350,
-       183,
+       368,
        0,
        0,
        0,
@@ -5354,7 +5354,7 @@
        371,
        370,
        364,
-       183,
+       361,
        0,
        0
       ]
@@ -5370,7 +5370,7 @@
        364,
        0,
        362,
-       186,
+       368,
        0,
        0
       ]
@@ -5386,7 +5386,7 @@
        0,
        359,
        363,
-       180,
+       361,
        0,
        0
       ]
@@ -5418,7 +5418,7 @@
        362,
        350,
        372,
-       186,
+       273,
        0,
        0
       ]
@@ -5434,7 +5434,7 @@
        350,
        352,
        355,
-       179,
+       269,
        0,
        0
       ]
