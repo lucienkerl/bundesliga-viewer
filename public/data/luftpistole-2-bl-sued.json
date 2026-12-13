@@ -45,13 +45,13 @@
   },
   {
    "rank": 7,
-   "team": "Bogenschützen Grund",
-   "singlePoints": "18:22",
-   "teamPoints": "6:10"
+   "team": "SV Pfeifferhütte",
+   "singlePoints": "22:23",
+   "teamPoints": "8:10"
   },
   {
    "rank": 8,
-   "team": "SV Pfeifferhütte",
+   "team": "Bogenschützen Grund",
    "singlePoints": "18:22",
    "teamPoints": "6:10"
   },
@@ -76,8 +76,8 @@
   {
    "rank": 12,
    "team": "Kgl. priv. FSG Bad Tölz",
-   "singlePoints": "15:25",
-   "teamPoints": "4:12"
+   "singlePoints": "16:29",
+   "teamPoints": "4:14"
   }
  ],
  "matchDays": [
@@ -8102,19 +8102,19 @@
        "time": "14:45",
        "home": "Kgl. priv. FSG Bad Tölz",
        "away": "SV Pfeifferhütte",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 454,
+       "awayRings": 728,
+       "homePoints": 1,
+       "awayPoints": 4,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Müller, Thomas",
+          "total": 85,
           "series": [
-           0,
+           85,
            0,
            0,
            0
@@ -8122,26 +8122,26 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Kärner, Rene",
+          "total": 182,
           "series": [
-           0,
-           0,
+           90,
+           92,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Schwaiger, Markus",
+          "total": 96,
           "series": [
-           0,
+           96,
            0,
            0,
            0
@@ -8149,26 +8149,26 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Högner, Udo",
+          "total": 186,
           "series": [
-           0,
-           0,
+           95,
+           91,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Müller, Georg",
+          "total": 94,
           "series": [
-           0,
+           94,
            0,
            0,
            0
@@ -8176,26 +8176,26 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Otto, Lukas",
+          "total": 184,
           "series": [
-           0,
-           0,
+           94,
+           90,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Bruckmeier, Barbara",
+          "total": 91,
           "series": [
-           0,
+           91,
            0,
            0,
            0
@@ -8203,26 +8203,26 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Kreußel, Peter",
+          "total": 87,
           "series": [
-           0,
+           87,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Bertl, Michael",
+          "total": 88,
           "series": [
-           0,
+           88,
            0,
            0,
            0
@@ -8230,10 +8230,10 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Backmeroff, Matthias",
+          "total": 89,
           "series": [
-           0,
+           89,
            0,
            0,
            0
@@ -8241,7 +8241,7 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -11510,6 +11510,223 @@
    }
   },
   {
+   "name": "SV Pfeifferhütte",
+   "setlist": {
+    "updatedAt": "2026-12-04T10:37",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Kärner, Rene",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 372,
+      "results": [
+       371,
+       370,
+       373,
+       370,
+       369,
+       376,
+       375,
+       361,
+       182,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Högner, Udo",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 370.14,
+      "results": [
+       373,
+       368,
+       371,
+       369,
+       361,
+       369,
+       380,
+       368,
+       186,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Otto, Lukas",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 366.29,
+      "results": [
+       367,
+       364,
+       359,
+       373,
+       366,
+       370,
+       365,
+       362,
+       184,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Kreußel, Peter",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 360.71,
+      "results": [
+       363,
+       359,
+       344,
+       362,
+       370,
+       360,
+       367,
+       366,
+       87,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Fechter, Stefan",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 360,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Heim, Markus",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 359.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Backmeroff, Matthias",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 358,
+      "results": [
+       351,
+       356,
+       362,
+       361,
+       360,
+       0,
+       0,
+       364,
+       89,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Holzammer, Christopher",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 356.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Lang, Bastian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 353,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       353,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Kirschner, Kevin",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 343,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       343,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/996DFE0C-17C5-4A58-9564-80037D54410B/3037",
+   "club": {
+    "name": "SV Pfeifferhütte u. Umgebung",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Schützenstraße 1",
+    "city": "90592 Schwarzenbruck",
+    "website": "https://www.schuetzenverein-pfeifferhuette.de/",
+    "logo": "logos/8885E8B8-CC8F-4505-9385-954DA57C245C.webp"
+   }
+  },
+  {
    "name": "Bogenschützen Grund",
    "setlist": {
     "updatedAt": "2026-12-04T10:37",
@@ -11644,223 +11861,6 @@
     "city": "94099 Ruhstorf a. d. Rott",
     "website": null,
     "logo": null
-   }
-  },
-  {
-   "name": "SV Pfeifferhütte",
-   "setlist": {
-    "updatedAt": "2026-12-04T10:37",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Kärner, Rene",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 372,
-      "results": [
-       371,
-       370,
-       373,
-       370,
-       369,
-       376,
-       375,
-       361,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Högner, Udo",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 370.14,
-      "results": [
-       373,
-       368,
-       371,
-       369,
-       361,
-       369,
-       380,
-       368,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Otto, Lukas",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 366.29,
-      "results": [
-       367,
-       364,
-       359,
-       373,
-       366,
-       370,
-       365,
-       362,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Kreußel, Peter",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 360.71,
-      "results": [
-       363,
-       359,
-       344,
-       362,
-       370,
-       360,
-       367,
-       366,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Fechter, Stefan",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 360,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Heim, Markus",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 359.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Backmeroff, Matthias",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 358,
-      "results": [
-       351,
-       356,
-       362,
-       361,
-       360,
-       0,
-       0,
-       364,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Holzammer, Christopher",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 356.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Lang, Bastian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 353,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       353,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Kirschner, Kevin",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 343,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       343,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/996DFE0C-17C5-4A58-9564-80037D54410B/3037",
-   "club": {
-    "name": "SV Pfeifferhütte u. Umgebung",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Schützenstraße 1",
-    "city": "90592 Schwarzenbruck",
-    "website": "https://www.schuetzenverein-pfeifferhuette.de/",
-    "logo": "logos/8885E8B8-CC8F-4505-9385-954DA57C245C.webp"
    }
   },
   {
@@ -12554,7 +12554,7 @@
        365,
        371,
        373,
-       0,
+       85,
        0,
        0
       ]
@@ -12574,7 +12574,7 @@
        363,
        360,
        369,
-       0,
+       183,
        0,
        0
       ]
@@ -12594,7 +12594,7 @@
        363,
        364,
        358,
-       0,
+       94,
        0,
        0
       ]
@@ -12614,7 +12614,7 @@
        368,
        370,
        359,
-       0,
+       91,
        0,
        0
       ]
@@ -12634,7 +12634,7 @@
        362,
        360,
        350,
-       0,
+       88,
        0,
        0
       ]

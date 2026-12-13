@@ -40,14 +40,14 @@
   {
    "rank": 6,
    "team": "SV Assel",
-   "singlePoints": "10:15",
-   "teamPoints": "2:8"
+   "singlePoints": "13:17",
+   "teamPoints": "4:8"
   },
   {
    "rank": 7,
    "team": "SB Süpplingen",
-   "singlePoints": "9:16",
-   "teamPoints": "2:8"
+   "singlePoints": "11:19",
+   "teamPoints": "2:10"
   },
   {
    "rank": 8,
@@ -3470,146 +3470,146 @@
        "time": "13:40",
        "home": "SB Süpplingen",
        "away": "SV Assel",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1780,
+       "awayRings": 1786,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Keune, Andreas",
+          "total": 359,
           "series": [
-           0,
-           0,
-           0,
-           0
+           90,
+           86,
+           93,
+           90
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Lemmel, Thoralf",
+          "total": 363,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           92,
+           88,
+           91
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Eib, Lars",
+          "total": 351,
           "series": [
-           0,
-           0,
-           0,
-           0
+           90,
+           84,
+           90,
+           87
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Hauschild, Steffen",
+          "total": 357,
           "series": [
-           0,
-           0,
-           0,
-           0
+           88,
+           90,
+           91,
+           88
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Tomicki, Martin",
+          "total": 371,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           94,
+           90,
+           95
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Steffens, Jan",
+          "total": 359,
           "series": [
-           0,
-           0,
-           0,
-           0
+           89,
+           93,
+           87,
+           90
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Stute, Lisa-Frederike",
+          "total": 358,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           89,
+           88,
+           89
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Stelling, Gabriele",
+          "total": 345,
           "series": [
-           0,
-           0,
-           0,
-           0
+           88,
+           85,
+           87,
+           85
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Klein, Christian",
+          "total": 341,
           "series": [
-           0,
-           0,
-           0,
-           0
+           85,
+           91,
+           85,
+           80
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Maaß, Heiko",
+          "total": 362,
           "series": [
-           0,
-           0,
-           0,
-           0
+           91,
+           89,
+           90,
+           92
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -5261,7 +5261,7 @@
        365,
        360,
        356,
-       0,
+       363,
        0
       ]
      },
@@ -5277,7 +5277,7 @@
        360,
        364,
        367,
-       0,
+       357,
        0
       ]
      },
@@ -5293,7 +5293,7 @@
        362,
        368,
        0,
-       0,
+       359,
        0
       ]
      },
@@ -5309,7 +5309,7 @@
        0,
        0,
        0,
-       0,
+       345,
        0
       ]
      },
@@ -5325,7 +5325,7 @@
        357,
        356,
        356,
-       0,
+       362,
        0
       ]
      },
@@ -5422,7 +5422,7 @@
        0,
        366,
        360,
-       0,
+       359,
        0
       ]
      },
@@ -5438,7 +5438,7 @@
        365,
        368,
        359,
-       0,
+       351,
        0
       ]
      },
@@ -5454,7 +5454,7 @@
        364,
        355,
        365,
-       0,
+       371,
        0
       ]
      },
@@ -5470,7 +5470,7 @@
        354,
        0,
        364,
-       0,
+       358,
        0
       ]
      },
@@ -5502,7 +5502,7 @@
        0,
        346,
        0,
-       0,
+       341,
        0
       ]
      },

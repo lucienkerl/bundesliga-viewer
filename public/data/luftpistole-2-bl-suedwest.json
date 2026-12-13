@@ -10,8 +10,8 @@
   {
    "rank": 1,
    "team": "SGi Ebershardt",
-   "singlePoints": "17:3",
-   "teamPoints": "8:0"
+   "singlePoints": "22:3",
+   "teamPoints": "10:0"
   },
   {
    "rank": 2,
@@ -28,7 +28,7 @@
   {
    "rank": 4,
    "team": "SV Altheim-Waldhausen",
-   "singlePoints": "14:11",
+   "singlePoints": "15:10",
    "teamPoints": "6:4"
   },
   {
@@ -40,13 +40,13 @@
   {
    "rank": 6,
    "team": "SV Walldorf",
-   "singlePoints": "8:12",
-   "teamPoints": "2:6"
+   "singlePoints": "8:17",
+   "teamPoints": "2:8"
   },
   {
    "rank": 7,
    "team": "Sportschützen Püttlingen",
-   "singlePoints": "7:18",
+   "singlePoints": "6:19",
    "teamPoints": "2:8"
   },
   {
@@ -2546,146 +2546,146 @@
        "time": "14:00",
        "home": "SV Walldorf",
        "away": "SGi Ebershardt",
-       "homeRings": 0,
-       "awayRings": 0,
+       "homeRings": 1794,
+       "awayRings": 1824,
        "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "awayPoints": 5,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Rogge, Ronald",
+          "total": 364,
           "series": [
-           0,
-           0,
-           0,
-           0
+           86,
+           94,
+           87,
+           97
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Würsig, Daniel",
+          "total": 366,
           "series": [
-           0,
-           0,
-           0,
-           0
+           89,
+           93,
+           95,
+           89
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Besser, Julius",
+          "total": 356,
           "series": [
-           0,
-           0,
-           0,
-           0
+           83,
+           91,
+           90,
+           92
           ],
-          "shootOff": null
+          "shootOff": 8
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Gäckle, Marius",
+          "total": 356,
           "series": [
-           0,
-           0,
-           0,
-           0
+           84,
+           89,
+           90,
+           93
           ],
-          "shootOff": null
+          "shootOff": 9
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Friedrich, Stefanie",
+          "total": 359,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           90,
+           92,
+           85
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Kovacic, Sophia",
+          "total": 364,
           "series": [
-           0,
-           0,
-           0,
-           0
+           90,
+           91,
+           93,
+           90
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Quintel, Karsten",
+          "total": 360,
           "series": [
-           0,
-           0,
-           0,
-           0
+           87,
+           90,
+           92,
+           91
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Strommer, Sarah",
+          "total": 375,
           "series": [
-           0,
-           0,
-           0,
-           0
+           94,
+           95,
+           91,
+           95
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Winkler, Meike",
+          "total": 355,
           "series": [
-           0,
-           0,
-           0,
-           0
+           88,
+           86,
+           86,
+           95
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Frey, Dominik",
+          "total": 363,
           "series": [
-           0,
-           0,
-           0,
-           0
+           90,
+           91,
+           93,
+           89
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -2852,33 +2852,33 @@
        "time": "14:00",
        "home": "SV Altheim-Waldhausen",
        "away": "Sportschützen Püttlingen",
-       "homeRings": 1386,
-       "awayRings": 1351,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 1847,
+       "awayRings": 1811,
+       "homePoints": 4,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Schwarz, Günther",
-          "total": 277,
+          "total": 370,
           "series": [
            95,
            88,
            94,
-           0
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Roth, Sébastien",
-          "total": 285,
+          "total": 377,
           "series": [
            98,
            93,
            94,
-           0
+           92
           ],
           "shootOff": null
          },
@@ -2889,23 +2889,23 @@
          "position": 2,
          "home": {
           "name": "Riedener, Andreas",
-          "total": 280,
+          "total": 376,
           "series": [
            94,
            91,
            95,
-           0
+           96
           ],
           "shootOff": null
          },
          "away": {
           "name": "Romang, Claire",
-          "total": 184,
+          "total": 369,
           "series": [
            93,
            91,
-           0,
-           0
+           94,
+           91
           ],
           "shootOff": null
          },
@@ -2916,12 +2916,12 @@
          "position": 3,
          "home": {
           "name": "Laub, Frank",
-          "total": 281,
+          "total": 376,
           "series": [
            96,
            91,
            94,
-           0
+           95
           ],
           "shootOff": null
          },
@@ -2936,30 +2936,30 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Morar, Christian",
-          "total": 272,
+          "total": 360,
           "series": [
            89,
            91,
            92,
-           0
+           88
           ],
           "shootOff": null
          },
          "away": {
           "name": "Mootz, Thomas",
-          "total": 266,
+          "total": 359,
           "series": [
            92,
            86,
            88,
-           0
+           93
           ],
           "shootOff": null
          },
@@ -2970,23 +2970,23 @@
          "position": 5,
          "home": {
           "name": "Schwarz, Markus",
-          "total": 276,
+          "total": 365,
           "series": [
            91,
            96,
            89,
-           0
+           89
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schaff, Frédéric",
-          "total": 264,
+          "total": 354,
           "series": [
            88,
            88,
            88,
-           0
+           90
           ],
           "shootOff": null
          },
@@ -4401,7 +4401,7 @@
        381,
        370,
        376,
-       0,
+       366,
        0,
        0
       ]
@@ -4417,7 +4417,7 @@
        370,
        374,
        364,
-       0,
+       356,
        0,
        0
       ]
@@ -4433,7 +4433,7 @@
        371,
        366,
        352,
-       0,
+       364,
        0,
        0
       ]
@@ -4449,7 +4449,7 @@
        369,
        371,
        373,
-       0,
+       375,
        0,
        0
       ]
@@ -4465,7 +4465,7 @@
        360,
        362,
        376,
-       0,
+       363,
        0,
        0
       ]
@@ -4944,7 +4944,7 @@
        372,
        0,
        367,
-       277,
+       370,
        0,
        0
       ]
@@ -4960,7 +4960,7 @@
        0,
        369,
        372,
-       280,
+       376,
        0,
        0
       ]
@@ -4992,7 +4992,7 @@
        360,
        359,
        365,
-       281,
+       376,
        0,
        0
       ]
@@ -5008,7 +5008,7 @@
        369,
        365,
        362,
-       272,
+       360,
        0,
        0
       ]
@@ -5088,7 +5088,7 @@
        0,
        0,
        0,
-       276,
+       365,
        0,
        0
       ]
@@ -5386,7 +5386,7 @@
        369,
        361,
        368,
-       0,
+       364,
        0,
        0
       ]
@@ -5434,7 +5434,7 @@
        0,
        359,
        361,
-       0,
+       356,
        0,
        0
       ]
@@ -5450,7 +5450,7 @@
        356,
        361,
        366,
-       0,
+       359,
        0,
        0
       ]
@@ -5466,7 +5466,7 @@
        0,
        347,
        0,
-       0,
+       360,
        0,
        0
       ]
@@ -5514,7 +5514,7 @@
        0,
        0,
        358,
-       0,
+       355,
        0,
        0
       ]
@@ -5563,7 +5563,7 @@
        370,
        363,
        366,
-       285,
+       377,
        0,
        0
       ]
@@ -5579,7 +5579,7 @@
        371,
        370,
        361,
-       184,
+       369,
        0,
        0
       ]
@@ -5611,7 +5611,7 @@
        357,
        361,
        360,
-       266,
+       359,
        0,
        0
       ]
@@ -5627,7 +5627,7 @@
        352,
        357,
        351,
-       264,
+       354,
        0,
        0
       ]
