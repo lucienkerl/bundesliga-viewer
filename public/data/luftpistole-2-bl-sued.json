@@ -10,7 +10,7 @@
   {
    "rank": 1,
    "team": "Hubertus Rettenbach",
-   "singlePoints": "27:13",
+   "singlePoints": "26:14",
    "teamPoints": "16:0"
   },
   {
@@ -46,7 +46,7 @@
   {
    "rank": 7,
    "team": "SV Pfeifferhütte",
-   "singlePoints": "17:23",
+   "singlePoints": "18:22",
    "teamPoints": "6:10"
   },
   {
@@ -7326,60 +7326,60 @@
        "time": "12:30",
        "home": "Hubertus Rettenbach",
        "away": "SV Pfeifferhütte",
-       "homeRings": 1385,
-       "awayRings": 1089,
-       "homePoints": 4,
-       "awayPoints": 1,
+       "homeRings": 1843,
+       "awayRings": 1821,
+       "homePoints": 3,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Seitz, Johannes",
-          "total": 271,
+          "total": 360,
           "series": [
            88,
            91,
            92,
-           0
+           89
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kärner, Rene",
-          "total": 270,
+          "total": 361,
           "series": [
            93,
            86,
            91,
-           0
+           91
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Holzner, Lena",
-          "total": 184,
+          "total": 366,
           "series": [
            90,
            94,
-           0,
-           0
+           92,
+           90
           ],
           "shootOff": null
          },
          "away": {
           "name": "Högner, Udo",
-          "total": 185,
+          "total": 368,
           "series": [
            93,
            92,
-           0,
-           0
+           92,
+           91
           ],
           "shootOff": null
          },
@@ -7401,12 +7401,12 @@
          },
          "away": {
           "name": "Otto, Lukas",
-          "total": 272,
+          "total": 362,
           "series": [
            88,
            93,
            91,
-           0
+           90
           ],
           "shootOff": null
          },
@@ -7417,23 +7417,23 @@
          "position": 4,
          "home": {
           "name": "Diepelt, Christian",
-          "total": 281,
+          "total": 374,
           "series": [
            91,
            94,
            96,
-           0
+           93
           ],
           "shootOff": null
          },
          "away": {
           "name": "Kreußel, Peter",
-          "total": 183,
+          "total": 366,
           "series": [
            93,
            90,
-           0,
-           0
+           93,
+           90
           ],
           "shootOff": null
          },
@@ -7444,23 +7444,23 @@
          "position": 5,
          "home": {
           "name": "Niedermaier, Maria",
-          "total": 277,
+          "total": 371,
           "series": [
            94,
            92,
            91,
-           0
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Backmeroff, Matthias",
-          "total": 179,
+          "total": 364,
           "series": [
            93,
            86,
-           0,
-           0
+           92,
+           93
           ],
           "shootOff": null
          },
@@ -10286,7 +10286,7 @@
        368,
        367,
        370,
-       271,
+       360,
        0,
        0,
        0
@@ -10306,7 +10306,7 @@
        0,
        374,
        368,
-       184,
+       366,
        0,
        0,
        0
@@ -10366,7 +10366,7 @@
        363,
        372,
        360,
-       281,
+       374,
        0,
        0,
        0
@@ -11528,7 +11528,7 @@
        369,
        376,
        375,
-       270,
+       361,
        0,
        0,
        0
@@ -11548,7 +11548,7 @@
        361,
        369,
        380,
-       277,
+       368,
        0,
        0,
        0
@@ -11568,7 +11568,7 @@
        366,
        370,
        365,
-       272,
+       362,
        0,
        0,
        0
@@ -11588,7 +11588,7 @@
        370,
        360,
        367,
-       276,
+       366,
        0,
        0,
        0
@@ -11648,7 +11648,7 @@
        360,
        0,
        0,
-       179,
+       364,
        0,
        0,
        0
