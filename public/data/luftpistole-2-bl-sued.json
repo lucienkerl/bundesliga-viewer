@@ -7178,8 +7178,8 @@
        "time": "11:00",
        "home": "SG Edelweiß Scheuring 2",
        "away": "Kgl. priv. FSG Bad Tölz",
-       "homeRings": 541,
-       "awayRings": 721,
+       "homeRings": 1537,
+       "awayRings": 1723,
        "homePoints": 1,
        "awayPoints": 4,
        "played": true,
@@ -7188,23 +7188,23 @@
          "position": 1,
          "home": {
           "name": "Bösl, Michaela",
-          "total": 179,
+          "total": 367,
           "series": [
            94,
            85,
-           0,
-           0
+           96,
+           92
           ],
           "shootOff": null
          },
          "away": {
           "name": "Müller, Thomas",
-          "total": 188,
+          "total": 373,
           "series": [
            94,
            94,
-           0,
-           0
+           91,
+           94
           ],
           "shootOff": null
          },
@@ -7215,23 +7215,23 @@
          "position": 2,
          "home": {
           "name": "Balg, Henrik",
-          "total": 91,
+          "total": 275,
           "series": [
            91,
-           0,
-           0,
+           95,
+           89,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schwaiger, Markus",
-          "total": 184,
+          "total": 369,
           "series": [
            90,
            94,
-           0,
-           0
+           92,
+           93
           ],
           "shootOff": null
          },
@@ -7242,22 +7242,49 @@
          "position": 3,
          "home": {
           "name": "Maisterl, Fabian",
-          "total": 90,
+          "total": 267,
           "series": [
            90,
-           0,
-           0,
+           86,
+           91,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Müller, Georg",
-          "total": 89,
+          "total": 358,
           "series": [
            89,
-           0,
-           0,
+           89,
+           88,
+           92
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Balg, Marco",
+          "total": 357,
+          "series": [
+           89,
+           87,
+           90,
+           91
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Bruckmeier, Barbara",
+          "total": 273,
+          "series": [
+           92,
+           92,
+           89,
            0
           ],
           "shootOff": null
@@ -7266,53 +7293,26 @@
          "awayPoint": 0
         },
         {
-         "position": 4,
-         "home": {
-          "name": "Balg, Marco",
-          "total": 89,
-          "series": [
-           89,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "away": {
-          "name": "Bruckmeier, Barbara",
-          "total": 92,
-          "series": [
-           92,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "homePoint": 0,
-         "awayPoint": 1
-        },
-        {
          "position": 5,
          "home": {
           "name": "Schupper, Eileen",
-          "total": 92,
+          "total": 271,
           "series": [
            92,
-           0,
-           0,
+           92,
+           87,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bertl, Michael",
-          "total": 168,
+          "total": 350,
           "series": [
            80,
            88,
-           0,
-           0
+           86,
+           96
           ],
           "shootOff": null
          },
@@ -11942,7 +11942,7 @@
        371,
        365,
        371,
-       188,
+       373,
        0,
        0,
        0
@@ -11962,7 +11962,7 @@
        368,
        363,
        360,
-       184,
+       369,
        0,
        0,
        0
@@ -11982,7 +11982,7 @@
        354,
        363,
        364,
-       89,
+       358,
        0,
        0,
        0
@@ -12002,7 +12002,7 @@
        354,
        368,
        370,
-       92,
+       359,
        0,
        0,
        0
@@ -12022,7 +12022,7 @@
        362,
        362,
        360,
-       168,
+       350,
        0,
        0,
        0
@@ -12199,7 +12199,7 @@
        359,
        370,
        358,
-       179,
+       367,
        0,
        0,
        0
@@ -12219,7 +12219,7 @@
        368,
        364,
        362,
-       91,
+       370,
        0,
        0,
        0
@@ -12239,7 +12239,7 @@
        0,
        366,
        370,
-       90,
+       359,
        0,
        0,
        0
@@ -12259,7 +12259,7 @@
        366,
        361,
        367,
-       89,
+       357,
        0,
        0,
        0
@@ -12279,7 +12279,7 @@
        360,
        0,
        0,
-       92,
+       360,
        0,
        0,
        0
