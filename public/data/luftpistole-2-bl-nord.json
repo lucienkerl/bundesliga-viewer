@@ -10,8 +10,8 @@
   {
    "rank": 1,
    "team": "SV Haendorf",
-   "singlePoints": "14:6",
-   "teamPoints": "8:0"
+   "singlePoints": "18:7",
+   "teamPoints": "10:0"
   },
   {
    "rank": 2,
@@ -34,8 +34,8 @@
   {
    "rank": 5,
    "team": "Schützengilde Grohnde",
-   "singlePoints": "8:12",
-   "teamPoints": "4:4"
+   "singlePoints": "9:16",
+   "teamPoints": "4:6"
   },
   {
    "rank": 6,
@@ -2694,145 +2694,145 @@
        "time": "11:35",
        "home": "SV Haendorf",
        "away": "Schützengilde Grohnde",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1817,
+       "awayRings": 1789,
+       "homePoints": 4,
+       "awayPoints": 1,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Cordes, Timon",
-          "total": 0,
+          "total": 365,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           92,
+           91,
+           86
           ],
-          "shootOff": null
+          "shootOff": 9
          },
          "away": {
           "name": "Rostmann, Lennart",
-          "total": 0,
+          "total": 365,
           "series": [
-           0,
-           0,
-           0,
-           0
+           90,
+           93,
+           93,
+           89
           ],
-          "shootOff": null
+          "shootOff": 10
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Varnhorn, Christoph",
-          "total": 0,
+          "total": 370,
           "series": [
-           0,
-           0,
-           0,
-           0
+           94,
+           92,
+           95,
+           89
           ],
           "shootOff": null
          },
          "away": {
           "name": "Nachtigall, Jörn",
-          "total": 0,
+          "total": 367,
           "series": [
-           0,
-           0,
-           0,
-           0
+           91,
+           90,
+           94,
+           92
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
           "name": "von Döllen, Timo",
-          "total": 0,
+          "total": 365,
           "series": [
-           0,
-           0,
-           0,
-           0
+           91,
+           89,
+           91,
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Mai, Sonja",
-          "total": 0,
+          "total": 361,
           "series": [
-           0,
-           0,
-           0,
-           0
+           89,
+           94,
+           85,
+           93
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Wingert, Jennifer",
-          "total": 0,
+          "total": 370,
           "series": [
-           0,
-           0,
-           0,
-           0
+           90,
+           93,
+           93,
+           94
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hahlbrock, Aline",
-          "total": 0,
+          "total": 358,
           "series": [
-           0,
-           0,
-           0,
-           0
+           91,
+           90,
+           90,
+           87
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Wingert, Marina",
-          "total": 0,
+          "total": 347,
           "series": [
-           0,
-           0,
-           0,
-           0
+           87,
+           87,
+           88,
+           85
           ],
           "shootOff": null
          },
          "away": {
           "name": "Scholz, Thorsten",
-          "total": 0,
+          "total": 338,
           "series": [
-           0,
-           0,
-           0,
-           0
+           80,
+           87,
+           85,
+           86
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -3173,7 +3173,7 @@
         {
          "position": 1,
          "home": {
-          "name": null,
+          "name": "Cordes, Timon",
           "total": 0,
           "series": [
            0,
@@ -3184,7 +3184,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Ortiz, Diego",
           "total": 0,
           "series": [
            0,
@@ -3200,7 +3200,7 @@
         {
          "position": 2,
          "home": {
-          "name": null,
+          "name": "Varnhorn, Christoph",
           "total": 0,
           "series": [
            0,
@@ -3211,7 +3211,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Greutner, Daniel",
           "total": 0,
           "series": [
            0,
@@ -3227,7 +3227,7 @@
         {
          "position": 3,
          "home": {
-          "name": null,
+          "name": "von Döllen, Timo",
           "total": 0,
           "series": [
            0,
@@ -3238,7 +3238,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Kemner, Felix",
           "total": 0,
           "series": [
            0,
@@ -3254,7 +3254,7 @@
         {
          "position": 4,
          "home": {
-          "name": null,
+          "name": "Wingert, Jennifer",
           "total": 0,
           "series": [
            0,
@@ -3265,7 +3265,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Marron, Lucie",
           "total": 0,
           "series": [
            0,
@@ -3281,7 +3281,7 @@
         {
          "position": 5,
          "home": {
-          "name": null,
+          "name": "Wingert, Marina",
           "total": 0,
           "series": [
            0,
@@ -3292,7 +3292,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Scharff Rasmussen, Louise",
           "total": 0,
           "series": [
            0,
@@ -4391,7 +4391,7 @@
        370,
        378,
        370,
-       0,
+       365,
        0,
        0
       ]
@@ -4407,7 +4407,7 @@
        375,
        372,
        357,
-       0,
+       370,
        0,
        0
       ]
@@ -4423,7 +4423,7 @@
        365,
        373,
        371,
-       0,
+       365,
        0,
        0
       ]
@@ -4439,7 +4439,7 @@
        363,
        362,
        378,
-       0,
+       370,
        0,
        0
       ]
@@ -4471,7 +4471,7 @@
        359,
        346,
        352,
-       0,
+       347,
        0,
        0
       ]
@@ -4657,7 +4657,7 @@
       "rank": 5,
       "name": "Marron, Lucie",
       "foreign": "EU",
-      "status": "E",
+      "status": "F",
       "startAverage": 359,
       "results": [
        0,
@@ -5067,7 +5067,7 @@
        0,
        369,
        371,
-       0,
+       365,
        0,
        0
       ]
@@ -5083,7 +5083,7 @@
        368,
        378,
        371,
-       0,
+       367,
        0,
        0
       ]
@@ -5099,7 +5099,7 @@
        366,
        366,
        366,
-       0,
+       361,
        0,
        0
       ]
@@ -5115,7 +5115,7 @@
        0,
        365,
        362,
-       0,
+       358,
        0,
        0
       ]
@@ -5147,7 +5147,7 @@
        353,
        350,
        356,
-       0,
+       338,
        0,
        0
       ]
@@ -5244,7 +5244,7 @@
        0,
        0,
        0,
-       0,
+       356,
        0,
        0
       ]
@@ -5260,7 +5260,7 @@
        358,
        365,
        360,
-       0,
+       356,
        0,
        0
       ]
@@ -5276,7 +5276,7 @@
        0,
        360,
        364,
-       0,
+       367,
        0,
        0
       ]
@@ -5324,7 +5324,7 @@
        358,
        357,
        356,
-       0,
+       356,
        0,
        0
       ]
@@ -5333,7 +5333,7 @@
       "rank": 7,
       "name": "Middeke, Ulf",
       "foreign": null,
-      "status": "",
+      "status": "E",
       "startAverage": 353,
       "results": [
        0,
@@ -5356,7 +5356,7 @@
        348,
        346,
        0,
-       0,
+       350,
        0,
        0
       ]
@@ -5365,7 +5365,7 @@
       "rank": 9,
       "name": "Mählmann, Rolf",
       "foreign": null,
-      "status": "",
+      "status": "E",
       "startAverage": 0,
       "results": [
        0,
