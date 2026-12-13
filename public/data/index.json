@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T19:04:03.760Z",
+ "generatedAt": "2026-12-13T07:06:03.123Z",
  "leagues": [
   {
    "id": "luftpistole/1-bl-nord",
@@ -112,6 +112,15 @@
    "name": "2. BL Süd",
    "url": "https://bundesliga.dsb.de/luftgewehr/2-bl-sued",
    "file": "luftgewehr-2-bl-sued.json"
+  },
+  {
+   "id": "luftpistole/landesliga-nord",
+   "discipline": "luftpistole",
+   "slug": "landesliga-nord",
+   "name": "Landesliga Nord",
+   "url": "https://www.wsvligen.de/WSV-Ligen/Winterrunde-20262027/Landesliga-Nord-Luftpistole/",
+   "source": "wsv",
+   "file": "luftpistole-landesliga-nord.json"
   }
  ]
 }

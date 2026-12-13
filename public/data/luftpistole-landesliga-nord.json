@@ -1,0 +1,3163 @@
+{
+ "league": {
+  "id": "luftpistole/landesliga-nord",
+  "discipline": "luftpistole",
+  "slug": "landesliga-nord",
+  "name": "Landesliga Nord",
+  "url": "https://www.wsvligen.de/WSV-Ligen/Winterrunde-20262027/Landesliga-Nord-Luftpistole/",
+  "source": "wsv"
+ },
+ "table": [
+  {
+   "rank": 1,
+   "team": "SAbt Niederstetten I",
+   "singlePoints": "17:8",
+   "teamPoints": "8:2"
+  },
+  {
+   "rank": 2,
+   "team": "SSV Flochberg I",
+   "singlePoints": "16:9",
+   "teamPoints": "6:4"
+  },
+  {
+   "rank": 3,
+   "team": "SV Brainkofen I",
+   "singlePoints": "15:10",
+   "teamPoints": "6:4"
+  },
+  {
+   "rank": 4,
+   "team": "SGi Ludwigsburg II",
+   "singlePoints": "13:12",
+   "teamPoints": "6:4"
+  },
+  {
+   "rank": 5,
+   "team": "SSV Stuttgart-Untertürkheim I",
+   "singlePoints": "13:12",
+   "teamPoints": "4:6"
+  },
+  {
+   "rank": 6,
+   "team": "SV Niedernhall I",
+   "singlePoints": "9:16",
+   "teamPoints": "4:6"
+  },
+  {
+   "rank": 7,
+   "team": "SV Bondorf I",
+   "singlePoints": "8:17",
+   "teamPoints": "4:6"
+  },
+  {
+   "rank": 8,
+   "team": "SGi Kornwestheim I",
+   "singlePoints": "9:16",
+   "teamPoints": "2:8"
+  }
+ ],
+ "matchDays": [
+  {
+   "number": 1,
+   "date": "2026-10-18",
+   "venues": [
+    {
+     "host": "SGi Ludwigsburg",
+     "hall": "",
+     "street": "",
+     "city": "",
+     "phone": null,
+     "referee": null,
+     "matches": [
+      {
+       "number": 1,
+       "time": "",
+       "home": "SGi Ludwigsburg II",
+       "away": "SV Brainkofen I",
+       "homeRings": 1763,
+       "awayRings": 1770,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Grampes, Wilhelm",
+          "total": 359,
+          "series": [
+           86,
+           91,
+           90,
+           92
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Blank, Markus",
+          "total": 364,
+          "series": [
+           93,
+           90,
+           92,
+           89
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Gardener, Gerald",
+          "total": 364,
+          "series": [
+           92,
+           91,
+           92,
+           89
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Leinmüller, Julia",
+          "total": 352,
+          "series": [
+           85,
+           89,
+           89,
+           89
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Sarch, Waldemar",
+          "total": 356,
+          "series": [
+           87,
+           88,
+           88,
+           93
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Mochmann, Johannes",
+          "total": 352,
+          "series": [
+           83,
+           91,
+           90,
+           88
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Frey, Cornelia",
+          "total": 343,
+          "series": [
+           86,
+           87,
+           85,
+           85
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Leinmüller, Klaus",
+          "total": 359,
+          "series": [
+           91,
+           90,
+           87,
+           91
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Frey, Patrick",
+          "total": 341,
+          "series": [
+           83,
+           84,
+           87,
+           87
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Kopp, Helga",
+          "total": 343,
+          "series": [
+           88,
+           87,
+           85,
+           83
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "time": "",
+       "home": "SV Niedernhall I",
+       "away": "SSV Stuttgart-Untertürkheim I",
+       "homeRings": 1651,
+       "awayRings": 716,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Fischer, Robert",
+          "total": 347,
+          "series": [
+           90,
+           87,
+           88,
+           82
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Miller-Schäfer, Andreas",
+          "total": 363,
+          "series": [
+           92,
+           87,
+           92,
+           92
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Anders, Andreas",
+          "total": 356,
+          "series": [
+           90,
+           87,
+           88,
+           91
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Weimar, Michael",
+          "total": 310,
+          "series": [
+           77,
+           82,
+           79,
+           72
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Köhler, Torben",
+          "total": 321,
+          "series": [
+           85,
+           85,
+           81,
+           70
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Groth, Eugen",
+          "total": 317,
+          "series": [
+           79,
+           77,
+           78,
+           83
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Hentschel, Klaus-Jörg",
+          "total": 353,
+          "series": [
+           84,
+           94,
+           89,
+           86
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "time": "",
+       "home": "SV Brainkofen I",
+       "away": "SSV Stuttgart-Untertürkheim I",
+       "homeRings": 1748,
+       "awayRings": 1779,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Blank, Markus",
+          "total": 356,
+          "series": [
+           89,
+           88,
+           91,
+           88
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Miller-Schäfer, Andreas",
+          "total": 363,
+          "series": [
+           93,
+           90,
+           93,
+           87
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Leinmüller, Julia",
+          "total": 356,
+          "series": [
+           91,
+           85,
+           89,
+           91
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Sporer, Simon",
+          "total": 366,
+          "series": [
+           94,
+           91,
+           89,
+           92
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Mochmann, Johannes",
+          "total": 349,
+          "series": [
+           84,
+           88,
+           90,
+           87
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Ruhnke, Jannik",
+          "total": 346,
+          "series": [
+           87,
+           87,
+           88,
+           84
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Leinmüller, Klaus",
+          "total": 350,
+          "series": [
+           86,
+           89,
+           86,
+           89
+          ],
+          "shootOff": 9
+         },
+         "away": {
+          "name": "Saranov, Bogdan",
+          "total": 350,
+          "series": [
+           89,
+           88,
+           89,
+           84
+          ],
+          "shootOff": 8
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Kopp, Helga",
+          "total": 337,
+          "series": [
+           75,
+           85,
+           89,
+           88
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Hentschel, Klaus-Jörg",
+          "total": 354,
+          "series": [
+           88,
+           84,
+           89,
+           93
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "time": "",
+       "home": "SGi Ludwigsburg II",
+       "away": "SV Niedernhall I",
+       "homeRings": 1763,
+       "awayRings": 1707,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Kerl, Lucien",
+          "total": 368,
+          "series": [
+           93,
+           93,
+           90,
+           92
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Fischer, Robert",
+          "total": 353,
+          "series": [
+           86,
+           91,
+           87,
+           89
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Grampes, Wilhelm",
+          "total": 355,
+          "series": [
+           89,
+           88,
+           93,
+           85
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Anders, Andreas",
+          "total": 358,
+          "series": [
+           89,
+           88,
+           89,
+           92
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Sarch, Waldemar",
+          "total": 349,
+          "series": [
+           88,
+           89,
+           88,
+           84
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Weimar, Michael",
+          "total": 327,
+          "series": [
+           84,
+           87,
+           79,
+           77
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Frey, Cornelia",
+          "total": 338,
+          "series": [
+           85,
+           86,
+           84,
+           83
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Köhler, Torben",
+          "total": 339,
+          "series": [
+           81,
+           88,
+           92,
+           78
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Frey, Patrick",
+          "total": 353,
+          "series": [
+           82,
+           89,
+           91,
+           91
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Groth, Eugen",
+          "total": 330,
+          "series": [
+           85,
+           81,
+           79,
+           85
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "host": "SV Bondorf",
+     "hall": "",
+     "street": "",
+     "city": "",
+     "phone": null,
+     "referee": null,
+     "matches": [
+      {
+       "number": 1,
+       "time": "",
+       "home": "SV Bondorf I",
+       "away": "SSV Flochberg I",
+       "homeRings": 1746,
+       "awayRings": 1746,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Lutz, Marian",
+          "total": 372,
+          "series": [
+           98,
+           93,
+           88,
+           93
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Schlosser, Florian",
+          "total": 368,
+          "series": [
+           92,
+           92,
+           91,
+           93
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Erbele, Jens",
+          "total": 364,
+          "series": [
+           90,
+           92,
+           91,
+           91
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Schifferer, Marcus",
+          "total": 346,
+          "series": [
+           86,
+           84,
+           95,
+           81
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Kramer, Daniel",
+          "total": 338,
+          "series": [
+           80,
+           87,
+           87,
+           84
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Schmid, Martin",
+          "total": 335,
+          "series": [
+           87,
+           84,
+           82,
+           82
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Holler, Dirk",
+          "total": 335,
+          "series": [
+           82,
+           85,
+           83,
+           85
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Abele, Tobias",
+          "total": 356,
+          "series": [
+           88,
+           89,
+           88,
+           91
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Fahrner, Daniel",
+          "total": 337,
+          "series": [
+           84,
+           85,
+           83,
+           85
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Schlecht, Lucas",
+          "total": 341,
+          "series": [
+           82,
+           85,
+           85,
+           89
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "time": "",
+       "home": "SGi Kornwestheim I",
+       "away": "SAbt Niederstetten I",
+       "homeRings": 1733,
+       "awayRings": 1765,
+       "homePoints": 1,
+       "awayPoints": 4,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Schimpel, Saskia",
+          "total": 359,
+          "series": [
+           95,
+           85,
+           88,
+           91
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Augst, Oliver",
+          "total": 364,
+          "series": [
+           90,
+           89,
+           96,
+           89
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Wilk, Slawomir",
+          "total": 349,
+          "series": [
+           87,
+           91,
+           82,
+           89
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Kiselev, Vyacheslav",
+          "total": 356,
+          "series": [
+           87,
+           86,
+           88,
+           95
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Gustafsson, Lennart",
+          "total": 346,
+          "series": [
+           93,
+           85,
+           86,
+           82
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Schmitt, Stefan",
+          "total": 363,
+          "series": [
+           89,
+           94,
+           96,
+           84
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Gmoser, Sophie",
+          "total": 358,
+          "series": [
+           92,
+           83,
+           90,
+           93
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Groß, Alexander",
+          "total": 356,
+          "series": [
+           88,
+           91,
+           89,
+           88
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Hinderkott, Matthias",
+          "total": 321,
+          "series": [
+           88,
+           80,
+           73,
+           80
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Weidmann, Jürgen",
+          "total": 326,
+          "series": [
+           82,
+           78,
+           82,
+           84
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "time": "",
+       "home": "SSV Flochberg I",
+       "away": "SAbt Niederstetten I",
+       "homeRings": 1733,
+       "awayRings": 1762,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Schlosser, Florian",
+          "total": 357,
+          "series": [
+           88,
+           92,
+           88,
+           89
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Augst, Oliver",
+          "total": 351,
+          "series": [
+           88,
+           90,
+           85,
+           88
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Schifferer, Marcus",
+          "total": 351,
+          "series": [
+           84,
+           88,
+           90,
+           89
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Kiselev, Vyacheslav",
+          "total": 361,
+          "series": [
+           94,
+           90,
+           90,
+           87
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Schmid, Martin",
+          "total": 340,
+          "series": [
+           88,
+           85,
+           80,
+           87
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Schmitt, Stefan",
+          "total": 365,
+          "series": [
+           95,
+           88,
+           91,
+           91
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Abele, Tobias",
+          "total": 357,
+          "series": [
+           89,
+           92,
+           87,
+           89
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Groß, Alexander",
+          "total": 352,
+          "series": [
+           87,
+           89,
+           91,
+           85
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Schlecht, Lucas",
+          "total": 328,
+          "series": [
+           91,
+           74,
+           80,
+           83
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Weidmann, Jürgen",
+          "total": 333,
+          "series": [
+           81,
+           83,
+           82,
+           87
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "time": "",
+       "home": "SV Bondorf I",
+       "away": "SGi Kornwestheim I",
+       "homeRings": 1753,
+       "awayRings": 1743,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Lutz, Marian",
+          "total": 374,
+          "series": [
+           93,
+           91,
+           96,
+           94
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Schimpel, Saskia",
+          "total": 356,
+          "series": [
+           91,
+           90,
+           90,
+           85
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Erbele, Jens",
+          "total": 353,
+          "series": [
+           87,
+           86,
+           91,
+           89
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Wilk, Slawomir",
+          "total": 357,
+          "series": [
+           90,
+           85,
+           90,
+           92
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Kramer, Daniel",
+          "total": 346,
+          "series": [
+           84,
+           82,
+           90,
+           90
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Gustafsson, Lennart",
+          "total": 349,
+          "series": [
+           92,
+           89,
+           82,
+           86
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Holler, Dirk",
+          "total": 338,
+          "series": [
+           84,
+           86,
+           81,
+           87
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Gmoser, Sophie",
+          "total": 360,
+          "series": [
+           89,
+           93,
+           88,
+           90
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Fahrner, Daniel",
+          "total": 342,
+          "series": [
+           84,
+           84,
+           87,
+           87
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Hinderkott, Matthias",
+          "total": 321,
+          "series": [
+           82,
+           76,
+           84,
+           79
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "date": "2026-11-08",
+   "venues": [
+    {
+     "host": "SGi Kornwestheim",
+     "hall": "",
+     "street": "",
+     "city": "",
+     "phone": null,
+     "referee": null,
+     "matches": [
+      {
+       "number": 1,
+       "time": "",
+       "home": "SSV Flochberg I",
+       "away": "SGi Kornwestheim I",
+       "homeRings": 1760,
+       "awayRings": 1725,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Schlosser, Florian",
+          "total": 354,
+          "series": [
+           91,
+           85,
+           91,
+           87
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Gmoser, Sophie",
+          "total": 356,
+          "series": [
+           82,
+           89,
+           93,
+           92
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Abele, Tobias",
+          "total": 360,
+          "series": [
+           89,
+           87,
+           91,
+           93
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Gustafsson, Lennart",
+          "total": 361,
+          "series": [
+           86,
+           90,
+           93,
+           92
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Grein, Steffen",
+          "total": 349,
+          "series": [
+           90,
+           83,
+           88,
+           88
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Weissbach, Carolin",
+          "total": 343,
+          "series": [
+           88,
+           87,
+           81,
+           87
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Schifferer, Marcus",
+          "total": 354,
+          "series": [
+           89,
+           93,
+           87,
+           85
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Baumann, Hans-Jörg",
+          "total": 347,
+          "series": [
+           86,
+           89,
+           83,
+           89
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Schmid, Martin",
+          "total": 343,
+          "series": [
+           90,
+           84,
+           83,
+           86
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Schwarz, Volker",
+          "total": 318,
+          "series": [
+           84,
+           79,
+           80,
+           75
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "time": "",
+       "home": "SSV Stuttgart-Untertürkheim I",
+       "away": "SGi Ludwigsburg II",
+       "homeRings": 1795,
+       "awayRings": 1801,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Miller-Schäfer, Andreas",
+          "total": 377,
+          "series": [
+           95,
+           95,
+           93,
+           94
+          ],
+          "shootOff": 9
+         },
+         "away": {
+          "name": "Hlousek, Julia",
+          "total": 377,
+          "series": [
+           97,
+           97,
+           89,
+           94
+          ],
+          "shootOff": 7
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Zipperer, Hans",
+          "total": 354,
+          "series": [
+           90,
+           88,
+           88,
+           88
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Grampes, Wilhelm",
+          "total": 360,
+          "series": [
+           88,
+           90,
+           87,
+           95
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "von Kopp-Ostrowski, Dominik",
+          "total": 364,
+          "series": [
+           91,
+           92,
+           90,
+           91
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Sarch, Waldemar",
+          "total": 366,
+          "series": [
+           93,
+           90,
+           94,
+           89
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Götz, Sebastian",
+          "total": 352,
+          "series": [
+           87,
+           86,
+           89,
+           90
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Frey, Patrick",
+          "total": 349,
+          "series": [
+           85,
+           89,
+           91,
+           84
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Hentschel, Klaus-Jörg",
+          "total": 348,
+          "series": [
+           84,
+           88,
+           88,
+           88
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Frey, Cornelia",
+          "total": 349,
+          "series": [
+           84,
+           92,
+           87,
+           86
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "host": "SAbt Niederstetten",
+     "hall": "",
+     "street": "",
+     "city": "",
+     "phone": null,
+     "referee": null,
+     "matches": [
+      {
+       "number": 1,
+       "time": "",
+       "home": "SV Bondorf I",
+       "away": "SAbt Niederstetten I",
+       "homeRings": 1796,
+       "awayRings": 1789,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Lutz, Marian",
+          "total": 375,
+          "series": [
+           95,
+           92,
+           96,
+           92
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Schmitt, Stefan",
+          "total": 369,
+          "series": [
+           92,
+           89,
+           97,
+           91
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Erbele, Jens",
+          "total": 362,
+          "series": [
+           88,
+           88,
+           94,
+           92
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Kiselev, Vyacheslav",
+          "total": 353,
+          "series": [
+           90,
+           91,
+           86,
+           86
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Sautter, Marc",
+          "total": 361,
+          "series": [
+           92,
+           87,
+           91,
+           91
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Augst, Oliver",
+          "total": 364,
+          "series": [
+           93,
+           90,
+           89,
+           92
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Kramer, Daniel",
+          "total": 361,
+          "series": [
+           91,
+           91,
+           88,
+           91
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Groß, Alexander",
+          "total": 360,
+          "series": [
+           87,
+           93,
+           88,
+           92
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Holler, Dirk",
+          "total": 337,
+          "series": [
+           92,
+           84,
+           79,
+           82
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Weidmann, Jürgen",
+          "total": 343,
+          "series": [
+           82,
+           87,
+           88,
+           86
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "time": "",
+       "home": "SV Brainkofen I",
+       "away": "SV Niedernhall I",
+       "homeRings": 1760,
+       "awayRings": 1735,
+       "homePoints": 4,
+       "awayPoints": 1,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Blank, Markus",
+          "total": 361,
+          "series": [
+           90,
+           92,
+           88,
+           91
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Anders, Andreas",
+          "total": 359,
+          "series": [
+           86,
+           91,
+           90,
+           92
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Leinmüller, Klaus",
+          "total": 350,
+          "series": [
+           84,
+           90,
+           90,
+           86
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Fischer, Robert",
+          "total": 361,
+          "series": [
+           92,
+           89,
+           91,
+           89
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Leinmüller, Julia",
+          "total": 354,
+          "series": [
+           88,
+           88,
+           85,
+           93
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Köhler, Torben",
+          "total": 341,
+          "series": [
+           86,
+           87,
+           85,
+           83
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Mochmann, Johannes",
+          "total": 358,
+          "series": [
+           89,
+           89,
+           92,
+           88
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Groth, Eugen",
+          "total": 337,
+          "series": [
+           84,
+           81,
+           83,
+           89
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Kopp, Helga",
+          "total": 337,
+          "series": [
+           86,
+           83,
+           88,
+           80
+          ],
+          "shootOff": 10
+         },
+         "away": {
+          "name": "Weimar, Michael",
+          "total": 337,
+          "series": [
+           85,
+           90,
+           84,
+           78
+          ],
+          "shootOff": 8
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "date": "2026-12-06",
+   "venues": [
+    {
+     "host": "SSV Stuttgart-Untertürkheim",
+     "hall": "",
+     "street": "",
+     "city": "",
+     "phone": null,
+     "referee": null,
+     "matches": [
+      {
+       "number": 1,
+       "time": "",
+       "home": "SSV Stuttgart-Untertürkheim I",
+       "away": "SAbt Niederstetten I",
+       "homeRings": 1772,
+       "awayRings": 1721,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Miller-Schäfer, Andreas",
+          "total": 369,
+          "series": [
+           91,
+           92,
+           95,
+           91
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Schmitt, Stefan",
+          "total": 359,
+          "series": [
+           89,
+           89,
+           91,
+           90
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "von Kopp-Ostrowski, Dominik",
+          "total": 357,
+          "series": [
+           85,
+           91,
+           89,
+           92
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Augst, Oliver",
+          "total": 365,
+          "series": [
+           93,
+           89,
+           92,
+           91
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Zipperer, Hans",
+          "total": 343,
+          "series": [
+           85,
+           86,
+           91,
+           81
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Kiselev, Vyacheslav",
+          "total": 365,
+          "series": [
+           91,
+           91,
+           90,
+           93
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Götz, Sebastian",
+          "total": 359,
+          "series": [
+           91,
+           87,
+           90,
+           91
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Groß, Alexander",
+          "total": 364,
+          "series": [
+           90,
+           94,
+           92,
+           88
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Hentschel, Klaus-Jörg",
+          "total": 344,
+          "series": [
+           85,
+           83,
+           87,
+           89
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Richter, Jürgen",
+          "total": 268,
+          "series": [
+           54,
+           71,
+           66,
+           77
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "time": "",
+       "home": "SGi Kornwestheim I",
+       "away": "SV Niedernhall I",
+       "homeRings": 1696,
+       "awayRings": 1717,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Gmoser, Sophie",
+          "total": 357,
+          "series": [
+           88,
+           89,
+           89,
+           91
+          ],
+          "shootOff": 16
+         },
+         "away": {
+          "name": "Gottschlich, Marcel",
+          "total": 357,
+          "series": [
+           89,
+           87,
+           94,
+           87
+          ],
+          "shootOff": 19
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Wilk, Slawomir",
+          "total": 357,
+          "series": [
+           93,
+           90,
+           88,
+           86
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Fischer, Robert",
+          "total": 352,
+          "series": [
+           85,
+           92,
+           88,
+           87
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Gustafsson, Lennart",
+          "total": 344,
+          "series": [
+           87,
+           87,
+           84,
+           86
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Köhler, Torben",
+          "total": 334,
+          "series": [
+           82,
+           83,
+           82,
+           87
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Baumann, Hans-Jörg",
+          "total": 341,
+          "series": [
+           83,
+           88,
+           85,
+           85
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Groth, Eugen",
+          "total": 356,
+          "series": [
+           91,
+           89,
+           90,
+           86
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Hinderkott, Matthias",
+          "total": 297,
+          "series": [
+           73,
+           79,
+           72,
+           73
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Weimar, Michael",
+          "total": 318,
+          "series": [
+           82,
+           79,
+           77,
+           80
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "time": "",
+       "home": "SV Niedernhall I",
+       "away": "SAbt Niederstetten I",
+       "homeRings": 1706,
+       "awayRings": 1768,
+       "homePoints": 0,
+       "awayPoints": 5,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Gottschlich, Marcel",
+          "total": 349,
+          "series": [
+           88,
+           89,
+           87,
+           85
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Schmitt, Stefan",
+          "total": 362,
+          "series": [
+           85,
+           92,
+           94,
+           91
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Fischer, Robert",
+          "total": 336,
+          "series": [
+           88,
+           82,
+           84,
+           82
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Augst, Oliver",
+          "total": 363,
+          "series": [
+           91,
+           87,
+           92,
+           93
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Köhler, Torben",
+          "total": 333,
+          "series": [
+           81,
+           79,
+           91,
+           82
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Kiselev, Vyacheslav",
+          "total": 350,
+          "series": [
+           87,
+           89,
+           87,
+           87
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Groth, Eugen",
+          "total": 346,
+          "series": [
+           85,
+           85,
+           91,
+           85
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Groß, Alexander",
+          "total": 350,
+          "series": [
+           87,
+           85,
+           89,
+           89
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Weimar, Michael",
+          "total": 342,
+          "series": [
+           85,
+           84,
+           91,
+           82
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Weidmann, Jürgen",
+          "total": 343,
+          "series": [
+           85,
+           85,
+           85,
+           88
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "time": "",
+       "home": "SSV Stuttgart-Untertürkheim I",
+       "away": "SGi Kornwestheim I",
+       "homeRings": 1792,
+       "awayRings": 1734,
+       "homePoints": 4,
+       "awayPoints": 1,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Miller-Schäfer, Andreas",
+          "total": 358,
+          "series": [
+           87,
+           90,
+           91,
+           90
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Gmoser, Sophie",
+          "total": 354,
+          "series": [
+           91,
+           85,
+           87,
+           91
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "von Kopp-Ostrowski, Dominik",
+          "total": 358,
+          "series": [
+           89,
+           91,
+           90,
+           88
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Wilk, Slawomir",
+          "total": 363,
+          "series": [
+           93,
+           92,
+           92,
+           86
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Zipperer, Hans",
+          "total": 363,
+          "series": [
+           86,
+           93,
+           94,
+           90
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Gustafsson, Lennart",
+          "total": 347,
+          "series": [
+           87,
+           92,
+           86,
+           82
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Götz, Sebastian",
+          "total": 364,
+          "series": [
+           90,
+           90,
+           91,
+           93
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Baumann, Hans-Jörg",
+          "total": 341,
+          "series": [
+           84,
+           87,
+           87,
+           83
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Hentschel, Klaus-Jörg",
+          "total": 349,
+          "series": [
+           91,
+           83,
+           85,
+           90
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Hinderkott, Matthias",
+          "total": 329,
+          "series": [
+           81,
+           83,
+           80,
+           85
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "host": "SSV Flochberg",
+     "hall": "",
+     "street": "",
+     "city": "",
+     "phone": null,
+     "referee": null,
+     "matches": [
+      {
+       "number": 1,
+       "time": "",
+       "home": "SSV Flochberg I",
+       "away": "SV Brainkofen I",
+       "homeRings": 1797,
+       "awayRings": 1760,
+       "homePoints": 4,
+       "awayPoints": 1,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Schlosser, Florian",
+          "total": 359,
+          "series": [
+           88,
+           91,
+           87,
+           93
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Blank, Markus",
+          "total": 361,
+          "series": [
+           89,
+           91,
+           90,
+           91
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Abele, Tobias",
+          "total": 364,
+          "series": [
+           90,
+           89,
+           93,
+           92
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Leinmüller, Julia",
+          "total": 348,
+          "series": [
+           91,
+           85,
+           86,
+           86
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Schifferer, Marcus",
+          "total": 356,
+          "series": [
+           92,
+           88,
+           86,
+           90
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Leinmüller, Klaus",
+          "total": 338,
+          "series": [
+           82,
+           82,
+           86,
+           88
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Grein, Steffen",
+          "total": 364,
+          "series": [
+           95,
+           94,
+           89,
+           86
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Mochmann, Johannes",
+          "total": 360,
+          "series": [
+           91,
+           87,
+           92,
+           90
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Schmid, Martin",
+          "total": 354,
+          "series": [
+           89,
+           89,
+           89,
+           87
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Kopp, Helga",
+          "total": 353,
+          "series": [
+           88,
+           93,
+           84,
+           88
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "time": "",
+       "home": "SGi Ludwigsburg II",
+       "away": "SV Bondorf I",
+       "homeRings": 0,
+       "awayRings": 0,
+       "homePoints": 5,
+       "awayPoints": 0,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "away": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "away": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "away": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "away": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "away": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "time": "",
+       "home": "SV Brainkofen I",
+       "away": "SV Bondorf I",
+       "homeRings": 0,
+       "awayRings": 0,
+       "homePoints": 5,
+       "awayPoints": 0,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "away": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "away": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "away": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "away": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "away": {
+          "name": null,
+          "total": 0,
+          "series": [],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "time": "",
+       "home": "SSV Flochberg I",
+       "away": "SGi Ludwigsburg II",
+       "homeRings": 1819,
+       "awayRings": 1789,
+       "homePoints": 5,
+       "awayPoints": 0,
+       "played": true,
+       "pairs": [
+        {
+         "position": 1,
+         "home": {
+          "name": "Schlosser, Florian",
+          "total": 365,
+          "series": [
+           94,
+           89,
+           89,
+           93
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Gardener, Gerald",
+          "total": 362,
+          "series": [
+           90,
+           91,
+           87,
+           94
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Abele, Tobias",
+          "total": 364,
+          "series": [
+           90,
+           88,
+           91,
+           95
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Grampes, Wilhelm",
+          "total": 362,
+          "series": [
+           91,
+           92,
+           87,
+           92
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 3,
+         "home": {
+          "name": "Schifferer, Marcus",
+          "total": 361,
+          "series": [
+           94,
+           91,
+           91,
+           85
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Sarch, Waldemar",
+          "total": 359,
+          "series": [
+           87,
+           91,
+           91,
+           90
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 4,
+         "home": {
+          "name": "Grein, Steffen",
+          "total": 372,
+          "series": [
+           93,
+           94,
+           92,
+           93
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Frey, Patrick",
+          "total": 354,
+          "series": [
+           88,
+           88,
+           91,
+           87
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        },
+        {
+         "position": 5,
+         "home": {
+          "name": "Schmid, Martin",
+          "total": 357,
+          "series": [
+           90,
+           94,
+           87,
+           86
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Frey, Cornelia",
+          "total": 352,
+          "series": [
+           86,
+           90,
+           89,
+           87
+          ],
+          "shootOff": null
+         },
+         "homePoint": 1,
+         "awayPoint": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "date": "2027-01-17",
+   "venues": [
+    {
+     "host": "SV Niedernhall",
+     "hall": "SGes Künzelsau",
+     "street": "",
+     "city": "",
+     "phone": null,
+     "referee": null,
+     "matches": [
+      {
+       "number": 1,
+       "time": "",
+       "home": "SV Niedernhall I",
+       "away": "SV Bondorf I",
+       "homeRings": 0,
+       "awayRings": 0,
+       "homePoints": 0,
+       "awayPoints": 0,
+       "played": false,
+       "pairs": []
+      },
+      {
+       "number": 2,
+       "time": "",
+       "home": "SSV Stuttgart-Untertürkheim I",
+       "away": "SSV Flochberg I",
+       "homeRings": 0,
+       "awayRings": 0,
+       "homePoints": 0,
+       "awayPoints": 0,
+       "played": false,
+       "pairs": []
+      },
+      {
+       "number": 3,
+       "time": "",
+       "home": "SSV Stuttgart-Untertürkheim I",
+       "away": "SV Bondorf I",
+       "homeRings": 0,
+       "awayRings": 0,
+       "homePoints": 0,
+       "awayPoints": 0,
+       "played": false,
+       "pairs": []
+      },
+      {
+       "number": 4,
+       "time": "",
+       "home": "SV Niedernhall I",
+       "away": "SSV Flochberg I",
+       "homeRings": 0,
+       "awayRings": 0,
+       "homePoints": 0,
+       "awayPoints": 0,
+       "played": false,
+       "pairs": []
+      }
+     ]
+    },
+    {
+     "host": "SV Brainkofen",
+     "hall": "",
+     "street": "",
+     "city": "",
+     "phone": null,
+     "referee": null,
+     "matches": [
+      {
+       "number": 1,
+       "time": "",
+       "home": "SAbt Niederstetten I",
+       "away": "SV Brainkofen I",
+       "homeRings": 0,
+       "awayRings": 0,
+       "homePoints": 0,
+       "awayPoints": 0,
+       "played": false,
+       "pairs": []
+      },
+      {
+       "number": 2,
+       "time": "",
+       "home": "SGi Ludwigsburg II",
+       "away": "SGi Kornwestheim I",
+       "homeRings": 0,
+       "awayRings": 0,
+       "homePoints": 0,
+       "awayPoints": 0,
+       "played": false,
+       "pairs": []
+      },
+      {
+       "number": 3,
+       "time": "",
+       "home": "SAbt Niederstetten I",
+       "away": "SGi Ludwigsburg II",
+       "homeRings": 0,
+       "awayRings": 0,
+       "homePoints": 0,
+       "awayPoints": 0,
+       "played": false,
+       "pairs": []
+      },
+      {
+       "number": 4,
+       "time": "",
+       "home": "SV Brainkofen I",
+       "away": "SGi Kornwestheim I",
+       "homeRings": 0,
+       "awayRings": 0,
+       "homePoints": 0,
+       "awayPoints": 0,
+       "played": false,
+       "pairs": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "teams": [
+  {
+   "name": "SAbt Niederstetten I",
+   "setlist": null,
+   "clubUrl": null,
+   "club": null
+  },
+  {
+   "name": "SSV Flochberg I",
+   "setlist": null,
+   "clubUrl": null,
+   "club": null
+  },
+  {
+   "name": "SV Brainkofen I",
+   "setlist": null,
+   "clubUrl": null,
+   "club": null
+  },
+  {
+   "name": "SGi Ludwigsburg II",
+   "setlist": null,
+   "clubUrl": null,
+   "club": null
+  },
+  {
+   "name": "SSV Stuttgart-Untertürkheim I",
+   "setlist": null,
+   "clubUrl": null,
+   "club": null
+  },
+  {
+   "name": "SV Niedernhall I",
+   "setlist": null,
+   "clubUrl": null,
+   "club": null
+  },
+  {
+   "name": "SV Bondorf I",
+   "setlist": null,
+   "clubUrl": null,
+   "club": null
+  },
+  {
+   "name": "SGi Kornwestheim I",
+   "setlist": null,
+   "clubUrl": null,
+   "club": null
+  }
+ ],
+ "sources": [
+  "https://www.wsvligen.de/.cm4all/uproc.php/0/WSV-Ligen/Landesliga/Winterrunde%202026-2027/Landesliga%20Nord%20Luftpistole/LLN-LP-ERGEBNIS-WK1-2.PDF?cdp=a&_=1a15355939e",
+  "https://www.wsvligen.de/.cm4all/uproc.php/0/WSV-Ligen/Landesliga/Winterrunde%202026-2027/Landesliga%20Nord%20Luftpistole/WR2026-2027_LLN_LP_Ergebnis%203.%20WK.PDF?cdp=a&_=1a1bf23e7a2",
+  "https://www.wsvligen.de/.cm4all/uproc.php/0/WSV-Ligen/Landesliga/Winterrunde%202026-2027/Landesliga%20Nord%20Luftpistole/WR2026-2027_LLN_LP_Ergebnis%204.%2B5.%20WK.PDF?cdp=a&_=1a254f6ddf9",
+  "https://www.wsvligen.de/.cm4all/uproc.php/0/WSV-Ligen/Landesliga/Winterrunde%202026-2027/Landesliga%20Nord%20Luftpistole/Entwurf-Terminplan-LLN-LP.pdf?cdp=a&_=19f0236baa8"
+ ]
+}
