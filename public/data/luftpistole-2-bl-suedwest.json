@@ -33,27 +33,27 @@
   },
   {
    "rank": 5,
-   "team": "SV Altheim-Waldhausen",
-   "singlePoints": "11:9",
-   "teamPoints": "4:4"
-  },
-  {
-   "rank": 6,
    "team": "Sportschützen Püttlingen",
    "singlePoints": "4:11",
    "teamPoints": "2:4"
   },
   {
+   "rank": 6,
+   "team": "SV Altheim-Waldhausen",
+   "singlePoints": "10:10",
+   "teamPoints": "2:6"
+  },
+  {
    "rank": 7,
-   "team": "SV Walldorf",
-   "singlePoints": "5:10",
-   "teamPoints": "0:6"
+   "team": "SG Pforzheim",
+   "singlePoints": "8:12",
+   "teamPoints": "2:6"
   },
   {
    "rank": 8,
-   "team": "SG Pforzheim",
-   "singlePoints": "7:13",
-   "teamPoints": "0:8"
+   "team": "SV Walldorf",
+   "singlePoints": "5:10",
+   "teamPoints": "0:6"
   }
  ],
  "matchDays": [
@@ -2234,20 +2234,20 @@
        "time": "10:00",
        "home": "SG Pforzheim",
        "away": "SV Altheim-Waldhausen",
-       "homeRings": 455,
-       "awayRings": 485,
-       "homePoints": 2,
-       "awayPoints": 3,
+       "homeRings": 906,
+       "awayRings": 853,
+       "homePoints": 3,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Grabs, Frederick",
-          "total": 94,
+          "total": 184,
           "series": [
            94,
-           0,
+           90,
            0,
            0
           ],
@@ -2255,10 +2255,10 @@
          },
          "away": {
           "name": "Schwarz, Günther",
-          "total": 89,
+          "total": 181,
           "series": [
            89,
-           0,
+           92,
            0,
            0
           ],
@@ -2271,10 +2271,10 @@
          "position": 2,
          "home": {
           "name": "Stathel, Stephan",
-          "total": 90,
+          "total": 180,
           "series": [
            90,
-           0,
+           90,
            0,
            0
           ],
@@ -2282,10 +2282,10 @@
          },
          "away": {
           "name": "Riedener, Andreas",
-          "total": 95,
+          "total": 188,
           "series": [
            95,
-           0,
+           93,
            0,
            0
           ],
@@ -2298,10 +2298,10 @@
          "position": 3,
          "home": {
           "name": "Weiß, Felix",
-          "total": 90,
+          "total": 178,
           "series": [
            90,
-           0,
+           88,
            0,
            0
           ],
@@ -2309,10 +2309,10 @@
          },
          "away": {
           "name": "Laub, Frank",
-          "total": 92,
+          "total": 186,
           "series": [
            92,
-           0,
+           94,
            0,
            0
           ],
@@ -2325,10 +2325,10 @@
          "position": 4,
          "home": {
           "name": "Mäken, Alina",
-          "total": 96,
+          "total": 187,
           "series": [
            96,
-           0,
+           91,
            0,
            0
           ],
@@ -2336,10 +2336,10 @@
          },
          "away": {
           "name": "Morar, Christian",
-          "total": 88,
+          "total": 177,
           "series": [
            88,
-           0,
+           89,
            0,
            0
           ],
@@ -2352,10 +2352,10 @@
          "position": 5,
          "home": {
           "name": "Iles, Stevan",
-          "total": 85,
+          "total": 177,
           "series": [
            85,
-           0,
+           92,
            0,
            0
           ],
@@ -2372,8 +2372,8 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         }
        ]
       },
@@ -5146,199 +5146,6 @@
    }
   },
   {
-   "name": "SV Altheim-Waldhausen",
-   "setlist": {
-    "updatedAt": "2026-11-14T18:25",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Schwarz, Günther",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 370.5,
-      "results": [
-       369,
-       372,
-       0,
-       89,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Riedener, Andreas",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 369,
-      "results": [
-       0,
-       0,
-       369,
-       95,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Wetzel, Philipp",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 367.67,
-      "results": [
-       370,
-       362,
-       371,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Laub, Frank",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 364.67,
-      "results": [
-       375,
-       360,
-       359,
-       92,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Morar, Christian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 363,
-      "results": [
-       355,
-       369,
-       365,
-       88,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Vogel, Klaus",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 361.8,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Junghans, Ralf",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 360,
-      "results": [
-       354,
-       366,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Sunko, Darko",
-      "foreign": "EU",
-      "status": "E",
-      "startAverage": 359.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Blezu, Andreas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 356,
-      "results": [
-       0,
-       0,
-       356,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Schwarz, Markus",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 355.6,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Brunner, Wolfgang",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       121,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/3C9F1906-4C48-4694-91C2-F33E08D160A8/3042",
-   "club": {
-    "name": "SV Altheim/Waldhausen",
-    "federation": "Württembergischer Schützenverband",
-    "street": "Gurgelweg",
-    "city": "88499 Altheim",
-    "website": "http://www.schuetzenverein-altheim-w.de/",
-    "logo": "logos/0B24F101-FF54-42A6-A883-F8002CB05FE6.webp"
-   }
-  },
-  {
    "name": "Sportschützen Püttlingen",
    "setlist": {
     "updatedAt": "2026-11-14T18:26",
@@ -5532,6 +5339,360 @@
    }
   },
   {
+   "name": "SV Altheim-Waldhausen",
+   "setlist": {
+    "updatedAt": "2026-11-14T18:25",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Schwarz, Günther",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 370.5,
+      "results": [
+       369,
+       372,
+       0,
+       181,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Riedener, Andreas",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 369,
+      "results": [
+       0,
+       0,
+       369,
+       188,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Wetzel, Philipp",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 367.67,
+      "results": [
+       370,
+       362,
+       371,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Laub, Frank",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 364.67,
+      "results": [
+       375,
+       360,
+       359,
+       186,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Morar, Christian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 363,
+      "results": [
+       355,
+       369,
+       365,
+       177,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Vogel, Klaus",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 361.8,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Junghans, Ralf",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 360,
+      "results": [
+       354,
+       366,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Sunko, Darko",
+      "foreign": "EU",
+      "status": "E",
+      "startAverage": 359.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Blezu, Andreas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 356,
+      "results": [
+       0,
+       0,
+       356,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Schwarz, Markus",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 355.6,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Brunner, Wolfgang",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       121,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/3C9F1906-4C48-4694-91C2-F33E08D160A8/3042",
+   "club": {
+    "name": "SV Altheim/Waldhausen",
+    "federation": "Württembergischer Schützenverband",
+    "street": "Gurgelweg",
+    "city": "88499 Altheim",
+    "website": "http://www.schuetzenverein-altheim-w.de/",
+    "logo": "logos/0B24F101-FF54-42A6-A883-F8002CB05FE6.webp"
+   }
+  },
+  {
+   "name": "SG Pforzheim",
+   "setlist": {
+    "updatedAt": "2026-11-14T18:26",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Grabs, Frederick",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 366.33,
+      "results": [
+       358,
+       371,
+       370,
+       184,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Stathel, Stephan",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 365.5,
+      "results": [
+       367,
+       364,
+       0,
+       180,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Weiß, Felix",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 359,
+      "results": [
+       0,
+       0,
+       359,
+       178,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Barner, Daniel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 358.67,
+      "results": [
+       358,
+       363,
+       355,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Mäken, Alina",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 357.33,
+      "results": [
+       360,
+       362,
+       350,
+       187,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Iles, Stevan",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 354,
+      "results": [
+       360,
+       350,
+       352,
+       177,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Fritsch, Ralf",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Chadde, Martina",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Pfizenmayer, Dan",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/D76955E2-3F4E-46BE-85A4-5F72238BDFEB/3042",
+   "club": {
+    "name": "Schützengesellschaft Pforzheim 1450",
+    "federation": "Badischer Sportschützenverband",
+    "street": "Kirschenpfad 1",
+    "city": "75181 Pforzheim",
+    "website": "https://sgpf.de",
+    "logo": "logos/C35CFE6D-E81F-43BC-8F82-0148D80064BA.webp"
+   }
+  },
+  {
    "name": "SV Walldorf",
    "setlist": {
     "updatedAt": "2026-11-14T18:25",
@@ -5722,167 +5883,6 @@
     "city": "69190 Walldorf",
     "website": "https://www.svwalldorf.de",
     "logo": "logos/E72DC683-6F02-40DF-AEEB-76C2CD0627F5.webp"
-   }
-  },
-  {
-   "name": "SG Pforzheim",
-   "setlist": {
-    "updatedAt": "2026-11-14T18:26",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Grabs, Frederick",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 366.33,
-      "results": [
-       358,
-       371,
-       370,
-       94,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Stathel, Stephan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 365.5,
-      "results": [
-       367,
-       364,
-       0,
-       90,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Weiß, Felix",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 359,
-      "results": [
-       0,
-       0,
-       359,
-       90,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Barner, Daniel",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 358.67,
-      "results": [
-       358,
-       363,
-       355,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Mäken, Alina",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 357.33,
-      "results": [
-       360,
-       362,
-       350,
-       96,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Iles, Stevan",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 354,
-      "results": [
-       360,
-       350,
-       352,
-       85,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Fritsch, Ralf",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Chadde, Martina",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Pfizenmayer, Dan",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/D76955E2-3F4E-46BE-85A4-5F72238BDFEB/3042",
-   "club": {
-    "name": "Schützengesellschaft Pforzheim 1450",
-    "federation": "Badischer Sportschützenverband",
-    "street": "Kirschenpfad 1",
-    "city": "75181 Pforzheim",
-    "website": "https://sgpf.de",
-    "logo": "logos/C35CFE6D-E81F-43BC-8F82-0148D80064BA.webp"
    }
   }
  ]
