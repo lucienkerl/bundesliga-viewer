@@ -52,7 +52,7 @@
   {
    "rank": 8,
    "team": "FSG Kempten 1",
-   "singlePoints": "15:25",
+   "singlePoints": "14:26",
    "teamPoints": "6:10"
   },
   {
@@ -64,7 +64,7 @@
   {
    "rank": 10,
    "team": "SG Endorf",
-   "singlePoints": "13:27",
+   "singlePoints": "14:26",
    "teamPoints": "4:12"
   },
   {
@@ -7246,20 +7246,20 @@
        "time": "18:00",
        "home": "SG Endorf",
        "away": "FSG Kempten 1",
-       "homeRings": 581,
-       "awayRings": 394,
-       "homePoints": 3,
-       "awayPoints": 2,
+       "homeRings": 875,
+       "awayRings": 785,
+       "homePoints": 4,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Habenicht, Sissi",
-          "total": 95,
+          "total": 193,
           "series": [
            95,
-           0,
+           98,
            0,
            0
           ],
@@ -7276,17 +7276,17 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Einwaller, Dominic",
-          "total": 98,
+          "total": 197,
           "series": [
            98,
-           0,
+           99,
            0,
            0
           ],
@@ -7294,10 +7294,10 @@
          },
          "away": {
           "name": "Gegler, Manuel",
-          "total": 97,
+          "total": 195,
           "series": [
            97,
-           0,
+           98,
            0,
            0
           ],
@@ -7310,10 +7310,10 @@
          "position": 3,
          "home": {
           "name": "Fischer, Florian",
-          "total": 97,
+          "total": 194,
           "series": [
            97,
-           0,
+           97,
            0,
            0
           ],
@@ -7321,11 +7321,11 @@
          },
          "away": {
           "name": "Müller, Marie",
-          "total": 198,
+          "total": 298,
           "series": [
            99,
            99,
-           0,
+           100,
            0
           ],
           "shootOff": null
@@ -7348,9 +7348,9 @@
          },
          "away": {
           "name": "Oberhauser, Teresa",
-          "total": 0,
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
@@ -7375,9 +7375,9 @@
          },
          "away": {
           "name": "Hagspiel, Elias",
-          "total": 0,
+          "total": 94,
           "series": [
-           0,
+           94,
            0,
            0,
            0
