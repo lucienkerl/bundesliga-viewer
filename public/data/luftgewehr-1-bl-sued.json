@@ -58,19 +58,19 @@
   {
    "rank": 9,
    "team": "Gmütlichkeit Luckenpaint",
-   "singlePoints": "11:29",
-   "teamPoints": "6:10"
+   "singlePoints": "14:30",
+   "teamPoints": "8:10"
   },
   {
    "rank": 10,
-   "team": "SG Endorf",
-   "singlePoints": "11:29",
-   "teamPoints": "2:14"
+   "team": "Gemütlichkeit Mertingen",
+   "singlePoints": "15:30",
+   "teamPoints": "2:16"
   },
   {
    "rank": 11,
-   "team": "Gemütlichkeit Mertingen",
-   "singlePoints": "15:30",
+   "team": "SG Endorf",
+   "singlePoints": "12:32",
    "teamPoints": "2:16"
   },
   {
@@ -8160,19 +8160,19 @@
        "time": "13:00",
        "home": "SG Endorf",
        "away": "Gmütlichkeit Luckenpaint",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 490,
+       "awayRings": 493,
+       "homePoints": 1,
+       "awayPoints": 3,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Habenicht, Sissi",
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
@@ -8180,10 +8180,10 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Entner, Patrick",
+          "total": 100,
           "series": [
-           0,
+           100,
            0,
            0,
            0
@@ -8191,15 +8191,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Einwaller, Dominic",
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
@@ -8207,26 +8207,26 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Ruhland, Noah",
+          "total": 97,
           "series": [
-           0,
+           97,
            0,
            0,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Webersberger, Ida",
+          "total": 98,
           "series": [
-           0,
+           98,
            0,
            0,
            0
@@ -8234,10 +8234,10 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Karlon, Alexander",
+          "total": 99,
           "series": [
-           0,
+           99,
            0,
            0,
            0
@@ -8245,15 +8245,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Fischer, Felix",
+          "total": 97,
           "series": [
-           0,
+           97,
            0,
            0,
            0
@@ -8261,10 +8261,10 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Pokorny, Isabella",
+          "total": 100,
           "series": [
-           0,
+           100,
            0,
            0,
            0
@@ -8272,15 +8272,15 @@
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Westner, Regina",
+          "total": 97,
           "series": [
-           0,
+           97,
            0,
            0,
            0
@@ -8288,10 +8288,10 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Hauner, Sara-Marie",
+          "total": 97,
           "series": [
-           0,
+           97,
            0,
            0,
            0
@@ -12053,7 +12053,7 @@
        0,
        0,
        396,
-       0,
+       200,
        0,
        0
       ]
@@ -12093,7 +12093,7 @@
        392,
        396,
        395,
-       0,
+       194,
        0,
        0
       ]
@@ -12113,7 +12113,7 @@
        393,
        392,
        395,
-       0,
+       196,
        0,
        0
       ]
@@ -12133,7 +12133,7 @@
        395,
        393,
        383,
-       0,
+       100,
        0,
        0
       ]
@@ -12193,7 +12193,7 @@
        386,
        0,
        0,
-       0,
+       97,
        0,
        0
       ]
@@ -12208,263 +12208,6 @@
     "city": "93107 Thalmassing",
     "website": "https://www.gmuetlichkeit-luckenpaint.de",
     "logo": "logos/19A1CFC3-5BCE-4B95-9831-6A33AF1E6309.webp"
-   }
-  },
-  {
-   "name": "SG Endorf",
-   "setlist": {
-    "updatedAt": "2026-12-06T19:45",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Jindal, Ramita",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 400,
-      "results": [
-       400,
-       400,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Thum, Andreas",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 396.53,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Höllwarth, Michael",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 396,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Habenicht, Sissi",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.33,
-      "results": [
-       394,
-       396,
-       0,
-       0,
-       396,
-       0,
-       0,
-       391,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Einwaller, Dominic",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 395.25,
-      "results": [
-       0,
-       0,
-       394,
-       394,
-       0,
-       397,
-       396,
-       393,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Webersberger, Ida",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 393.6,
-      "results": [
-       394,
-       396,
-       393,
-       394,
-       391,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Fischer, Florian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 393.33,
-      "results": [
-       395,
-       389,
-       392,
-       0,
-       394,
-       394,
-       396,
-       392,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Westner, Regina",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 393.14,
-      "results": [
-       393,
-       393,
-       395,
-       394,
-       396,
-       392,
-       389,
-       392,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Fischer, Felix",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 391,
-      "results": [
-       0,
-       0,
-       0,
-       391,
-       0,
-       393,
-       389,
-       386,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Beyer, Jan Alexander",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 385,
-      "results": [
-       0,
-       0,
-       388,
-       0,
-       0,
-       383,
-       384,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Retzer, Florian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 376,
-      "results": [
-       0,
-       0,
-       0,
-       376,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Wimmer, Andreas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 0,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/72D42CED-F2F1-4983-BAF2-92DBBE5AF84C/3003",
-   "club": {
-    "name": "SG Endorf e.V.",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Hans-Kögl-Straße 1",
-    "city": "83093 Bad Endorf",
-    "website": "https://www.sg-endorf.de",
-    "logo": "logos/771C5E4E-2856-42F6-A449-CC17E4DC6F8A.webp"
    }
   },
   {
@@ -12722,6 +12465,263 @@
     "city": "86690 Mertingen",
     "website": "https://schuetzenverein-mertingen.de/",
     "logo": "logos/2F1BD3B4-A673-4D37-99EA-7542C0713723.webp"
+   }
+  },
+  {
+   "name": "SG Endorf",
+   "setlist": {
+    "updatedAt": "2026-12-06T19:45",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Jindal, Ramita",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 400,
+      "results": [
+       400,
+       400,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Thum, Andreas",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 396.53,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Höllwarth, Michael",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 396,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       396,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Habenicht, Sissi",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395.33,
+      "results": [
+       394,
+       396,
+       0,
+       0,
+       396,
+       0,
+       0,
+       391,
+       99,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Einwaller, Dominic",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 395.25,
+      "results": [
+       0,
+       0,
+       394,
+       394,
+       0,
+       397,
+       396,
+       393,
+       99,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Webersberger, Ida",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 393.6,
+      "results": [
+       394,
+       396,
+       393,
+       394,
+       391,
+       0,
+       0,
+       0,
+       98,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Fischer, Florian",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 393.33,
+      "results": [
+       395,
+       389,
+       392,
+       0,
+       394,
+       394,
+       396,
+       392,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Westner, Regina",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 393.14,
+      "results": [
+       393,
+       393,
+       395,
+       394,
+       396,
+       392,
+       389,
+       392,
+       97,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Fischer, Felix",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 391,
+      "results": [
+       0,
+       0,
+       0,
+       391,
+       0,
+       393,
+       389,
+       386,
+       194,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Beyer, Jan Alexander",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 385,
+      "results": [
+       0,
+       0,
+       388,
+       0,
+       0,
+       383,
+       384,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Retzer, Florian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 376,
+      "results": [
+       0,
+       0,
+       0,
+       376,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Wimmer, Andreas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/72D42CED-F2F1-4983-BAF2-92DBBE5AF84C/3003",
+   "club": {
+    "name": "SG Endorf e.V.",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Hans-Kögl-Straße 1",
+    "city": "83093 Bad Endorf",
+    "website": "https://www.sg-endorf.de",
+    "logo": "logos/771C5E4E-2856-42F6-A449-CC17E4DC6F8A.webp"
    }
   },
   {
