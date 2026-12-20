@@ -22,8 +22,8 @@
   {
    "rank": 3,
    "team": "Falkenschützen Mauerberg",
-   "singlePoints": "24:16",
-   "teamPoints": "12:4"
+   "singlePoints": "26:19",
+   "teamPoints": "12:6"
   },
   {
    "rank": 4,
@@ -34,8 +34,8 @@
   {
    "rank": 5,
    "team": "Sportschützen Niederlauterbach",
-   "singlePoints": "21:19",
-   "teamPoints": "8:8"
+   "singlePoints": "24:21",
+   "teamPoints": "10:8"
   },
   {
    "rank": 6,
@@ -51,33 +51,33 @@
   },
   {
    "rank": 8,
+   "team": "SG Aich",
+   "singlePoints": "19:26",
+   "teamPoints": "8:10"
+  },
+  {
+   "rank": 9,
    "team": "Hubertus Kastl",
    "singlePoints": "21:19",
    "teamPoints": "6:10"
   },
   {
-   "rank": 9,
-   "team": "SG Aich",
-   "singlePoints": "16:24",
-   "teamPoints": "6:10"
-  },
-  {
    "rank": 10,
-   "team": "SSG RWS Fürth 2",
-   "singlePoints": "16:24",
-   "teamPoints": "4:12"
+   "team": "SV Pfeil Vöhringen II",
+   "singlePoints": "13:32",
+   "teamPoints": "6:12"
   },
   {
    "rank": 11,
-   "team": "SV Edelweiß Mendorf",
-   "singlePoints": "11:29",
-   "teamPoints": "4:12"
+   "team": "SSG RWS Fürth 2",
+   "singlePoints": "18:27",
+   "teamPoints": "4:14"
   },
   {
    "rank": 12,
-   "team": "SV Pfeil Vöhringen II",
-   "singlePoints": "10:30",
-   "teamPoints": "4:12"
+   "team": "SV Edelweiß Mendorf",
+   "singlePoints": "13:32",
+   "teamPoints": "4:14"
   }
  ],
  "matchDays": [
@@ -7490,146 +7490,146 @@
        "time": "14:45",
        "home": "Falkenschützen Mauerberg",
        "away": "Sportschützen Niederlauterbach",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1947,
+       "awayRings": 1954,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Stelzl, Elias",
-          "total": 0,
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           99,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Weithaler, Simon",
-          "total": 0,
+          "total": 395,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           100,
+           98,
+           100
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Schmidtner, Agnes",
-          "total": 0,
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           98,
+           99,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Plank, Melanie",
-          "total": 0,
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           99,
+           100,
+           98
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Schmidtner, Marie",
-          "total": 0,
+          "total": 392,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           98,
+           98,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Eiglsperger, Simon",
-          "total": 0,
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           98,
+           100,
+           98
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Baur, Fabian",
-          "total": 0,
+          "total": 391,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           98,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Wagner, Katharina",
-          "total": 0,
+          "total": 387,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           95,
+           96
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Goldbrunner, Veronika",
-          "total": 0,
+          "total": 375,
           "series": [
-           0,
-           0,
-           0,
-           0
+           92,
+           91,
+           96,
+           96
           ],
           "shootOff": null
          },
          "away": {
           "name": "Bauer, Jessica",
-          "total": 0,
+          "total": 379,
           "series": [
-           0,
-           0,
-           0,
-           0
+           93,
+           94,
+           95,
+           97
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -7647,7 +7647,7 @@
         {
          "position": 1,
          "home": {
-          "name": null,
+          "name": "Zimmer, Christine",
           "total": 0,
           "series": [
            0,
@@ -7658,7 +7658,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Stubenrauch, Hanna",
           "total": 0,
           "series": [
            0,
@@ -7674,7 +7674,7 @@
         {
          "position": 2,
          "home": {
-          "name": null,
+          "name": "Lanzinger, Lena",
           "total": 0,
           "series": [
            0,
@@ -7685,7 +7685,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Engler, Lara",
           "total": 0,
           "series": [
            0,
@@ -7701,7 +7701,7 @@
         {
          "position": 3,
          "home": {
-          "name": null,
+          "name": "Thurner, Marie-Christin",
           "total": 0,
           "series": [
            0,
@@ -7712,7 +7712,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Ott, Marvin",
           "total": 0,
           "series": [
            0,
@@ -7728,7 +7728,7 @@
         {
          "position": 4,
          "home": {
-          "name": null,
+          "name": "Obermaier, Kerstin",
           "total": 0,
           "series": [
            0,
@@ -7739,7 +7739,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Engler, Constantin",
           "total": 0,
           "series": [
            0,
@@ -7755,7 +7755,7 @@
         {
          "position": 5,
          "home": {
-          "name": null,
+          "name": "Obermaier, Stefan",
           "total": 0,
           "series": [
            0,
@@ -7766,7 +7766,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Szabo, Eva",
           "total": 0,
           "series": [
            0,
@@ -7796,145 +7796,145 @@
        "time": "14:45",
        "home": "SV Edelweiß Mendorf",
        "away": "SV Pfeil Vöhringen II",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1952,
+       "awayRings": 1954,
+       "homePoints": 2,
+       "awayPoints": 3,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Scheringer, Sophia",
+          "total": 392,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           97,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Krumm, Florian",
+          "total": 394,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           100,
+           98,
+           99
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Zieglmeier, Vanessa",
+          "total": 394,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           98,
+           99,
+           97
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Fischer, Bernd",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           99,
+           99
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Scheringer, Mia",
+          "total": 388,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           96,
+           98,
+           97
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Grosch, Mia",
+          "total": 399,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           99,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Scheringer, Carla",
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           100,
+           97
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Hugon, Nour",
+          "total": 388,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           97,
+           97,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Appelsmayer, Julia",
+          "total": 385,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           98,
+           94,
+           97
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Hausner, Stefan",
+          "total": 377,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           92,
+           93,
+           95
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -8102,146 +8102,146 @@
        "time": "14:45",
        "home": "SG Aich",
        "away": "SSG RWS Fürth 2",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1963,
+       "awayRings": 1959,
+       "homePoints": 3,
+       "awayPoints": 2,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Tristl, Martina",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           98,
+           99,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Nieberle, Andrea",
+          "total": 395,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           99,
+           98,
+           98
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Eberlberger, Florian",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           100,
+           99,
+           100
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Lindner, Mirjam",
+          "total": 392,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           98,
+           99,
+           98
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Lang, Angelika",
+          "total": 390,
           "series": [
-           0,
-           0,
-           0,
-           0
+           94,
+           99,
+           98,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Mund, Maleen",
+          "total": 387,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           96,
+           94,
+           97
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Schwerer, Marie",
+          "total": 392,
           "series": [
-           0,
-           0,
-           0,
-           0
+           95,
+           100,
+           99,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Wolf, Maximilian",
+          "total": 394,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           100,
+           100,
+           97
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Schwerer, Hannah",
+          "total": 388,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           99,
+           97,
+           96
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Petrenko, Dmytro",
+          "total": 391,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           96,
+           100,
+           96
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -10701,7 +10701,7 @@
        395,
        397,
        396,
-       0,
+       396,
        0,
        0
       ]
@@ -10721,7 +10721,7 @@
        394,
        397,
        393,
-       0,
+       393,
        0,
        0
       ]
@@ -10741,7 +10741,7 @@
        394,
        394,
        390,
-       0,
+       392,
        0,
        0
       ]
@@ -10761,7 +10761,7 @@
        388,
        392,
        391,
-       0,
+       391,
        0,
        0
       ]
@@ -10801,7 +10801,7 @@
        0,
        0,
        0,
-       0,
+       375,
        0,
        0
       ]
@@ -11135,7 +11135,7 @@
        0,
        0,
        395,
-       0,
+       395,
        0,
        0
       ]
@@ -11195,7 +11195,7 @@
        397,
        389,
        399,
-       0,
+       397,
        0,
        0
       ]
@@ -11215,7 +11215,7 @@
        392,
        393,
        395,
-       0,
+       396,
        0,
        0
       ]
@@ -11255,7 +11255,7 @@
        386,
        389,
        386,
-       0,
+       387,
        0,
        0
       ]
@@ -11275,7 +11275,7 @@
        383,
        383,
        381,
-       0,
+       379,
        0,
        0
       ]
@@ -11747,6 +11747,203 @@
    }
   },
   {
+   "name": "SG Aich",
+   "setlist": {
+    "updatedAt": "2026-12-06T19:45",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Tristl, Martina",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 397.57,
+      "results": [
+       397,
+       396,
+       398,
+       399,
+       398,
+       396,
+       399,
+       396,
+       396,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Eberlberger, Florian",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 394.43,
+      "results": [
+       393,
+       396,
+       392,
+       395,
+       394,
+       396,
+       395,
+       391,
+       397,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Lang, Angelika",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 393.43,
+      "results": [
+       395,
+       394,
+       392,
+       395,
+       391,
+       391,
+       396,
+       383,
+       390,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Schwerer, Marie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 389.83,
+      "results": [
+       391,
+       391,
+       388,
+       385,
+       389,
+       0,
+       395,
+       391,
+       392,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Schwerer, Hannah",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 389,
+      "results": [
+       0,
+       388,
+       390,
+       0,
+       387,
+       392,
+       388,
+       383,
+       388,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Schober, Samuel",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 385.67,
+      "results": [
+       388,
+       0,
+       0,
+       383,
+       0,
+       386,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Tristl, Florian",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 382.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Wild, Lea",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Schürf, Johann",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 0,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/CB4A3C52-6C24-466B-96BB-2033D7FCDAAE/3008",
+   "club": {
+    "name": "SG Aich e.V.",
+    "federation": "Bayerischer Sportschützenbund",
+    "street": "Moosstr. 21",
+    "city": "85368 Moosburg a.d. Isar/Aich",
+    "website": "https://sgaich.de",
+    "logo": null
+   }
+  },
+  {
    "name": "Hubertus Kastl",
    "setlist": {
     "updatedAt": "2026-12-06T19:45",
@@ -11984,85 +12181,85 @@
    }
   },
   {
-   "name": "SG Aich",
+   "name": "SV Pfeil Vöhringen II",
    "setlist": {
     "updatedAt": "2026-12-06T19:45",
     "entries": [
      {
       "rank": 1,
-      "name": "Tristl, Martina",
+      "name": "Krumm, Florian",
       "foreign": null,
       "status": "S",
-      "startAverage": 397.57,
+      "startAverage": 395.71,
       "results": [
+       396,
        397,
+       395,
        396,
+       396,
+       395,
+       395,
        398,
-       399,
-       398,
-       396,
-       399,
-       396,
-       0,
+       394,
        0,
        0
       ]
      },
      {
       "rank": 2,
-      "name": "Eberlberger, Florian",
-      "foreign": "A",
+      "name": "Fischer, Bernd",
+      "foreign": null,
       "status": "S",
-      "startAverage": 394.43,
+      "startAverage": 394.29,
       "results": [
-       393,
+       392,
        396,
        392,
-       395,
        394,
        396,
        395,
-       391,
-       0,
+       395,
+       393,
+       396,
        0,
        0
       ]
      },
      {
       "rank": 3,
-      "name": "Lang, Angelika",
-      "foreign": null,
+      "name": "Grosch, Mia",
+      "foreign": "A",
       "status": "S",
-      "startAverage": 393.43,
+      "startAverage": 394,
       "results": [
-       395,
-       394,
        392,
-       395,
-       391,
-       391,
        396,
-       383,
        0,
+       0,
+       0,
+       0,
+       0,
+       397,
+       399,
        0,
        0
       ]
      },
      {
       "rank": 4,
-      "name": "Schwerer, Marie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 389.83,
+      "name": "Rauer, Dominik",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 393.5,
       "results": [
-       391,
-       391,
-       388,
-       385,
-       389,
        0,
-       395,
-       391,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
        0,
        0,
        0
@@ -12070,19 +12267,19 @@
      },
      {
       "rank": 5,
-      "name": "Schwerer, Hannah",
-      "foreign": null,
+      "name": "Asprian, Valerie",
+      "foreign": "A",
       "status": "F",
-      "startAverage": 389,
+      "startAverage": 391.67,
       "results": [
        0,
-       388,
-       390,
        0,
-       387,
+       0,
+       0,
        392,
-       388,
-       383,
+       394,
+       389,
+       0,
        0,
        0,
        0
@@ -12090,30 +12287,30 @@
      },
      {
       "rank": 6,
-      "name": "Schober, Samuel",
-      "foreign": null,
+      "name": "Hugon, Nour",
+      "foreign": "EU",
       "status": "S",
-      "startAverage": 385.67,
+      "startAverage": 389.71,
       "results": [
        388,
-       0,
-       0,
-       383,
-       0,
-       386,
-       0,
-       0,
-       0,
+       392,
+       390,
+       388,
+       390,
+       390,
+       390,
+       387,
+       388,
        0,
        0
       ]
      },
      {
       "rank": 7,
-      "name": "Tristl, Florian",
+      "name": "Schwärzer, Florian",
       "foreign": null,
       "status": "E",
-      "startAverage": 382.67,
+      "startAverage": 387,
       "results": [
        0,
        0,
@@ -12121,8 +12318,8 @@
        0,
        0,
        0,
-       0,
-       0,
+       387,
+       382,
        0,
        0,
        0
@@ -12130,16 +12327,16 @@
      },
      {
       "rank": 8,
-      "name": "Wild, Lea",
+      "name": "Strydom, Adriaan",
       "foreign": null,
-      "status": "E",
-      "startAverage": 0,
+      "status": "S",
+      "startAverage": 384.6,
       "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
+       388,
+       388,
+       382,
+       386,
+       379,
        0,
        0,
        0,
@@ -12150,10 +12347,10 @@
      },
      {
       "rank": 9,
-      "name": "Schürf, Johann",
+      "name": "Hausner, Michael",
       "foreign": null,
       "status": "E",
-      "startAverage": 0,
+      "startAverage": 382.6,
       "results": [
        0,
        0,
@@ -12167,17 +12364,57 @@
        0,
        0
       ]
+     },
+     {
+      "rank": 10,
+      "name": "Hausner, Stefan",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 381,
+      "results": [
+       0,
+       0,
+       380,
+       382,
+       0,
+       0,
+       0,
+       0,
+       377,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Wegerer, Mark",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 373,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       373,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
      }
     ]
    },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/CB4A3C52-6C24-466B-96BB-2033D7FCDAAE/3008",
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A75D8C4B-1C61-4E63-9E29-4BB25CD88E02/3008",
    "club": {
-    "name": "SG Aich e.V.",
+    "name": "SchV \"Pfeil\" Vöhringen",
     "federation": "Bayerischer Sportschützenbund",
-    "street": "Moosstr. 21",
-    "city": "85368 Moosburg a.d. Isar/Aich",
-    "website": "https://sgaich.de",
-    "logo": null
+    "street": "Illerstraße 28",
+    "city": "89269 Vöhringen",
+    "website": "https://schuetzenverein-voehringen.de/",
+    "logo": "logos/B4AB2FA3-5364-4F7B-A725-6E10583BEE81.webp"
    }
   },
   {
@@ -12200,7 +12437,7 @@
        389,
        0,
        393,
-       0,
+       395,
        0,
        0
       ]
@@ -12220,7 +12457,7 @@
        392,
        390,
        393,
-       0,
+       392,
        0,
        0
       ]
@@ -12300,7 +12537,7 @@
        394,
        390,
        396,
-       0,
+       387,
        0,
        0
       ]
@@ -12320,7 +12557,7 @@
        0,
        0,
        389,
-       0,
+       394,
        0,
        0
       ]
@@ -12380,7 +12617,7 @@
        0,
        0,
        0,
-       0,
+       391,
        0,
        0
       ]
@@ -12437,7 +12674,7 @@
        392,
        394,
        393,
-       0,
+       392,
        0,
        0
       ]
@@ -12457,7 +12694,7 @@
        393,
        392,
        394,
-       0,
+       394,
        0,
        0
       ]
@@ -12477,7 +12714,7 @@
        0,
        0,
        382,
-       0,
+       388,
        0,
        0
       ]
@@ -12497,7 +12734,7 @@
        391,
        388,
        394,
-       0,
+       393,
        0,
        0
       ]
@@ -12517,7 +12754,7 @@
        391,
        384,
        387,
-       0,
+       385,
        0,
        0
       ]
@@ -12592,243 +12829,6 @@
     "city": "93336 Mendorf",
     "website": "https://www.sv-edelweiss-mendorf.de/",
     "logo": "logos/C141B6BD-1B54-4128-A037-FBC9583822FA.webp"
-   }
-  },
-  {
-   "name": "SV Pfeil Vöhringen II",
-   "setlist": {
-    "updatedAt": "2026-12-06T19:45",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Krumm, Florian",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.71,
-      "results": [
-       396,
-       397,
-       395,
-       396,
-       396,
-       395,
-       395,
-       398,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Fischer, Bernd",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 394.29,
-      "results": [
-       392,
-       396,
-       392,
-       394,
-       396,
-       395,
-       395,
-       393,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Grosch, Mia",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 394,
-      "results": [
-       392,
-       396,
-       0,
-       0,
-       0,
-       0,
-       0,
-       397,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Rauer, Dominik",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 393.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Asprian, Valerie",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 391.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       392,
-       394,
-       389,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Hugon, Nour",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 389.71,
-      "results": [
-       388,
-       392,
-       390,
-       388,
-       390,
-       390,
-       390,
-       387,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Schwärzer, Florian",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 387,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       387,
-       382,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Strydom, Adriaan",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 384.6,
-      "results": [
-       388,
-       388,
-       382,
-       386,
-       379,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Hausner, Michael",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 382.6,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Hausner, Stefan",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 381,
-      "results": [
-       0,
-       0,
-       380,
-       382,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Wegerer, Mark",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 373,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       373,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A75D8C4B-1C61-4E63-9E29-4BB25CD88E02/3008",
-   "club": {
-    "name": "SchV \"Pfeil\" Vöhringen",
-    "federation": "Bayerischer Sportschützenbund",
-    "street": "Illerstraße 28",
-    "city": "89269 Vöhringen",
-    "website": "https://schuetzenverein-voehringen.de/",
-    "logo": "logos/B4AB2FA3-5364-4F7B-A725-6E10583BEE81.webp"
    }
   }
  ]
