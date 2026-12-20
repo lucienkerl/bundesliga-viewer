@@ -16,7 +16,7 @@
   {
    "rank": 2,
    "team": "SSG RWS Fürth 1",
-   "singlePoints": "32:12",
+   "singlePoints": "33:12",
    "teamPoints": "16:2"
   },
   {
@@ -46,7 +46,7 @@
   {
    "rank": 7,
    "team": "SV Pfeil Vöhringen",
-   "singlePoints": "22:17",
+   "singlePoints": "23:18",
    "teamPoints": "8:10"
   },
   {
@@ -70,13 +70,13 @@
   {
    "rank": 11,
    "team": "Gemütlichkeit Mertingen",
-   "singlePoints": "14:29",
+   "singlePoints": "15:30",
    "teamPoints": "2:16"
   },
   {
    "rank": 12,
    "team": "Eichenlaub Unterstall",
-   "singlePoints": "10:34",
+   "singlePoints": "10:35",
    "teamPoints": "2:16"
   }
  ],
@@ -7410,32 +7410,59 @@
        "time": "10:00",
        "home": "SV Pfeil Vöhringen",
        "away": "Gemütlichkeit Mertingen",
-       "homeRings": 497,
-       "awayRings": 493,
-       "homePoints": 3,
-       "awayPoints": 0,
+       "homeRings": 1689,
+       "awayRings": 1381,
+       "homePoints": 4,
+       "awayPoints": 1,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Dallinger, Maximilian",
-          "total": 100,
+          "total": 300,
           "series": [
            100,
-           0,
-           0,
+           100,
+           100,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Jäggi, Vivien",
-          "total": 99,
+          "total": 398,
           "series": [
            99,
-           0,
-           0,
+           100,
+           99,
+           100
+          ],
+          "shootOff": null
+         },
+         "homePoint": 0,
+         "awayPoint": 1
+        },
+        {
+         "position": 2,
+         "home": {
+          "name": "Koenders, David",
+          "total": 299,
+          "series": [
+           99,
+           100,
+           100,
+           0
+          ],
+          "shootOff": null
+         },
+         "away": {
+          "name": "Ferner, Florian",
+          "total": 297,
+          "series": [
+           99,
+           100,
+           98,
            0
           ],
           "shootOff": null
@@ -7444,78 +7471,51 @@
          "awayPoint": 0
         },
         {
-         "position": 2,
-         "home": {
-          "name": "Koenders, David",
-          "total": 99,
-          "series": [
-           99,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "away": {
-          "name": "Ferner, Florian",
-          "total": 99,
-          "series": [
-           99,
-           0,
-           0,
-           0
-          ],
-          "shootOff": null
-         },
-         "homePoint": 0,
-         "awayPoint": 0
-        },
-        {
          "position": 3,
          "home": {
           "name": "Denes, Eszter",
-          "total": 100,
+          "total": 397,
           "series": [
            100,
-           0,
-           0,
-           0
+           99,
+           100,
+           98
           ],
           "shootOff": null
          },
          "away": {
           "name": "Beer, Florian",
-          "total": 100,
+          "total": 298,
           "series": [
            100,
-           0,
-           0,
+           100,
+           98,
            0
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
           "name": "Kraus, Amelie",
-          "total": 99,
+          "total": 396,
           "series": [
            99,
-           0,
-           0,
-           0
+           98,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hafner, Katharina",
-          "total": 98,
+          "total": 197,
           "series": [
            98,
-           0,
+           99,
            0,
            0
           ],
@@ -7528,21 +7528,21 @@
          "position": 5,
          "home": {
           "name": "Back, Antonia",
-          "total": 99,
+          "total": 297,
           "series": [
            99,
-           0,
-           0,
+           100,
+           98,
            0
           ],
           "shootOff": null
          },
          "away": {
           "name": "Müller, Sophia",
-          "total": 97,
+          "total": 191,
           "series": [
            97,
-           0,
+           94,
            0,
            0
           ],
@@ -7864,33 +7864,33 @@
        "time": "10:00",
        "home": "Eichenlaub Unterstall",
        "away": "SSG RWS Fürth 1",
-       "homeRings": 691,
-       "awayRings": 797,
+       "homeRings": 1380,
+       "awayRings": 1693,
        "homePoints": 0,
-       "awayPoints": 4,
+       "awayPoints": 5,
        "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Kuen, Johannes",
-          "total": 198,
+          "total": 397,
           "series": [
            100,
            98,
-           0,
-           0
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Ott, Alyssa",
-          "total": 200,
+          "total": 399,
           "series": [
            100,
            100,
-           0,
-           0
+           100,
+           99
           ],
           "shootOff": null
          },
@@ -7901,23 +7901,23 @@
          "position": 2,
          "home": {
           "name": "Ammler, Laura Marie",
-          "total": 198,
+          "total": 396,
           "series": [
            100,
            98,
-           0,
-           0
+           98,
+           100
           ],
           "shootOff": null
          },
          "away": {
           "name": "Mund, Xenia",
-          "total": 199,
+          "total": 398,
           "series": [
            100,
            99,
-           0,
-           0
+           99,
+           100
           ],
           "shootOff": null
          },
@@ -7928,10 +7928,10 @@
          "position": 3,
          "home": {
           "name": "Zellinger, Marc",
-          "total": 99,
+          "total": 197,
           "series": [
            99,
-           0,
+           98,
            0,
            0
           ],
@@ -7939,12 +7939,12 @@
          },
          "away": {
           "name": "Straßer, Franziska",
-          "total": 200,
+          "total": 399,
           "series": [
            100,
            100,
-           0,
-           0
+           100,
+           99
           ],
           "shootOff": null
          },
@@ -7955,10 +7955,10 @@
          "position": 4,
          "home": {
           "name": "Haberl, Anna",
-          "total": 98,
+          "total": 195,
           "series": [
            98,
-           0,
+           97,
            0,
            0
           ],
@@ -7966,11 +7966,11 @@
          },
          "away": {
           "name": "Schnell, Theresa",
-          "total": 100,
+          "total": 299,
           "series": [
            100,
-           0,
-           0,
+           99,
+           100,
            0
           ],
           "shootOff": null
@@ -7982,10 +7982,10 @@
          "position": 5,
          "home": {
           "name": "Bayerle, Hannah",
-          "total": 98,
+          "total": 195,
           "series": [
            98,
-           0,
+           97,
            0,
            0
           ],
@@ -7993,17 +7993,17 @@
          },
          "away": {
           "name": "Ott, Justus",
-          "total": 98,
+          "total": 198,
           "series": [
            98,
-           0,
+           100,
            0,
            0
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -10414,7 +10414,7 @@
        399,
        398,
        397,
-       200,
+       399,
        0,
        0
       ]
@@ -10434,7 +10434,7 @@
        397,
        399,
        396,
-       199,
+       298,
        0,
        0
       ]
@@ -10474,7 +10474,7 @@
        399,
        396,
        398,
-       200,
+       300,
        0,
        0
       ]
@@ -10494,7 +10494,7 @@
        0,
        398,
        395,
-       100,
+       299,
        0,
        0
       ]
@@ -10514,7 +10514,7 @@
        0,
        0,
        398,
-       98,
+       198,
        0,
        0
       ]
@@ -11619,7 +11619,7 @@
        399,
        400,
        399,
-       200,
+       300,
        0,
        0
       ]
@@ -11679,7 +11679,7 @@
        397,
        399,
        397,
-       199,
+       398,
        0,
        0
       ]
@@ -11699,7 +11699,7 @@
        397,
        398,
        396,
-       299,
+       397,
        0,
        0
       ]
@@ -11719,7 +11719,7 @@
        399,
        396,
        400,
-       297,
+       396,
        0,
        0
       ]
@@ -11759,7 +11759,7 @@
        0,
        396,
        399,
-       199,
+       297,
        0,
        0
       ]
@@ -12487,7 +12487,7 @@
        0,
        0,
        0,
-       298,
+       398,
        0,
        0
       ]
@@ -12567,7 +12567,7 @@
        399,
        398,
        393,
-       199,
+       396,
        0,
        0
       ]
@@ -12587,7 +12587,7 @@
        392,
        396,
        394,
-       200,
+       298,
        0,
        0
       ]
@@ -12607,7 +12607,7 @@
        393,
        392,
        394,
-       98,
+       297,
        0,
        0
       ]
@@ -12627,7 +12627,7 @@
        390,
        393,
        0,
-       97,
+       291,
        0,
        0
       ]
@@ -12784,7 +12784,7 @@
        0,
        0,
        398,
-       198,
+       397,
        0,
        0
       ]
@@ -12804,7 +12804,7 @@
        0,
        0,
        392,
-       198,
+       396,
        0,
        0
       ]
@@ -12824,7 +12824,7 @@
        396,
        394,
        391,
-       99,
+       297,
        0,
        0
       ]
@@ -12844,7 +12844,7 @@
        392,
        0,
        392,
-       98,
+       294,
        0,
        0
       ]
@@ -12864,7 +12864,7 @@
        0,
        392,
        0,
-       98,
+       293,
        0,
        0
       ]
