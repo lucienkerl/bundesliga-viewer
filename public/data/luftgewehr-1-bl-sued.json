@@ -7410,8 +7410,8 @@
        "time": "10:00",
        "home": "SV Pfeil Vöhringen",
        "away": "Gemütlichkeit Mertingen",
-       "homeRings": 1689,
-       "awayRings": 1381,
+       "homeRings": 1986,
+       "awayRings": 1878,
        "homePoints": 4,
        "awayPoints": 1,
        "played": true,
@@ -7420,12 +7420,12 @@
          "position": 1,
          "home": {
           "name": "Dallinger, Maximilian",
-          "total": 300,
+          "total": 399,
           "series": [
            100,
            100,
            100,
-           0
+           99
           ],
           "shootOff": null
          },
@@ -7440,30 +7440,30 @@
           ],
           "shootOff": null
          },
-         "homePoint": 0,
-         "awayPoint": 1
+         "homePoint": 1,
+         "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
           "name": "Koenders, David",
-          "total": 299,
+          "total": 398,
           "series": [
            99,
            100,
            100,
-           0
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Ferner, Florian",
-          "total": 297,
+          "total": 396,
           "series": [
            99,
            100,
            98,
-           0
+           99
           ],
           "shootOff": null
          },
@@ -7485,17 +7485,17 @@
          },
          "away": {
           "name": "Beer, Florian",
-          "total": 298,
+          "total": 398,
           "series": [
            100,
            100,
            98,
-           0
+           100
           ],
           "shootOff": null
          },
-         "homePoint": 1,
-         "awayPoint": 0
+         "homePoint": 0,
+         "awayPoint": 1
         },
         {
          "position": 4,
@@ -7512,11 +7512,11 @@
          },
          "away": {
           "name": "Hafner, Katharina",
-          "total": 197,
+          "total": 297,
           "series": [
            98,
            99,
-           0,
+           100,
            0
           ],
           "shootOff": null
@@ -7528,23 +7528,23 @@
          "position": 5,
          "home": {
           "name": "Back, Antonia",
-          "total": 297,
+          "total": 396,
           "series": [
            99,
            100,
            98,
-           0
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Müller, Sophia",
-          "total": 191,
+          "total": 389,
           "series": [
            97,
            94,
-           0,
-           0
+           100,
+           98
           ],
           "shootOff": null
          },
@@ -7864,8 +7864,8 @@
        "time": "10:00",
        "home": "Eichenlaub Unterstall",
        "away": "SSG RWS Fürth 1",
-       "homeRings": 1380,
-       "awayRings": 1693,
+       "homeRings": 1967,
+       "awayRings": 1990,
        "homePoints": 0,
        "awayPoints": 5,
        "played": true,
@@ -7928,12 +7928,12 @@
          "position": 3,
          "home": {
           "name": "Zellinger, Marc",
-          "total": 197,
+          "total": 394,
           "series": [
            99,
            98,
-           0,
-           0
+           100,
+           97
           ],
           "shootOff": null
          },
@@ -7955,23 +7955,23 @@
          "position": 4,
          "home": {
           "name": "Haberl, Anna",
-          "total": 195,
+          "total": 391,
           "series": [
            98,
            97,
-           0,
-           0
+           99,
+           97
           ],
           "shootOff": null
          },
          "away": {
           "name": "Schnell, Theresa",
-          "total": 299,
+          "total": 399,
           "series": [
            100,
            99,
            100,
-           0
+           100
           ],
           "shootOff": null
          },
@@ -7982,23 +7982,23 @@
          "position": 5,
          "home": {
           "name": "Bayerle, Hannah",
-          "total": 195,
+          "total": 389,
           "series": [
            98,
            97,
-           0,
-           0
+           98,
+           96
           ],
           "shootOff": null
          },
          "away": {
           "name": "Ott, Justus",
-          "total": 198,
+          "total": 395,
           "series": [
            98,
            100,
-           0,
-           0
+           98,
+           99
           ],
           "shootOff": null
          },
@@ -10434,7 +10434,7 @@
        397,
        399,
        396,
-       298,
+       398,
        0,
        0
       ]
@@ -10474,7 +10474,7 @@
        399,
        396,
        398,
-       300,
+       399,
        0,
        0
       ]
@@ -10494,7 +10494,7 @@
        0,
        398,
        395,
-       299,
+       399,
        0,
        0
       ]
@@ -10514,7 +10514,7 @@
        0,
        0,
        398,
-       198,
+       395,
        0,
        0
       ]
@@ -11619,7 +11619,7 @@
        399,
        400,
        399,
-       300,
+       399,
        0,
        0
       ]
@@ -11759,7 +11759,7 @@
        0,
        396,
        399,
-       297,
+       396,
        0,
        0
       ]
@@ -12587,7 +12587,7 @@
        392,
        396,
        394,
-       298,
+       398,
        0,
        0
       ]
@@ -12627,7 +12627,7 @@
        390,
        393,
        0,
-       291,
+       389,
        0,
        0
       ]
@@ -12824,7 +12824,7 @@
        396,
        394,
        391,
-       297,
+       394,
        0,
        0
       ]
@@ -12844,7 +12844,7 @@
        392,
        0,
        392,
-       294,
+       391,
        0,
        0
       ]
@@ -12864,7 +12864,7 @@
        0,
        392,
        0,
-       293,
+       389,
        0,
        0
       ]
