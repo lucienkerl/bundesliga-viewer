@@ -16,8 +16,8 @@
   {
    "rank": 2,
    "team": "SSG Kevelaer",
-   "singlePoints": "33:7",
-   "teamPoints": "14:2"
+   "singlePoints": "36:8",
+   "teamPoints": "16:2"
   },
   {
    "rank": 3,
@@ -51,33 +51,33 @@
   },
   {
    "rank": 8,
-   "team": "SB Freiheit",
-   "singlePoints": "19:21",
-   "teamPoints": "8:8"
-  },
-  {
-   "rank": 9,
    "team": "SV Kamen",
    "singlePoints": "21:24",
    "teamPoints": "8:10"
   },
   {
+   "rank": 9,
+   "team": "SB Freiheit",
+   "singlePoints": "20:24",
+   "teamPoints": "8:10"
+  },
+  {
    "rank": 10,
+   "team": "BSV Buer-Bülse",
+   "singlePoints": "12:33",
+   "teamPoints": "4:14"
+  },
+  {
+   "rank": 11,
    "team": "Braunschweiger SG 1545",
    "singlePoints": "13:27",
    "teamPoints": "2:14"
   },
   {
-   "rank": 11,
-   "team": "SV Gölzau",
-   "singlePoints": "10:30",
-   "teamPoints": "2:14"
-  },
-  {
    "rank": 12,
-   "team": "BSV Buer-Bülse",
-   "singlePoints": "8:32",
-   "teamPoints": "2:14"
+   "team": "SV Gölzau",
+   "singlePoints": "11:34",
+   "teamPoints": "2:16"
   }
  ],
  "matchDays": [
@@ -7558,60 +7558,60 @@
        "time": "11:30",
        "home": "SSG Kevelaer",
        "away": "SB Freiheit",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1985,
+       "awayRings": 1974,
+       "homePoints": 3,
+       "awayPoints": 1,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Driessen, Franziska",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Fuglerud, Celina Borgen",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           99,
+           99
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Thomas, Alexander",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Rühling, Luisa",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           100,
+           99,
+           100
           ],
           "shootOff": null
          },
@@ -7621,82 +7621,82 @@
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Rentmeister, Finnja",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           99,
+           99,
+           98
           ],
-          "shootOff": null
+          "shootOff": 10
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Faltinat, Moritz",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           99,
+           99,
+           99
           ],
-          "shootOff": null
+          "shootOff": 9
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Billion, Marie",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           98,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Rosenthal, Melanie",
+          "total": 398,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           99,
+           99,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Janßen, Franka",
+          "total": 398,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           100,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Meinheit, Jana",
+          "total": 387,
           "series": [
-           0,
-           0,
-           0,
-           0
+           96,
+           99,
+           97,
+           95
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         }
        ]
@@ -8012,146 +8012,146 @@
        "time": "11:30",
        "home": "SV Gölzau",
        "away": "BSV Buer-Bülse",
-       "homeRings": 0,
-       "awayRings": 0,
-       "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "homeRings": 1967,
+       "awayRings": 1972,
+       "homePoints": 1,
+       "awayPoints": 4,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
           "name": "Bartnik, Tomasz",
-          "total": 0,
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           99,
+           100,
+           100
           ],
           "shootOff": null
          },
          "away": {
           "name": "Oviedo, Jesus",
-          "total": 0,
+          "total": 400,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           100,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
           "name": "Goldhorn, Magdalena",
-          "total": 0,
+          "total": 388,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           96,
+           96
           ],
           "shootOff": null
          },
          "away": {
           "name": "Hambeck, Lisa",
-          "total": 0,
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           100,
+           96,
+           98
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
           "name": "Neumann, Annika",
-          "total": 0,
+          "total": 395,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           97,
+           98,
+           100
           ],
           "shootOff": null
          },
          "away": {
           "name": "Krebs, Lina",
-          "total": 0,
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           99,
+           99,
+           98
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
           "name": "Gross, Charleen",
-          "total": 0,
+          "total": 398,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           100,
+           99,
+           100
           ],
           "shootOff": null
          },
          "away": {
           "name": "Peter, Mika",
-          "total": 0,
+          "total": 393,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           97,
+           97,
+           100
           ],
           "shootOff": null
          },
-         "homePoint": 0,
+         "homePoint": 1,
          "awayPoint": 0
         },
         {
          "position": 5,
          "home": {
           "name": "Lipinski, Lina",
-          "total": 0,
+          "total": 389,
           "series": [
-           0,
-           0,
-           0,
-           0
+           95,
+           99,
+           96,
+           99
           ],
           "shootOff": null
          },
          "away": {
           "name": "Sebastian, Fabienne",
-          "total": 0,
+          "total": 390,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           97,
+           96,
+           97
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       },
@@ -10414,7 +10414,7 @@
        400,
        398,
        399,
-       0,
+       397,
        0,
        0
       ]
@@ -10454,7 +10454,7 @@
        395,
        399,
        399,
-       0,
+       397,
        0,
        0
       ]
@@ -10474,7 +10474,7 @@
        397,
        399,
        398,
-       0,
+       396,
        0,
        0
       ]
@@ -10494,7 +10494,7 @@
        396,
        395,
        393,
-       0,
+       397,
        0,
        0
       ]
@@ -10514,7 +10514,7 @@
        0,
        0,
        400,
-       0,
+       398,
        0,
        0
       ]
@@ -11837,243 +11837,6 @@
    }
   },
   {
-   "name": "SB Freiheit",
-   "setlist": {
-    "updatedAt": "2026-12-06T19:45",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Pietruk, Aleksandra",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 399.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       399,
-       400,
-       400,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Hegg Duestad, Jeanette",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 399.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Lindgren, Victor",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 399.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Müller-Thöle, Michaela",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 397.8,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Fuglerud, Celina Borgen",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 397.75,
-      "results": [
-       398,
-       397,
-       398,
-       398,
-       0,
-       0,
-       0,
-       399,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Rühling, Luisa",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 397.43,
-      "results": [
-       398,
-       398,
-       398,
-       397,
-       395,
-       398,
-       398,
-       399,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Bardseng Lovseth, Mari",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 397,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Uljee, Dean",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 394.14,
-      "results": [
-       396,
-       389,
-       398,
-       397,
-       393,
-       389,
-       397,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Faltinat, Moritz",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 393.57,
-      "results": [
-       392,
-       395,
-       394,
-       393,
-       393,
-       393,
-       395,
-       393,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Rosenthal, Melanie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 393.4,
-      "results": [
-       0,
-       394,
-       393,
-       391,
-       395,
-       394,
-       0,
-       393,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Meinheit, Jana",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 387.5,
-      "results": [
-       387,
-       0,
-       0,
-       0,
-       0,
-       0,
-       388,
-       392,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A918C8FE-EE02-4ED4-AFDC-E20F9AC9229E/3002",
-   "club": {
-    "name": "Schützenbrüderschaft Freiheit e.V.",
-    "federation": "Niedersächsischer Sportschützenverband",
-    "street": "Alte Harzstraße 35",
-    "city": "37520 Osterode am Harz",
-    "website": "https://www.sbfreiheit.de",
-    "logo": "logos/6416AC83-4339-48BB-8658-264C31E0FD8B.webp"
-   }
-  },
-  {
    "name": "SV Kamen",
    "setlist": {
     "updatedAt": "2026-12-06T19:45",
@@ -12411,6 +12174,520 @@
    }
   },
   {
+   "name": "SB Freiheit",
+   "setlist": {
+    "updatedAt": "2026-12-06T19:45",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Pietruk, Aleksandra",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 399.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       399,
+       400,
+       400,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Hegg Duestad, Jeanette",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 399.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Lindgren, Victor",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 399.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Müller-Thöle, Michaela",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 397.8,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Fuglerud, Celina Borgen",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 397.75,
+      "results": [
+       398,
+       397,
+       398,
+       398,
+       0,
+       0,
+       0,
+       399,
+       396,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Rühling, Luisa",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 397.43,
+      "results": [
+       398,
+       398,
+       398,
+       397,
+       395,
+       398,
+       398,
+       399,
+       397,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Bardseng Lovseth, Mari",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 397,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Uljee, Dean",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 394.14,
+      "results": [
+       396,
+       389,
+       398,
+       397,
+       393,
+       389,
+       397,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Faltinat, Moritz",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 393.57,
+      "results": [
+       392,
+       395,
+       394,
+       393,
+       393,
+       393,
+       395,
+       393,
+       396,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Rosenthal, Melanie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 393.4,
+      "results": [
+       0,
+       394,
+       393,
+       391,
+       395,
+       394,
+       0,
+       393,
+       398,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Meinheit, Jana",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 387.5,
+      "results": [
+       387,
+       0,
+       0,
+       0,
+       0,
+       0,
+       388,
+       392,
+       387,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A918C8FE-EE02-4ED4-AFDC-E20F9AC9229E/3002",
+   "club": {
+    "name": "Schützenbrüderschaft Freiheit e.V.",
+    "federation": "Niedersächsischer Sportschützenverband",
+    "street": "Alte Harzstraße 35",
+    "city": "37520 Osterode am Harz",
+    "website": "https://www.sbfreiheit.de",
+    "logo": "logos/6416AC83-4339-48BB-8658-264C31E0FD8B.webp"
+   }
+  },
+  {
+   "name": "BSV Buer-Bülse",
+   "setlist": {
+    "updatedAt": "2026-12-06T19:45",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Pradhan, Kashika",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 397.5,
+      "results": [
+       398,
+       397,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Oviedo, Jesus",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 397,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       397,
+       400,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Hambeck, Lisa",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 395,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       395,
+       393,
+       393,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Bakke Nielsen, Anne",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 394.5,
+      "results": [
+       0,
+       0,
+       394,
+       395,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Krebs, Lina",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394,
+      "results": [
+       393,
+       393,
+       397,
+       395,
+       395,
+       393,
+       392,
+       393,
+       396,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Peter, Mika",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 393,
+      "results": [
+       0,
+       0,
+       396,
+       0,
+       394,
+       394,
+       388,
+       392,
+       393,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Ten Dolle, Nynke",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 392,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       394,
+       389,
+       393,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Röder, Sina",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 392,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       392,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Papstein, Marie",
+      "foreign": null,
+      "status": "F",
+      "startAverage": 390.4,
+      "results": [
+       0,
+       0,
+       394,
+       391,
+       392,
+       386,
+       389,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Elisee, Elisabeth",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 389,
+      "results": [
+       389,
+       389,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Reuter, Maxi",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 387.5,
+      "results": [
+       0,
+       386,
+       0,
+       389,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Röhr, Jennifer",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 386,
+      "results": [
+       386,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 13,
+      "name": "Sebastian, Fabienne",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 385.6,
+      "results": [
+       386,
+       384,
+       388,
+       385,
+       0,
+       385,
+       0,
+       391,
+       390,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/FFBFF3CE-15F1-430F-BEAF-7DA20923E50F/3002",
+   "club": {
+    "name": "BSV Buer-Bülse e.V.",
+    "federation": "Westfälischer Schützenbund",
+    "street": "Bülsestraße 65",
+    "city": "45896 Gelsenkirchen",
+    "website": "https://bsv-buer-buelse.de/",
+    "logo": "logos/27FBB405-C10B-4FA9-B613-93F5BF1C2569.webp"
+   }
+  },
+  {
    "name": "Braunschweiger SG 1545",
    "setlist": {
     "updatedAt": "2026-12-06T19:45",
@@ -12647,7 +12924,7 @@
        0,
        0,
        398,
-       0,
+       397,
        0,
        0
       ]
@@ -12687,7 +12964,7 @@
        0,
        0,
        381,
-       0,
+       388,
        0,
        0
       ]
@@ -12727,7 +13004,7 @@
        395,
        394,
        391,
-       0,
+       395,
        0,
        0
       ]
@@ -12787,7 +13064,7 @@
        0,
        0,
        0,
-       0,
+       398,
        0,
        0
       ]
@@ -12827,7 +13104,7 @@
        394,
        383,
        386,
-       0,
+       389,
        0,
        0
       ]
@@ -12882,283 +13159,6 @@
     "city": "06369 Südl.Anhalt OT Weißandt-Gölzau",
     "website": null,
     "logo": null
-   }
-  },
-  {
-   "name": "BSV Buer-Bülse",
-   "setlist": {
-    "updatedAt": "2026-12-06T19:45",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Pradhan, Kashika",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 397.5,
-      "results": [
-       398,
-       397,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Oviedo, Jesus",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 397,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       397,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Hambeck, Lisa",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 395,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       395,
-       393,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Bakke Nielsen, Anne",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 394.5,
-      "results": [
-       0,
-       0,
-       394,
-       395,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Krebs, Lina",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 394,
-      "results": [
-       393,
-       393,
-       397,
-       395,
-       395,
-       393,
-       392,
-       393,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Peter, Mika",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 393,
-      "results": [
-       0,
-       0,
-       396,
-       0,
-       394,
-       394,
-       388,
-       392,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Ten Dolle, Nynke",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 392,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       394,
-       389,
-       393,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Röder, Sina",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 392,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       392,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Papstein, Marie",
-      "foreign": null,
-      "status": "F",
-      "startAverage": 390.4,
-      "results": [
-       0,
-       0,
-       394,
-       391,
-       392,
-       386,
-       389,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Elisee, Elisabeth",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 389,
-      "results": [
-       389,
-       389,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Reuter, Maxi",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 387.5,
-      "results": [
-       0,
-       386,
-       0,
-       389,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Röhr, Jennifer",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 386,
-      "results": [
-       386,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 13,
-      "name": "Sebastian, Fabienne",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 385.6,
-      "results": [
-       386,
-       384,
-       388,
-       385,
-       0,
-       385,
-       0,
-       391,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/FFBFF3CE-15F1-430F-BEAF-7DA20923E50F/3002",
-   "club": {
-    "name": "BSV Buer-Bülse e.V.",
-    "federation": "Westfälischer Schützenbund",
-    "street": "Bülsestraße 65",
-    "city": "45896 Gelsenkirchen",
-    "website": "https://bsv-buer-buelse.de/",
-    "logo": "logos/27FBB405-C10B-4FA9-B613-93F5BF1C2569.webp"
    }
   }
  ]
