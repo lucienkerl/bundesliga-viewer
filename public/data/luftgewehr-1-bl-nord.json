@@ -10,8 +10,8 @@
   {
    "rank": 1,
    "team": "SSV St. Hubertus Elsen",
-   "singlePoints": "31:9",
-   "teamPoints": "16:0"
+   "singlePoints": "36:9",
+   "teamPoints": "18:0"
   },
   {
    "rank": 2,
@@ -21,20 +21,20 @@
   },
   {
    "rank": 3,
-   "team": "SuSC Müllenborn",
-   "singlePoints": "23:17",
-   "teamPoints": "10:6"
-  },
-  {
-   "rank": 4,
    "team": "SV Wieckenberg",
    "singlePoints": "25:20",
    "teamPoints": "10:8"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "team": "SF Emsdetten",
    "singlePoints": "25:20",
+   "teamPoints": "10:8"
+  },
+  {
+   "rank": 5,
+   "team": "SuSC Müllenborn",
+   "singlePoints": "23:22",
    "teamPoints": "10:8"
   },
   {
@@ -8160,146 +8160,146 @@
        "time": "13:00",
        "home": "SuSC Müllenborn",
        "away": "SSV St. Hubertus Elsen",
-       "homeRings": 0,
-       "awayRings": 0,
+       "homeRings": 1969,
+       "awayRings": 1989,
        "homePoints": 0,
-       "awayPoints": 0,
-       "played": false,
+       "awayPoints": 5,
+       "played": true,
        "pairs": [
         {
          "position": 1,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Berthonneau, Keryann",
+          "total": 399,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           100,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Peni, Istvan",
+          "total": 400,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           100,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 2,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Röser, Annemarie",
+          "total": 395,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           99,
+           99,
+           99
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Ruppel, Lea",
+          "total": 397,
           "series": [
-           0,
-           0,
-           0,
-           0
+           99,
+           98,
+           100,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Heuser, Luca-Marie",
+          "total": 394,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           99,
+           100,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Hofmann Badea, Nora-Lee",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           99,
+           100,
+           99
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 4,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Mentzel, Katharina",
+          "total": 391,
           "series": [
-           0,
-           0,
-           0,
-           0
+           97,
+           99,
+           97,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Schnerr, Linnea",
+          "total": 396,
           "series": [
-           0,
-           0,
-           0,
-           0
+           98,
+           98,
+           100,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 5,
          "home": {
-          "name": null,
-          "total": 0,
+          "name": "Leuschen, Katrin",
+          "total": 390,
           "series": [
-           0,
-           0,
-           0,
-           0
+           94,
+           99,
+           99,
+           98
           ],
           "shootOff": null
          },
          "away": {
-          "name": null,
-          "total": 0,
+          "name": "Palberg, Denise",
+          "total": 400,
           "series": [
-           0,
-           0,
-           0,
-           0
+           100,
+           100,
+           100,
+           100
           ],
           "shootOff": null
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         }
        ]
       }
@@ -10532,283 +10532,6 @@
    }
   },
   {
-   "name": "SuSC Müllenborn",
-   "setlist": {
-    "updatedAt": "2026-12-06T19:45",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Ilie, Laura Georgeta",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 400,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Piotrowska, Julia",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 399.6,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Berthonneau, Keryann",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 398.5,
-      "results": [
-       0,
-       0,
-       398,
-       399,
-       0,
-       0,
-       0,
-       395,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Altun, Elif Berfin",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 398.33,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       399,
-       397,
-       399,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Umamahesh, Maddineni",
-      "foreign": "A",
-      "status": "S",
-      "startAverage": 397.5,
-      "results": [
-       398,
-       397,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Röser, Annemarie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 396.43,
-      "results": [
-       395,
-       397,
-       397,
-       396,
-       395,
-       398,
-       397,
-       392,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Heuser, Luca-Marie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 395.67,
-      "results": [
-       0,
-       392,
-       398,
-       398,
-       398,
-       395,
-       393,
-       394,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Mentzel, Katharina",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 394.29,
-      "results": [
-       395,
-       394,
-       390,
-       396,
-       394,
-       397,
-       394,
-       394,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Juchem, Nicole",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 392,
-      "results": [
-       0,
-       0,
-       0,
-       392,
-       392,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Conrad, Markus",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 391,
-      "results": [
-       391,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Mosbach, Niklas",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 389.71,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 12,
-      "name": "Leuschen, Katrin",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 389.4,
-      "results": [
-       393,
-       392,
-       389,
-       0,
-       0,
-       391,
-       382,
-       392,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 13,
-      "name": "Sprokamp, Nadja",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 387,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/3F97C038-861F-49F8-9414-1D99E6F99055/3002",
-   "club": {
-    "name": "SuSC Müllenborn e.V.",
-    "federation": "Rheinischer Schützenbund",
-    "street": "Zum Schützenhaus",
-    "city": "54568 Gerolstein",
-    "website": "https://SuSC-muellenborn.de",
-    "logo": "logos/3C178CC8-A637-4C2D-BECC-565EEC935522.webp"
-   }
-  },
-  {
    "name": "SV Wieckenberg",
    "setlist": {
     "updatedAt": "2026-12-06T19:45",
@@ -11320,6 +11043,283 @@
     "city": "48282 Emsdetten",
     "website": "https://sf-emsdetten.de/",
     "logo": "logos/A95E660A-498A-4DCA-9764-5EB0E41E136B.webp"
+   }
+  },
+  {
+   "name": "SuSC Müllenborn",
+   "setlist": {
+    "updatedAt": "2026-12-06T19:45",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Ilie, Laura Georgeta",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 400,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Piotrowska, Julia",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 399.6,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Berthonneau, Keryann",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 398.5,
+      "results": [
+       0,
+       0,
+       398,
+       399,
+       0,
+       0,
+       0,
+       395,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Altun, Elif Berfin",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 398.33,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       399,
+       397,
+       399,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Umamahesh, Maddineni",
+      "foreign": "A",
+      "status": "S",
+      "startAverage": 397.5,
+      "results": [
+       398,
+       397,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Röser, Annemarie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 396.43,
+      "results": [
+       395,
+       397,
+       397,
+       396,
+       395,
+       398,
+       397,
+       392,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Heuser, Luca-Marie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 395.67,
+      "results": [
+       0,
+       392,
+       398,
+       398,
+       398,
+       395,
+       393,
+       394,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Mentzel, Katharina",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 394.29,
+      "results": [
+       395,
+       394,
+       390,
+       396,
+       394,
+       397,
+       394,
+       394,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Juchem, Nicole",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 392,
+      "results": [
+       0,
+       0,
+       0,
+       392,
+       392,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Conrad, Markus",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 391,
+      "results": [
+       391,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Mosbach, Niklas",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 389.71,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 12,
+      "name": "Leuschen, Katrin",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 389.4,
+      "results": [
+       393,
+       392,
+       389,
+       0,
+       0,
+       391,
+       382,
+       392,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 13,
+      "name": "Sprokamp, Nadja",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 387,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/3F97C038-861F-49F8-9414-1D99E6F99055/3002",
+   "club": {
+    "name": "SuSC Müllenborn e.V.",
+    "federation": "Rheinischer Schützenbund",
+    "street": "Zum Schützenhaus",
+    "city": "54568 Gerolstein",
+    "website": "https://SuSC-muellenborn.de",
+    "logo": "logos/3C178CC8-A637-4C2D-BECC-565EEC935522.webp"
    }
   },
   {
