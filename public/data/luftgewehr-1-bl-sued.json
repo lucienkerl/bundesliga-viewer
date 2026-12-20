@@ -7411,7 +7411,7 @@
        "home": "SV Pfeil Vöhringen",
        "away": "Gemütlichkeit Mertingen",
        "homeRings": 1986,
-       "awayRings": 1878,
+       "awayRings": 1977,
        "homePoints": 4,
        "awayPoints": 1,
        "played": true,
@@ -7508,18 +7508,18 @@
            100,
            99
           ],
-          "shootOff": null
+          "shootOff": 10
          },
          "away": {
           "name": "Hafner, Katharina",
-          "total": 297,
+          "total": 396,
           "series": [
            98,
            99,
            100,
-           0
+           99
           ],
-          "shootOff": null
+          "shootOff": 9
          },
          "homePoint": 1,
          "awayPoint": 0
@@ -7567,7 +7567,7 @@
         {
          "position": 1,
          "home": {
-          "name": null,
+          "name": "Tucker, Mary",
           "total": 0,
           "series": [
            0,
@@ -7578,7 +7578,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Haunsperger, Sarah",
           "total": 0,
           "series": [
            0,
@@ -7594,7 +7594,7 @@
         {
          "position": 2,
          "home": {
-          "name": null,
+          "name": "Preis, Andreas",
           "total": 0,
           "series": [
            0,
@@ -7605,7 +7605,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Straub, Isabella",
           "total": 0,
           "series": [
            0,
@@ -7621,7 +7621,7 @@
         {
          "position": 3,
          "home": {
-          "name": null,
+          "name": "Hößl, Sabrina",
           "total": 0,
           "series": [
            0,
@@ -7632,7 +7632,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Stadler, Lisa",
           "total": 0,
           "series": [
            0,
@@ -7648,7 +7648,7 @@
         {
          "position": 4,
          "home": {
-          "name": null,
+          "name": "Morgott, Sarah",
           "total": 0,
           "series": [
            0,
@@ -7659,7 +7659,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Buchmayer, Iris",
           "total": 0,
           "series": [
            0,
@@ -7675,7 +7675,7 @@
         {
          "position": 5,
          "home": {
-          "name": null,
+          "name": "Gleißner, Vanessa",
           "total": 0,
           "series": [
            0,
@@ -7686,7 +7686,7 @@
           "shootOff": null
          },
          "away": {
-          "name": null,
+          "name": "Schneider, Mariella",
           "total": 0,
           "series": [
            0,
@@ -10917,7 +10917,7 @@
       "rank": 5,
       "name": "Haunsperger, Sarah",
       "foreign": null,
-      "status": "E",
+      "status": "F",
       "startAverage": 397,
       "results": [
        0,
@@ -12607,7 +12607,7 @@
        393,
        392,
        394,
-       297,
+       396,
        0,
        0
       ]
