@@ -16,7 +16,7 @@
   {
    "rank": 2,
    "team": "SSG Kevelaer",
-   "singlePoints": "36:8",
+   "singlePoints": "36:9",
    "teamPoints": "16:2"
   },
   {
@@ -51,14 +51,14 @@
   },
   {
    "rank": 8,
-   "team": "SV Kamen",
+   "team": "SB Freiheit",
    "singlePoints": "21:24",
    "teamPoints": "8:10"
   },
   {
    "rank": 9,
-   "team": "SB Freiheit",
-   "singlePoints": "20:24",
+   "team": "SV Kamen",
+   "singlePoints": "21:24",
    "teamPoints": "8:10"
   },
   {
@@ -7561,7 +7561,7 @@
        "homeRings": 1985,
        "awayRings": 1974,
        "homePoints": 3,
-       "awayPoints": 1,
+       "awayPoints": 2,
        "played": true,
        "pairs": [
         {
@@ -7602,7 +7602,7 @@
            100,
            99
           ],
-          "shootOff": null
+          "shootOff": 10.1
          },
          "away": {
           "name": "Rühling, Luisa",
@@ -7613,10 +7613,10 @@
            99,
            100
           ],
-          "shootOff": null
+          "shootOff": 10.5
          },
          "homePoint": 0,
-         "awayPoint": 0
+         "awayPoint": 1
         },
         {
          "position": 3,
@@ -11837,6 +11837,243 @@
    }
   },
   {
+   "name": "SB Freiheit",
+   "setlist": {
+    "updatedAt": "2026-12-06T19:45",
+    "entries": [
+     {
+      "rank": 1,
+      "name": "Pietruk, Aleksandra",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 399.67,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       399,
+       400,
+       400,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 2,
+      "name": "Hegg Duestad, Jeanette",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 399.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 3,
+      "name": "Lindgren, Victor",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 399.5,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 4,
+      "name": "Müller-Thöle, Michaela",
+      "foreign": null,
+      "status": "E",
+      "startAverage": 397.8,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 5,
+      "name": "Fuglerud, Celina Borgen",
+      "foreign": "A",
+      "status": "F",
+      "startAverage": 397.75,
+      "results": [
+       398,
+       397,
+       398,
+       398,
+       0,
+       0,
+       0,
+       399,
+       396,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 6,
+      "name": "Rühling, Luisa",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 397.43,
+      "results": [
+       398,
+       398,
+       398,
+       397,
+       395,
+       398,
+       398,
+       399,
+       397,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 7,
+      "name": "Bardseng Lovseth, Mari",
+      "foreign": "A",
+      "status": "E",
+      "startAverage": 397,
+      "results": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 8,
+      "name": "Uljee, Dean",
+      "foreign": "EU",
+      "status": "S",
+      "startAverage": 394.14,
+      "results": [
+       396,
+       389,
+       398,
+       397,
+       393,
+       389,
+       397,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 9,
+      "name": "Faltinat, Moritz",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 393.57,
+      "results": [
+       392,
+       395,
+       394,
+       393,
+       393,
+       393,
+       395,
+       393,
+       396,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 10,
+      "name": "Rosenthal, Melanie",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 393.4,
+      "results": [
+       0,
+       394,
+       393,
+       391,
+       395,
+       394,
+       0,
+       393,
+       398,
+       0,
+       0
+      ]
+     },
+     {
+      "rank": 11,
+      "name": "Meinheit, Jana",
+      "foreign": null,
+      "status": "S",
+      "startAverage": 387.5,
+      "results": [
+       387,
+       0,
+       0,
+       0,
+       0,
+       0,
+       388,
+       392,
+       387,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A918C8FE-EE02-4ED4-AFDC-E20F9AC9229E/3002",
+   "club": {
+    "name": "Schützenbrüderschaft Freiheit e.V.",
+    "federation": "Niedersächsischer Sportschützenverband",
+    "street": "Alte Harzstraße 35",
+    "city": "37520 Osterode am Harz",
+    "website": "https://www.sbfreiheit.de",
+    "logo": "logos/6416AC83-4339-48BB-8658-264C31E0FD8B.webp"
+   }
+  },
+  {
    "name": "SV Kamen",
    "setlist": {
     "updatedAt": "2026-12-06T19:45",
@@ -12171,243 +12408,6 @@
     "city": "59192 Bergkamen",
     "website": "https://sv-kamen.eu",
     "logo": "logos/FC7CEA54-3A00-4A2B-963B-9561A38DE7B3.webp"
-   }
-  },
-  {
-   "name": "SB Freiheit",
-   "setlist": {
-    "updatedAt": "2026-12-06T19:45",
-    "entries": [
-     {
-      "rank": 1,
-      "name": "Pietruk, Aleksandra",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 399.67,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       399,
-       400,
-       400,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 2,
-      "name": "Hegg Duestad, Jeanette",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 399.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 3,
-      "name": "Lindgren, Victor",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 399.5,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 4,
-      "name": "Müller-Thöle, Michaela",
-      "foreign": null,
-      "status": "E",
-      "startAverage": 397.8,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 5,
-      "name": "Fuglerud, Celina Borgen",
-      "foreign": "A",
-      "status": "F",
-      "startAverage": 397.75,
-      "results": [
-       398,
-       397,
-       398,
-       398,
-       0,
-       0,
-       0,
-       399,
-       396,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 6,
-      "name": "Rühling, Luisa",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 397.43,
-      "results": [
-       398,
-       398,
-       398,
-       397,
-       395,
-       398,
-       398,
-       399,
-       397,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 7,
-      "name": "Bardseng Lovseth, Mari",
-      "foreign": "A",
-      "status": "E",
-      "startAverage": 397,
-      "results": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 8,
-      "name": "Uljee, Dean",
-      "foreign": "EU",
-      "status": "S",
-      "startAverage": 394.14,
-      "results": [
-       396,
-       389,
-       398,
-       397,
-       393,
-       389,
-       397,
-       0,
-       0,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 9,
-      "name": "Faltinat, Moritz",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 393.57,
-      "results": [
-       392,
-       395,
-       394,
-       393,
-       393,
-       393,
-       395,
-       393,
-       396,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 10,
-      "name": "Rosenthal, Melanie",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 393.4,
-      "results": [
-       0,
-       394,
-       393,
-       391,
-       395,
-       394,
-       0,
-       393,
-       398,
-       0,
-       0
-      ]
-     },
-     {
-      "rank": 11,
-      "name": "Meinheit, Jana",
-      "foreign": null,
-      "status": "S",
-      "startAverage": 387.5,
-      "results": [
-       387,
-       0,
-       0,
-       0,
-       0,
-       0,
-       388,
-       392,
-       387,
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   "clubUrl": "https://bundesliga.dsb.de/verein/show/club/A918C8FE-EE02-4ED4-AFDC-E20F9AC9229E/3002",
-   "club": {
-    "name": "Schützenbrüderschaft Freiheit e.V.",
-    "federation": "Niedersächsischer Sportschützenverband",
-    "street": "Alte Harzstraße 35",
-    "city": "37520 Osterode am Harz",
-    "website": "https://www.sbfreiheit.de",
-    "logo": "logos/6416AC83-4339-48BB-8658-264C31E0FD8B.webp"
    }
   },
   {
